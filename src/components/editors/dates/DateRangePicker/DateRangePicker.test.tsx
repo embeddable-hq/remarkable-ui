@@ -120,4 +120,10 @@ describe('DateRangePicker', () => {
     const endCell = screen.getByRole('button', { name: /june 20/i }).closest('[aria-selected]');
     expect(endCell).toHaveAttribute('aria-selected', 'true');
   });
+
+  it('shows the calendar in the given locale once it has loaded', async () => {
+    render(<DateRangePicker value={JUNE_VALUE} locale="de" onChange={vi.fn()} />);
+
+    expect(await screen.findByRole('grid', { name: /juni 2024/i })).toBeInTheDocument();
+  });
 });
