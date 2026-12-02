@@ -30,6 +30,20 @@ describe('SelectFieldTrigger', () => {
     });
   });
 
+  describe('aria-label', () => {
+    it('names the trigger from aria-label alone when there is no value', () => {
+      render(<SelectFieldTrigger aria-label="Region" />);
+
+      expect(screen.getByRole('button', { name: 'Region' })).toBeInTheDocument();
+    });
+
+    it.each(['default', 'ghost'] as const)('keeps the value in the name (%s)', (variant) => {
+      render(<SelectFieldTrigger aria-label="Region" valueLabel="Europe" variant={variant} />);
+
+      expect(screen.getByRole('button', { name: 'Region Europe' })).toBeInTheDocument();
+    });
+  });
+
   describe('clear button', () => {
     it('renders a labelled clear button when valueLabel and isClearable are set', () => {
       render(<SelectFieldTrigger valueLabel="Something" isClearable onClear={vi.fn()} />);
