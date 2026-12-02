@@ -1,0 +1,608 @@
+{
+  "components": {
+    "charts-bubblechart": {
+      "id": "charts-bubblechart",
+      "path": "./src/components/charts/scatter/BubbleChart/BubbleChart.stories.tsx",
+      "name": "BubbleChart",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "BubbleChart",
+        "exportName": "BubbleChart",
+        "filePath": "src/components/charts/scatter/BubbleChart/BubbleChart.tsx",
+        "props": {
+          "data": {
+            "name": "data",
+            "required": true,
+            "type": {
+              "name": "ChartData<\"bubble\", BubbleChartInputPoint[], unknown>"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseBubbleChartProps",
+              "fileName": "src/components/charts/scatter/scatter.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/charts/scatter/scatter.types.ts"
+              }
+            ]
+          },
+          "options": {
+            "name": "options",
+            "required": false,
+            "type": {
+              "name": "Partial<_DeepPartialObject<CoreChartOptions<\"bubble\"> & ElementChartOptions<\"bubble\"> & PluginChartOptions<\"bubble\"> & DatasetChartOptions<\"bubble\"> & ScaleChartOptions<...>>>"
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "{}"
+            },
+            "parent": {
+              "name": "BaseBubbleChartProps",
+              "fileName": "src/components/charts/scatter/scatter.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/charts/scatter/scatter.types.ts"
+              }
+            ]
+          },
+          "onClick": {
+            "name": "onClick",
+            "required": false,
+            "type": {
+              "name": "(args: ChartClickArgs) => void"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseBubbleChartProps",
+              "fileName": "src/components/charts/scatter/scatter.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/charts/scatter/scatter.types.ts"
+              }
+            ]
+          },
+          "showLegend": {
+            "name": "showLegend",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "ScatterChartConfigurationProps",
+              "fileName": "src/components/charts/scatter/scatter.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/charts/scatter/scatter.types.ts"
+              }
+            ]
+          },
+          "showTooltips": {
+            "name": "showTooltips",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "ScatterChartConfigurationProps",
+              "fileName": "src/components/charts/scatter/scatter.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/charts/scatter/scatter.types.ts"
+              }
+            ]
+          },
+          "showValueLabels": {
+            "name": "showValueLabels",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "ScatterChartConfigurationProps",
+              "fileName": "src/components/charts/scatter/scatter.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/charts/scatter/scatter.types.ts"
+              }
+            ]
+          },
+          "showPointLabels": {
+            "name": "showPointLabels",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "ScatterChartConfigurationProps",
+              "fileName": "src/components/charts/scatter/scatter.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/charts/scatter/scatter.types.ts"
+              }
+            ]
+          },
+          "showLogarithmicScale": {
+            "name": "showLogarithmicScale",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "ScatterChartConfigurationProps",
+              "fileName": "src/components/charts/scatter/scatter.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/charts/scatter/scatter.types.ts"
+              }
+            ]
+          },
+          "xAxisLabel": {
+            "name": "xAxisLabel",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "ScatterChartConfigurationProps",
+              "fileName": "src/components/charts/scatter/scatter.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/charts/scatter/scatter.types.ts"
+              }
+            ]
+          },
+          "yAxisLabel": {
+            "name": "yAxisLabel",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "ScatterChartConfigurationProps",
+              "fileName": "src/components/charts/scatter/scatter.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/charts/scatter/scatter.types.ts"
+              }
+            ]
+          },
+          "xAxisRangeMin": {
+            "name": "xAxisRangeMin",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "ScatterChartConfigurationProps",
+              "fileName": "src/components/charts/scatter/scatter.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/charts/scatter/scatter.types.ts"
+              }
+            ]
+          },
+          "xAxisRangeMax": {
+            "name": "xAxisRangeMax",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "ScatterChartConfigurationProps",
+              "fileName": "src/components/charts/scatter/scatter.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/charts/scatter/scatter.types.ts"
+              }
+            ]
+          },
+          "yAxisRangeMin": {
+            "name": "yAxisRangeMin",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "ScatterChartConfigurationProps",
+              "fileName": "src/components/charts/scatter/scatter.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/charts/scatter/scatter.types.ts"
+              }
+            ]
+          },
+          "yAxisRangeMax": {
+            "name": "yAxisRangeMax",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "ScatterChartConfigurationProps",
+              "fileName": "src/components/charts/scatter/scatter.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/charts/scatter/scatter.types.ts"
+              }
+            ]
+          },
+          "reverseXAxis": {
+            "name": "reverseXAxis",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "ScatterChartConfigurationProps",
+              "fileName": "src/components/charts/scatter/scatter.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/charts/scatter/scatter.types.ts"
+              }
+            ]
+          },
+          "nullBandLabel": {
+            "name": "nullBandLabel",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "'No value'"
+            },
+            "parent": {
+              "name": "ScatterChartConfigurationProps",
+              "fileName": "src/components/charts/scatter/scatter.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/charts/scatter/scatter.types.ts"
+              }
+            ]
+          },
+          "bubbleRadiusMin": {
+            "name": "bubbleRadiusMin",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "BubbleChartConfigurationProps",
+              "fileName": "src/components/charts/scatter/scatter.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/charts/scatter/scatter.types.ts"
+              }
+            ]
+          },
+          "bubbleRadiusMax": {
+            "name": "bubbleRadiusMax",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "BubbleChartConfigurationProps",
+              "fileName": "src/components/charts/scatter/scatter.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/charts/scatter/scatter.types.ts"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "data": {
+          "name": "data",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "other",
+            "value": "ChartData<\"bubble\", BubbleChartInputPoint[], unknown>"
+          },
+          "table": {
+            "type": {
+              "summary": "ChartData<\"bubble\", BubbleChartInputPoint[], unknown>"
+            }
+          }
+        },
+        "options": {
+          "name": "options",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "Partial<_DeepPartialObject<CoreChartOptions<\"bubble\"> & ElementChartOptions<\"bubble\"> & PluginChartOptions<\"bubble\"> & DatasetChartOptions<\"bubble\"> & ScaleChartOptions<...>>>"
+          },
+          "table": {
+            "type": {
+              "summary": "Partial<_DeepPartialObject<CoreChartOptions<\"bubble\"> & ElementChartOptions<\"bubble\"> & PluginChartOptions<\"bubble\"> & DatasetChartOptions<\"bubble\"> & ScaleChartOptions<...>>>"
+            },
+            "defaultValue": {
+              "summary": "{  }"
+            }
+          }
+        },
+        "onClick": {
+          "name": "onClick",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "(args: ChartClickArgs) => void"
+          },
+          "table": {
+            "type": {
+              "summary": "(args: ChartClickArgs) => void"
+            }
+          }
+        },
+        "showLegend": {
+          "name": "showLegend",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "showTooltips": {
+          "name": "showTooltips",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "showValueLabels": {
+          "name": "showValueLabels",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "showPointLabels": {
+          "name": "showPointLabels",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "showLogarithmicScale": {
+          "name": "showLogarithmicScale",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "xAxisLabel": {
+          "name": "xAxisLabel",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "yAxisLabel": {
+          "name": "yAxisLabel",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "xAxisRangeMin": {
+          "name": "xAxisRangeMin",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            }
+          }
+        },
+        "xAxisRangeMax": {
+          "name": "xAxisRangeMax",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            }
+          }
+        },
+        "yAxisRangeMin": {
+          "name": "yAxisRangeMin",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            }
+          }
+        },
+        "yAxisRangeMax": {
+          "name": "yAxisRangeMax",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            }
+          }
+        },
+        "reverseXAxis": {
+          "name": "reverseXAxis",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "nullBandLabel": {
+          "name": "nullBandLabel",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {
+              "summary": "'No value'"
+            }
+          }
+        },
+        "bubbleRadiusMin": {
+          "name": "bubbleRadiusMin",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            }
+          }
+        },
+        "bubbleRadiusMax": {
+          "name": "bubbleRadiusMax",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            }
+          }
+        }
+      }
+    }
+  }
+}

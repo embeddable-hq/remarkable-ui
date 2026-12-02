@@ -1,0 +1,1003 @@
+{
+  "components": {
+    "editors-multiselectfield": {
+      "id": "editors-multiselectfield",
+      "path": "./src/components/editors/selects/MultiSelectField/MultiSelectField.stories.tsx",
+      "name": "MultiSelectField",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "MultiSelectField",
+        "exportName": "MultiSelectField",
+        "filePath": "src/components/editors/selects/MultiSelectField/MultiSelectField.tsx",
+        "props": {
+          "startIcon": {
+            "name": "startIcon",
+            "required": false,
+            "type": {
+              "name": "ComponentType<IconProps> | undefined"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "MultiSelectFieldProps",
+              "fileName": "src/components/editors/selects/MultiSelectField/MultiSelectField.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/editors/selects/MultiSelectField/MultiSelectField.tsx"
+              }
+            ]
+          },
+          "disabled": {
+            "name": "disabled",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "MultiSelectFieldProps",
+              "fileName": "src/components/editors/selects/MultiSelectField/MultiSelectField.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/editors/selects/MultiSelectField/MultiSelectField.tsx"
+              }
+            ]
+          },
+          "disableApplyButton": {
+            "name": "disableApplyButton",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "MultiSelectFieldProps",
+              "fileName": "src/components/editors/selects/MultiSelectField/MultiSelectField.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/editors/selects/MultiSelectField/MultiSelectField.tsx"
+              }
+            ]
+          },
+          "isClearable": {
+            "name": "isClearable",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "MultiSelectFieldProps",
+              "fileName": "src/components/editors/selects/MultiSelectField/MultiSelectField.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/editors/selects/MultiSelectField/MultiSelectField.tsx"
+              }
+            ]
+          },
+          "isLoading": {
+            "name": "isLoading",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "MultiSelectFieldProps",
+              "fileName": "src/components/editors/selects/MultiSelectField/MultiSelectField.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/editors/selects/MultiSelectField/MultiSelectField.tsx"
+              }
+            ]
+          },
+          "isSearchable": {
+            "name": "isSearchable",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "MultiSelectFieldProps",
+              "fileName": "src/components/editors/selects/MultiSelectField/MultiSelectField.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/editors/selects/MultiSelectField/MultiSelectField.tsx"
+              }
+            ]
+          },
+          "noOptionsMessage": {
+            "name": "noOptionsMessage",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "MultiSelectFieldProps",
+              "fileName": "src/components/editors/selects/MultiSelectField/MultiSelectField.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/editors/selects/MultiSelectField/MultiSelectField.tsx"
+              }
+            ]
+          },
+          "options": {
+            "name": "options",
+            "required": true,
+            "type": {
+              "name": "(SelectListOptionProps<SelectOptionValue> | SelectListOptionPropsWithCategory<SelectOptionValue>)[]",
+              "element": {
+                "name": "SelectListOptionProps<SelectOptionValue> | SelectListOptionPropsWithCategory<SelectOptionValue>"
+              }
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "MultiSelectFieldProps",
+              "fileName": "src/components/editors/selects/MultiSelectField/MultiSelectField.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/editors/selects/MultiSelectField/MultiSelectField.tsx"
+              }
+            ]
+          },
+          "placeholder": {
+            "name": "placeholder",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "MultiSelectFieldProps",
+              "fileName": "src/components/editors/selects/MultiSelectField/MultiSelectField.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/editors/selects/MultiSelectField/MultiSelectField.tsx"
+              }
+            ]
+          },
+          "searchPlaceholder": {
+            "name": "searchPlaceholder",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "'Search…'"
+            },
+            "parent": {
+              "name": "MultiSelectFieldProps",
+              "fileName": "src/components/editors/selects/MultiSelectField/MultiSelectField.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/editors/selects/MultiSelectField/MultiSelectField.tsx"
+              }
+            ]
+          },
+          "autoApply": {
+            "name": "autoApply",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "false"
+            },
+            "parent": {
+              "name": "MultiSelectFieldProps",
+              "fileName": "src/components/editors/selects/MultiSelectField/MultiSelectField.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/editors/selects/MultiSelectField/MultiSelectField.tsx"
+              }
+            ]
+          },
+          "showSelectAll": {
+            "name": "showSelectAll",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "MultiSelectFieldProps",
+              "fileName": "src/components/editors/selects/MultiSelectField/MultiSelectField.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/editors/selects/MultiSelectField/MultiSelectField.tsx"
+              }
+            ]
+          },
+          "selectAllLabel": {
+            "name": "selectAllLabel",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "'Select all'"
+            },
+            "parent": {
+              "name": "MultiSelectFieldProps",
+              "fileName": "src/components/editors/selects/MultiSelectField/MultiSelectField.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/editors/selects/MultiSelectField/MultiSelectField.tsx"
+              }
+            ]
+          },
+          "deselectAllLabel": {
+            "name": "deselectAllLabel",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "'Deselect all'"
+            },
+            "parent": {
+              "name": "MultiSelectFieldProps",
+              "fileName": "src/components/editors/selects/MultiSelectField/MultiSelectField.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/editors/selects/MultiSelectField/MultiSelectField.tsx"
+              }
+            ]
+          },
+          "submitLabel": {
+            "name": "submitLabel",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "'Apply'"
+            },
+            "parent": {
+              "name": "MultiSelectFieldProps",
+              "fileName": "src/components/editors/selects/MultiSelectField/MultiSelectField.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/editors/selects/MultiSelectField/MultiSelectField.tsx"
+              }
+            ]
+          },
+          "values": {
+            "name": "values",
+            "required": false,
+            "type": {
+              "name": "SelectOptionValue[]",
+              "element": {
+                "name": "SelectOptionValue"
+              }
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "[]"
+            },
+            "parent": {
+              "name": "MultiSelectFieldProps",
+              "fileName": "src/components/editors/selects/MultiSelectField/MultiSelectField.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/editors/selects/MultiSelectField/MultiSelectField.tsx"
+              }
+            ]
+          },
+          "avoidCollisions": {
+            "name": "avoidCollisions",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "MultiSelectFieldProps",
+              "fileName": "src/components/editors/selects/MultiSelectField/MultiSelectField.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/editors/selects/MultiSelectField/MultiSelectField.tsx"
+              }
+            ]
+          },
+          "onChange": {
+            "name": "onChange",
+            "required": true,
+            "type": {
+              "name": "(value: SelectOptionValue[]) => void"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "MultiSelectFieldProps",
+              "fileName": "src/components/editors/selects/MultiSelectField/MultiSelectField.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/editors/selects/MultiSelectField/MultiSelectField.tsx"
+              }
+            ]
+          },
+          "onPendingChange": {
+            "name": "onPendingChange",
+            "required": false,
+            "type": {
+              "name": "(values: SelectOptionValue[]) => void"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "MultiSelectFieldProps",
+              "fileName": "src/components/editors/selects/MultiSelectField/MultiSelectField.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/editors/selects/MultiSelectField/MultiSelectField.tsx"
+              }
+            ]
+          },
+          "onSearch": {
+            "name": "onSearch",
+            "required": false,
+            "type": {
+              "name": "(search: string) => void"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "MultiSelectFieldProps",
+              "fileName": "src/components/editors/selects/MultiSelectField/MultiSelectField.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/editors/selects/MultiSelectField/MultiSelectField.tsx"
+              }
+            ]
+          },
+          "error": {
+            "name": "error",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "false"
+            },
+            "parent": {
+              "name": "MultiSelectFieldProps",
+              "fileName": "src/components/editors/selects/MultiSelectField/MultiSelectField.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/editors/selects/MultiSelectField/MultiSelectField.tsx"
+              }
+            ]
+          },
+          "errorMessage": {
+            "name": "errorMessage",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "MultiSelectFieldProps",
+              "fileName": "src/components/editors/selects/MultiSelectField/MultiSelectField.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/editors/selects/MultiSelectField/MultiSelectField.tsx"
+              }
+            ]
+          },
+          "triggerComponent": {
+            "name": "triggerComponent",
+            "required": false,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "MultiSelectFieldProps",
+              "fileName": "src/components/editors/selects/MultiSelectField/MultiSelectField.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/editors/selects/MultiSelectField/MultiSelectField.tsx"
+              }
+            ]
+          },
+          "ariaLabel": {
+            "name": "ariaLabel",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "MultiSelectFieldProps",
+              "fileName": "src/components/editors/selects/MultiSelectField/MultiSelectField.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/editors/selects/MultiSelectField/MultiSelectField.tsx"
+              }
+            ]
+          },
+          "clearLabel": {
+            "name": "clearLabel",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "MultiSelectFieldProps",
+              "fileName": "src/components/editors/selects/MultiSelectField/MultiSelectField.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/editors/selects/MultiSelectField/MultiSelectField.tsx"
+              }
+            ]
+          },
+          "className": {
+            "name": "className",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "FieldHeaderProps",
+              "fileName": "src/components/shared/Field/FieldHeader.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/shared/Field/FieldHeader.tsx"
+              }
+            ]
+          },
+          "label": {
+            "name": "label",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "FieldHeaderProps",
+              "fileName": "src/components/shared/Field/FieldHeader.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/shared/Field/FieldHeader.tsx"
+              }
+            ]
+          },
+          "required": {
+            "name": "required",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "FieldHeaderProps",
+              "fileName": "src/components/shared/Field/FieldHeader.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/shared/Field/FieldHeader.tsx"
+              }
+            ]
+          },
+          "requiredLabel": {
+            "name": "requiredLabel",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "FieldHeaderProps",
+              "fileName": "src/components/shared/Field/FieldHeader.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/shared/Field/FieldHeader.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "startIcon": {
+          "name": "startIcon",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "ComponentType<IconProps> | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "ComponentType<IconProps> | undefined"
+            }
+          }
+        },
+        "disabled": {
+          "name": "disabled",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "disableApplyButton": {
+          "name": "disableApplyButton",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "isClearable": {
+          "name": "isClearable",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "isLoading": {
+          "name": "isLoading",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "isSearchable": {
+          "name": "isSearchable",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "noOptionsMessage": {
+          "name": "noOptionsMessage",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "options": {
+          "name": "options",
+          "description": "",
+          "type": {
+            "required": true,
+            "raw": "(SelectListOptionProps<SelectOptionValue> | SelectListOptionPropsWithCategory<SelectOptionValue>)[]",
+            "name": "array",
+            "value": {
+              "name": "other",
+              "value": "SelectListOptionProps<SelectOptionValue> | SelectListOptionPropsWithCategory<SelectOptionValue>"
+            }
+          },
+          "table": {
+            "type": {
+              "summary": "(SelectListOptionProps<SelectOptionValue> | SelectListOptionPropsWithCategory<SelectOptionValue>)[]"
+            }
+          }
+        },
+        "placeholder": {
+          "name": "placeholder",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "searchPlaceholder": {
+          "name": "searchPlaceholder",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {
+              "summary": "'Search…'"
+            }
+          }
+        },
+        "autoApply": {
+          "name": "autoApply",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "false"
+            }
+          }
+        },
+        "showSelectAll": {
+          "name": "showSelectAll",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "selectAllLabel": {
+          "name": "selectAllLabel",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {
+              "summary": "'Select all'"
+            }
+          }
+        },
+        "deselectAllLabel": {
+          "name": "deselectAllLabel",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {
+              "summary": "'Deselect all'"
+            }
+          }
+        },
+        "submitLabel": {
+          "name": "submitLabel",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {
+              "summary": "'Apply'"
+            }
+          }
+        },
+        "values": {
+          "name": "values",
+          "description": "",
+          "type": {
+            "required": false,
+            "raw": "SelectOptionValue[]",
+            "name": "array",
+            "value": {
+              "name": "other",
+              "value": "SelectOptionValue"
+            }
+          },
+          "table": {
+            "type": {
+              "summary": "SelectOptionValue[]"
+            },
+            "defaultValue": {
+              "summary": "[]"
+            }
+          }
+        },
+        "avoidCollisions": {
+          "name": "avoidCollisions",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "onChange": {
+          "name": "onChange",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "function",
+            "value": "(value: SelectOptionValue[]) => void"
+          },
+          "table": {
+            "type": {
+              "summary": "(value: SelectOptionValue[]) => void"
+            }
+          }
+        },
+        "onPendingChange": {
+          "name": "onPendingChange",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "(values: SelectOptionValue[]) => void"
+          },
+          "table": {
+            "type": {
+              "summary": "(values: SelectOptionValue[]) => void"
+            }
+          }
+        },
+        "onSearch": {
+          "name": "onSearch",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "(search: string) => void"
+          },
+          "table": {
+            "type": {
+              "summary": "(search: string) => void"
+            }
+          }
+        },
+        "error": {
+          "name": "error",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "false"
+            }
+          }
+        },
+        "errorMessage": {
+          "name": "errorMessage",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "triggerComponent": {
+          "name": "triggerComponent",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        },
+        "ariaLabel": {
+          "name": "ariaLabel",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "clearLabel": {
+          "name": "clearLabel",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "className": {
+          "name": "className",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "label": {
+          "name": "label",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "required": {
+          "name": "required",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "requiredLabel": {
+          "name": "requiredLabel",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        }
+      }
+    }
+  }
+}

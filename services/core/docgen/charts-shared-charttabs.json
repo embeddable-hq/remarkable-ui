@@ -1,0 +1,156 @@
+{
+  "components": {
+    "charts-shared-charttabs": {
+      "id": "charts-shared-charttabs",
+      "path": "./src/components/charts/shared/ChartTabs/ChartTabs.stories.tsx",
+      "name": "ChartTabs",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "ChartTabs",
+        "exportName": "ChartTabs",
+        "filePath": "src/components/charts/shared/ChartTabs/ChartTabs.tsx",
+        "props": {
+          "items": {
+            "name": "items",
+            "required": true,
+            "type": {
+              "name": "ChartTabsItemProps[]",
+              "element": {
+                "name": "ChartTabsItemProps"
+              }
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "ChartTabsProps",
+              "fileName": "src/components/charts/shared/ChartTabs/ChartTabs.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/charts/shared/ChartTabs/ChartTabs.tsx"
+              }
+            ]
+          },
+          "value": {
+            "name": "value",
+            "required": true,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "ChartTabsProps",
+              "fileName": "src/components/charts/shared/ChartTabs/ChartTabs.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/charts/shared/ChartTabs/ChartTabs.tsx"
+              }
+            ]
+          },
+          "onChange": {
+            "name": "onChange",
+            "required": true,
+            "type": {
+              "name": "(value: string) => void"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "ChartTabsProps",
+              "fileName": "src/components/charts/shared/ChartTabs/ChartTabs.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/charts/shared/ChartTabs/ChartTabs.tsx"
+              }
+            ]
+          },
+          "className": {
+            "name": "className",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "ChartTabsProps",
+              "fileName": "src/components/charts/shared/ChartTabs/ChartTabs.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/charts/shared/ChartTabs/ChartTabs.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "items": {
+          "name": "items",
+          "description": "",
+          "type": {
+            "required": true,
+            "raw": "ChartTabsItemProps[]",
+            "name": "array",
+            "value": {
+              "name": "other",
+              "value": "ChartTabsItemProps"
+            }
+          },
+          "table": {
+            "type": {
+              "summary": "ChartTabsItemProps[]"
+            }
+          }
+        },
+        "value": {
+          "name": "value",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "onChange": {
+          "name": "onChange",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "function",
+            "value": "(value: string) => void"
+          },
+          "table": {
+            "type": {
+              "summary": "(value: string) => void"
+            }
+          }
+        },
+        "className": {
+          "name": "className",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        }
+      }
+    }
+  }
+}

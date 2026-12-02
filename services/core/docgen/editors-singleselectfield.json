@@ -1,0 +1,903 @@
+{
+  "components": {
+    "editors-singleselectfield": {
+      "id": "editors-singleselectfield",
+      "path": "./src/components/editors/selects/SingleSelectField/SingleSelectField.stories.tsx",
+      "name": "SingleSelectField",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "SingleSelectField",
+        "exportName": "SingleSelectField",
+        "filePath": "src/components/editors/selects/SingleSelectField/SingleSelectField.tsx",
+        "props": {
+          "options": {
+            "name": "options",
+            "required": true,
+            "type": {
+              "name": "SelectListOptionProps<string | number | boolean>[]",
+              "element": {
+                "name": "SelectListOptionProps<string | number | boolean>"
+              }
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "SingleSelectFieldProps",
+              "fileName": "src/components/editors/selects/SingleSelectField/SingleSelectField.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/editors/selects/SingleSelectField/SingleSelectField.tsx"
+              }
+            ]
+          },
+          "startIcon": {
+            "name": "startIcon",
+            "required": false,
+            "type": {
+              "name": "ComponentType<IconProps> | undefined"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "SingleSelectFieldProps",
+              "fileName": "src/components/editors/selects/SingleSelectField/SingleSelectField.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/editors/selects/SingleSelectField/SingleSelectField.tsx"
+              }
+            ]
+          },
+          "value": {
+            "name": "value",
+            "required": false,
+            "type": {
+              "name": "string | number | boolean | null | undefined"
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "null"
+            },
+            "parent": {
+              "name": "SingleSelectFieldProps",
+              "fileName": "src/components/editors/selects/SingleSelectField/SingleSelectField.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/editors/selects/SingleSelectField/SingleSelectField.tsx"
+              }
+            ]
+          },
+          "disabled": {
+            "name": "disabled",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "SingleSelectFieldProps",
+              "fileName": "src/components/editors/selects/SingleSelectField/SingleSelectField.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/editors/selects/SingleSelectField/SingleSelectField.tsx"
+              }
+            ]
+          },
+          "placeholder": {
+            "name": "placeholder",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "SingleSelectFieldProps",
+              "fileName": "src/components/editors/selects/SingleSelectField/SingleSelectField.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/editors/selects/SingleSelectField/SingleSelectField.tsx"
+              }
+            ]
+          },
+          "searchPlaceholder": {
+            "name": "searchPlaceholder",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "'Search…'"
+            },
+            "parent": {
+              "name": "SingleSelectFieldProps",
+              "fileName": "src/components/editors/selects/SingleSelectField/SingleSelectField.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/editors/selects/SingleSelectField/SingleSelectField.tsx"
+              }
+            ]
+          },
+          "searchable": {
+            "name": "searchable",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "SingleSelectFieldProps",
+              "fileName": "src/components/editors/selects/SingleSelectField/SingleSelectField.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/editors/selects/SingleSelectField/SingleSelectField.tsx"
+              }
+            ]
+          },
+          "clearable": {
+            "name": "clearable",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "SingleSelectFieldProps",
+              "fileName": "src/components/editors/selects/SingleSelectField/SingleSelectField.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/editors/selects/SingleSelectField/SingleSelectField.tsx"
+              }
+            ]
+          },
+          "isLoading": {
+            "name": "isLoading",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "SingleSelectFieldProps",
+              "fileName": "src/components/editors/selects/SingleSelectField/SingleSelectField.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/editors/selects/SingleSelectField/SingleSelectField.tsx"
+              }
+            ]
+          },
+          "noOptionsMessage": {
+            "name": "noOptionsMessage",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "'No options available'"
+            },
+            "parent": {
+              "name": "SingleSelectFieldProps",
+              "fileName": "src/components/editors/selects/SingleSelectField/SingleSelectField.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/editors/selects/SingleSelectField/SingleSelectField.tsx"
+              }
+            ]
+          },
+          "onChange": {
+            "name": "onChange",
+            "required": true,
+            "type": {
+              "name": "(value: string | number | boolean | null) => void"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "SingleSelectFieldProps",
+              "fileName": "src/components/editors/selects/SingleSelectField/SingleSelectField.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/editors/selects/SingleSelectField/SingleSelectField.tsx"
+              }
+            ]
+          },
+          "onSearch": {
+            "name": "onSearch",
+            "required": false,
+            "type": {
+              "name": "(search: string) => void"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "SingleSelectFieldProps",
+              "fileName": "src/components/editors/selects/SingleSelectField/SingleSelectField.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/editors/selects/SingleSelectField/SingleSelectField.tsx"
+              }
+            ]
+          },
+          "error": {
+            "name": "error",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "false"
+            },
+            "parent": {
+              "name": "SingleSelectFieldProps",
+              "fileName": "src/components/editors/selects/SingleSelectField/SingleSelectField.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/editors/selects/SingleSelectField/SingleSelectField.tsx"
+              }
+            ]
+          },
+          "errorMessage": {
+            "name": "errorMessage",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "SingleSelectFieldProps",
+              "fileName": "src/components/editors/selects/SingleSelectField/SingleSelectField.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/editors/selects/SingleSelectField/SingleSelectField.tsx"
+              }
+            ]
+          },
+          "avoidCollisions": {
+            "name": "avoidCollisions",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "SingleSelectFieldProps",
+              "fileName": "src/components/editors/selects/SingleSelectField/SingleSelectField.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/editors/selects/SingleSelectField/SingleSelectField.tsx"
+              }
+            ]
+          },
+          "variant": {
+            "name": "variant",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"default\" | \"ghost\"",
+              "value": [
+                {
+                  "value": "\"default\""
+                },
+                {
+                  "value": "\"ghost\""
+                }
+              ]
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "SingleSelectFieldProps",
+              "fileName": "src/components/editors/selects/SingleSelectField/SingleSelectField.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/editors/selects/SingleSelectField/SingleSelectField.tsx"
+              }
+            ]
+          },
+          "triggerComponent": {
+            "name": "triggerComponent",
+            "required": false,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "SingleSelectFieldProps",
+              "fileName": "src/components/editors/selects/SingleSelectField/SingleSelectField.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/editors/selects/SingleSelectField/SingleSelectField.tsx"
+              }
+            ]
+          },
+          "ariaLabel": {
+            "name": "ariaLabel",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "SingleSelectFieldProps",
+              "fileName": "src/components/editors/selects/SingleSelectField/SingleSelectField.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/editors/selects/SingleSelectField/SingleSelectField.tsx"
+              }
+            ]
+          },
+          "clearLabel": {
+            "name": "clearLabel",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "SingleSelectFieldProps",
+              "fileName": "src/components/editors/selects/SingleSelectField/SingleSelectField.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/editors/selects/SingleSelectField/SingleSelectField.tsx"
+              }
+            ]
+          },
+          "className": {
+            "name": "className",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "FieldHeaderProps",
+              "fileName": "src/components/shared/Field/FieldHeader.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/shared/Field/FieldHeader.tsx"
+              }
+            ]
+          },
+          "label": {
+            "name": "label",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "FieldHeaderProps",
+              "fileName": "src/components/shared/Field/FieldHeader.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/shared/Field/FieldHeader.tsx"
+              }
+            ]
+          },
+          "required": {
+            "name": "required",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "FieldHeaderProps",
+              "fileName": "src/components/shared/Field/FieldHeader.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/shared/Field/FieldHeader.tsx"
+              }
+            ]
+          },
+          "requiredLabel": {
+            "name": "requiredLabel",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "FieldHeaderProps",
+              "fileName": "src/components/shared/Field/FieldHeader.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/shared/Field/FieldHeader.tsx"
+              }
+            ]
+          },
+          "side": {
+            "name": "side",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"bottom\" | \"left\" | \"right\" | \"top\"",
+              "value": [
+                {
+                  "value": "\"bottom\""
+                },
+                {
+                  "value": "\"left\""
+                },
+                {
+                  "value": "\"right\""
+                },
+                {
+                  "value": "\"top\""
+                }
+              ]
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "DropdownProps",
+              "fileName": "src/components/shared/Dropdown/Dropdown.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/shared/Dropdown/Dropdown.tsx"
+              }
+            ]
+          },
+          "align": {
+            "name": "align",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"center\" | \"end\" | \"start\"",
+              "value": [
+                {
+                  "value": "\"center\""
+                },
+                {
+                  "value": "\"end\""
+                },
+                {
+                  "value": "\"start\""
+                }
+              ]
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "DropdownProps",
+              "fileName": "src/components/shared/Dropdown/Dropdown.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/shared/Dropdown/Dropdown.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "options": {
+          "name": "options",
+          "description": "",
+          "type": {
+            "required": true,
+            "raw": "SelectListOptionProps<string | number | boolean>[]",
+            "name": "array",
+            "value": {
+              "name": "other",
+              "value": "SelectListOptionProps<string | number | boolean>"
+            }
+          },
+          "table": {
+            "type": {
+              "summary": "SelectListOptionProps<string | number | boolean>[]"
+            }
+          }
+        },
+        "startIcon": {
+          "name": "startIcon",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "ComponentType<IconProps> | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "ComponentType<IconProps> | undefined"
+            }
+          }
+        },
+        "value": {
+          "name": "value",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "string | number | boolean | null | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "string | number | boolean | null | undefined"
+            }
+          }
+        },
+        "disabled": {
+          "name": "disabled",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "placeholder": {
+          "name": "placeholder",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "searchPlaceholder": {
+          "name": "searchPlaceholder",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {
+              "summary": "'Search…'"
+            }
+          }
+        },
+        "searchable": {
+          "name": "searchable",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "clearable": {
+          "name": "clearable",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "isLoading": {
+          "name": "isLoading",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "noOptionsMessage": {
+          "name": "noOptionsMessage",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {
+              "summary": "'No options available'"
+            }
+          }
+        },
+        "onChange": {
+          "name": "onChange",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "function",
+            "value": "(value: string | number | boolean | null) => void"
+          },
+          "table": {
+            "type": {
+              "summary": "(value: string | number | boolean | null) => void"
+            }
+          }
+        },
+        "onSearch": {
+          "name": "onSearch",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "(search: string) => void"
+          },
+          "table": {
+            "type": {
+              "summary": "(search: string) => void"
+            }
+          }
+        },
+        "error": {
+          "name": "error",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "false"
+            }
+          }
+        },
+        "errorMessage": {
+          "name": "errorMessage",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "avoidCollisions": {
+          "name": "avoidCollisions",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "variant": {
+          "name": "variant",
+          "description": "",
+          "type": {
+            "required": false,
+            "raw": "\"default\" | \"ghost\"",
+            "name": "enum",
+            "value": [
+              "default",
+              "ghost"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"default\" | \"ghost\""
+            }
+          }
+        },
+        "triggerComponent": {
+          "name": "triggerComponent",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        },
+        "ariaLabel": {
+          "name": "ariaLabel",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "clearLabel": {
+          "name": "clearLabel",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "className": {
+          "name": "className",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "label": {
+          "name": "label",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "required": {
+          "name": "required",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "requiredLabel": {
+          "name": "requiredLabel",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "side": {
+          "name": "side",
+          "description": "",
+          "type": {
+            "required": false,
+            "raw": "\"bottom\" | \"left\" | \"right\" | \"top\"",
+            "name": "enum",
+            "value": [
+              "bottom",
+              "left",
+              "right",
+              "top"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"bottom\" | \"left\" | \"right\" | \"top\""
+            }
+          }
+        },
+        "align": {
+          "name": "align",
+          "description": "",
+          "type": {
+            "required": false,
+            "raw": "\"center\" | \"end\" | \"start\"",
+            "name": "enum",
+            "value": [
+              "center",
+              "end",
+              "start"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"center\" | \"end\" | \"start\""
+            }
+          }
+        }
+      }
+    }
+  }
+}

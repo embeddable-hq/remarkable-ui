@@ -1,0 +1,270 @@
+{
+  "components": {
+    "charts-shared-charttabs": {
+      "id": "charts-shared-charttabs",
+      "name": "ChartTabs",
+      "path": "./src/components/charts/shared/ChartTabs/ChartTabs.stories.tsx",
+      "import": "import { ChartTabs } from '@embeddable.com/remarkable-ui';",
+      "stories": {
+        "charts-shared-charttabs--default": {
+          "id": "charts-shared-charttabs--default",
+          "name": "Default",
+          "snippet": "const Default = () => (\n  <ChartTabs\n    value=\"tab1\"\n    onChange={(id: string) => console.log('Tab changed:', id)}\n    items={[\n      { id: 'tab1', label: 'Revenue', onClick: () => {} },\n      { id: 'tab2', label: 'Costs', onClick: () => {} },\n      { id: 'tab3', label: 'Profit', onClick: () => {} },\n    ]}\n  />\n);",
+          "template": [
+            "const Default = () => (\n  <ChartTabs",
+            {
+              "kind": "attr",
+              "arg": "value",
+              "text": "\n    value=\"tab1\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onChange",
+              "text": "\n    onChange={(id: string) => console.log('Tab changed:', id)}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "items",
+              "text": "\n    items={[\n      { id: 'tab1', label: 'Revenue', onClick: () => {} },\n      { id: 'tab2', label: 'Costs', onClick: () => {} },\n      { id: 'tab3', label: 'Profit', onClick: () => {} },\n    ]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "value",
+                "onChange",
+                "items"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "charts-shared-charttabs--with-values": {
+          "id": "charts-shared-charttabs--with-values",
+          "name": "With Values",
+          "snippet": "const WithValues = () => (\n  <ChartTabs\n    value=\"tab1\"\n    onChange={(id: string) => console.log('Tab changed:', id)}\n    items={[\n      { id: 'tab1', label: 'Revenue', value: '$1.2M', onClick: () => {} },\n      { id: 'tab2', label: 'Costs', value: '$800K', onClick: () => {} },\n      { id: 'tab3', label: 'Profit', value: '$400K', onClick: () => {} },\n    ]}\n  />\n);",
+          "template": [
+            "const WithValues = () => (\n  <ChartTabs",
+            {
+              "kind": "attr",
+              "arg": "value",
+              "text": "\n    value=\"tab1\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onChange",
+              "text": "\n    onChange={(id: string) => console.log('Tab changed:', id)}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "items",
+              "text": "\n    items={[\n      { id: 'tab1', label: 'Revenue', value: '$1.2M', onClick: () => {} },\n      { id: 'tab2', label: 'Costs', value: '$800K', onClick: () => {} },\n      { id: 'tab3', label: 'Profit', value: '$400K', onClick: () => {} },\n    ]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "value",
+                "onChange",
+                "items"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "charts-shared-charttabs--with-slot": {
+          "id": "charts-shared-charttabs--with-slot",
+          "name": "With Slot",
+          "snippet": "const WithSlot = () => (\n  <ChartTabs\n    value=\"tab1\"\n    onChange={(id: string) => console.log('Tab changed:', id)}\n    items={mockItems.map((item) => ({\n      ...item,\n      slot: <span style={{ marginLeft: '8px', color: '#888' }}>Additional Info</span>,\n    }))}\n  />\n);",
+          "template": [
+            "const WithSlot = () => (\n  <ChartTabs",
+            {
+              "kind": "attr",
+              "arg": "value",
+              "text": "\n    value=\"tab1\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onChange",
+              "text": "\n    onChange={(id: string) => console.log('Tab changed:', id)}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "items",
+              "text": "\n    items={mockItems.map((item) => ({\n      ...item,\n      slot: <span style={{ marginLeft: '8px', color: '#888' }}>Additional Info</span>,\n    }))}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "value",
+                "onChange",
+                "items"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ],
+          "warning": "Incomplete snippet: `mockItems` could not be resolved statically."
+        },
+        "charts-shared-charttabs--single-tab": {
+          "id": "charts-shared-charttabs--single-tab",
+          "name": "Single Tab",
+          "snippet": "const SingleTab = () => (\n  <ChartTabs\n    value=\"tab1\"\n    onChange={(id: string) => console.log('Tab changed:', id)}\n    items={[{ id: 'tab1', label: 'Overview', value: '42', onClick: () => {} }]}\n  />\n);",
+          "template": [
+            "const SingleTab = () => (\n  <ChartTabs",
+            {
+              "kind": "attr",
+              "arg": "value",
+              "text": "\n    value=\"tab1\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onChange",
+              "text": "\n    onChange={(id: string) => console.log('Tab changed:', id)}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "items",
+              "text": "\n    items={[{ id: 'tab1', label: 'Overview', value: '42', onClick: () => {} }]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "value",
+                "onChange",
+                "items"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "charts-shared-charttabs--multi-tab": {
+          "id": "charts-shared-charttabs--multi-tab",
+          "name": "Multi Tab",
+          "snippet": "const MultiTab = () => (\n  <ChartTabs\n    value=\"tab1\"\n    onChange={(id: string) => console.log('Tab changed:', id)}\n    items={[\n      { id: 'tab1', label: 'Revenue', value: '$1.2M', onClick: () => {} },\n      { id: 'tab2', label: 'Costs', value: '$800K', onClick: () => {} },\n      { id: 'tab3', label: 'Profit', value: '$400K', onClick: () => {} },\n    ]}\n  />\n);",
+          "template": [
+            "const MultiTab = () => (\n  <ChartTabs",
+            {
+              "kind": "attr",
+              "arg": "value",
+              "text": "\n    value=\"tab1\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onChange",
+              "text": "\n    onChange={(id: string) => console.log('Tab changed:', id)}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "items",
+              "text": "\n    items={[\n      { id: 'tab1', label: 'Revenue', value: '$1.2M', onClick: () => {} },\n      { id: 'tab2', label: 'Costs', value: '$800K', onClick: () => {} },\n      { id: 'tab3', label: 'Profit', value: '$400K', onClick: () => {} },\n    ]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "value",
+                "onChange",
+                "items"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "charts-shared-charttabs--scrollable": {
+          "id": "charts-shared-charttabs--scrollable",
+          "name": "Scrollable",
+          "snippet": "const Scrollable = () => (\n  <ChartTabs\n    value=\"tab1\"\n    onChange={(id: string) => console.log('Tab changed:', id)}\n    items={[\n      ...mockItems,\n      { id: 'tab4', label: 'New Customers', value: '150', onClick: () => {} },\n      { id: 'tab5', label: 'Churn Rate', value: '5%', onClick: () => {} },\n      { id: 'tab6', label: 'LTV', value: '$2.5K', onClick: () => {} },\n      { id: 'tab7', label: 'CAC', value: '$500', onClick: () => {} },\n    ]}\n  />\n);",
+          "template": [
+            "const Scrollable = () => (\n  <ChartTabs",
+            {
+              "kind": "attr",
+              "arg": "value",
+              "text": "\n    value=\"tab1\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onChange",
+              "text": "\n    onChange={(id: string) => console.log('Tab changed:', id)}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "items",
+              "text": "\n    items={[\n      ...mockItems,\n      { id: 'tab4', label: 'New Customers', value: '150', onClick: () => {} },\n      { id: 'tab5', label: 'Churn Rate', value: '5%', onClick: () => {} },\n      { id: 'tab6', label: 'LTV', value: '$2.5K', onClick: () => {} },\n      { id: 'tab7', label: 'CAC', value: '$500', onClick: () => {} },\n    ]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "value",
+                "onChange",
+                "items"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ],
+          "warning": "Incomplete snippet: `mockItems` could not be resolved statically."
+        },
+        "charts-shared-charttabs--playground": {
+          "id": "charts-shared-charttabs--playground",
+          "name": "Playground",
+          "snippet": "const Playground = (args) => {\n  const [{ value }, updateArgs] = useArgs<typeof args>();\n\n  const handleChange = (id: string) => {\n    updateArgs({\n      value: id,\n      items: args.items.map((item) => ({ ...item, isActive: item.id === id })),\n    });\n  };\n\n  return (\n    <ChartTabs\n      value={value}\n      onChange={handleChange}\n      items={args.items.map((item) => ({ ...item, isActive: item.id === value }))}\n    />\n  );\n};",
+          "template": [
+            "const Playground = (args) => {\n  const [{ value }, updateArgs] = useArgs<typeof args>();\n\n  const handleChange = (id: string) => {\n    updateArgs({\n      value: id,\n      items: args.items.map((item) => ({ ...item, isActive: item.id === id })),\n    });\n  };\n\n  return (\n    <ChartTabs",
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "value",
+                "onChange",
+                "items"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            "\n      value={value}\n      onChange={handleChange}\n      items={args.items.map((item) => ({ ...item, isActive: item.id === value }))}\n    />\n  );\n};"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

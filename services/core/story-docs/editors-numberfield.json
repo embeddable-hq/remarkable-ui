@@ -1,0 +1,455 @@
+{
+  "components": {
+    "editors-numberfield": {
+      "id": "editors-numberfield",
+      "name": "NumberField",
+      "path": "./src/components/editors/inputs/NumberField/NumberField.stories.tsx",
+      "import": "import { NumberField } from '@embeddable.com/remarkable-ui';\nimport { IconBoltFilled } from '@tabler/icons-react';",
+      "stories": {
+        "editors-numberfield--playground": {
+          "id": "editors-numberfield--playground",
+          "name": "Playground",
+          "snippet": "const Playground = (args) => {\n  const [, updateArgs] = useArgs();\n\n  return (\n    <NumberField\n      label=\"Label\" required value={null} disabled={false} clearable={false}\n      onChange={(val) => {\n        updateArgs({ value: val });\n        args.onChange?.(val);\n      }}\n    />\n  );\n};",
+          "template": [
+            "const Playground = (args) => {\n  const [, updateArgs] = useArgs();\n\n  return (\n    <NumberField",
+            {
+              "kind": "attr",
+              "arg": "label",
+              "text": "\n      label=\"Label\"",
+              "space": "\n      "
+            },
+            {
+              "kind": "attr",
+              "arg": "required",
+              "text": " required",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "value",
+              "text": " value={null}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "disabled",
+              "text": " disabled={false}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "clearable",
+              "text": " clearable={false}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "onChange",
+                "label",
+                "required",
+                "value",
+                "disabled",
+                "clearable"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            "\n      onChange={(val) => {\n        updateArgs({ value: val });\n        args.onChange?.(val);\n      }}\n    />\n  );\n};"
+          ]
+        },
+        "editors-numberfield--basic": {
+          "id": "editors-numberfield--basic",
+          "name": "Basic",
+          "snippet": "const Basic = () => (\n  <NumberField\n    label={undefined}\n    required={false}\n    value={null}\n    disabled={false}\n    clearable={false}\n    onChange={(value: number | null) => value}\n  />\n);",
+          "template": [
+            "const Basic = () => (\n  <NumberField",
+            {
+              "kind": "attr",
+              "arg": "label",
+              "text": "\n    label={undefined}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "required",
+              "text": "\n    required={false}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "value",
+              "text": "\n    value={null}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "disabled",
+              "text": "\n    disabled={false}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "clearable",
+              "text": "\n    clearable={false}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onChange",
+              "text": "\n    onChange={(value: number | null) => value}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "label",
+                "required",
+                "value",
+                "disabled",
+                "clearable",
+                "onChange"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "editors-numberfield--with-icons": {
+          "id": "editors-numberfield--with-icons",
+          "name": "With Icons",
+          "snippet": "const WithIcons = () => (\n  <NumberField\n    label={undefined}\n    required={false}\n    value={null}\n    disabled={false}\n    clearable={false}\n    onChange={(value: number | null) => value}\n    startIcon={IconBoltFilled}\n    endIcon={IconBoltFilled}\n  />\n);",
+          "template": [
+            "const WithIcons = () => (\n  <NumberField",
+            {
+              "kind": "attr",
+              "arg": "label",
+              "text": "\n    label={undefined}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "required",
+              "text": "\n    required={false}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "value",
+              "text": "\n    value={null}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "disabled",
+              "text": "\n    disabled={false}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "clearable",
+              "text": "\n    clearable={false}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onChange",
+              "text": "\n    onChange={(value: number | null) => value}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "startIcon",
+              "text": "\n    startIcon={IconBoltFilled}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "endIcon",
+              "text": "\n    endIcon={IconBoltFilled}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "label",
+                "required",
+                "value",
+                "disabled",
+                "clearable",
+                "onChange",
+                "startIcon",
+                "endIcon"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "editors-numberfield--disabled": {
+          "id": "editors-numberfield--disabled",
+          "name": "Disabled",
+          "snippet": "const Disabled = () => (\n  <NumberField\n    label={undefined}\n    required={false}\n    value={42}\n    disabled\n    clearable={false}\n    onChange={(value: number | null) => value}\n  />\n);",
+          "template": [
+            "const Disabled = () => (\n  <NumberField",
+            {
+              "kind": "attr",
+              "arg": "label",
+              "text": "\n    label={undefined}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "required",
+              "text": "\n    required={false}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "value",
+              "text": "\n    value={42}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "disabled",
+              "text": "\n    disabled",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "clearable",
+              "text": "\n    clearable={false}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onChange",
+              "text": "\n    onChange={(value: number | null) => value}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "label",
+                "required",
+                "value",
+                "disabled",
+                "clearable",
+                "onChange"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "editors-numberfield--clearable": {
+          "id": "editors-numberfield--clearable",
+          "name": "Clearable",
+          "snippet": "const Clearable = () => (\n  <NumberField\n    label={undefined}\n    required={false}\n    value={42}\n    disabled={false}\n    clearable\n    onChange={(value: number | null) => value}\n  />\n);",
+          "template": [
+            "const Clearable = () => (\n  <NumberField",
+            {
+              "kind": "attr",
+              "arg": "label",
+              "text": "\n    label={undefined}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "required",
+              "text": "\n    required={false}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "value",
+              "text": "\n    value={42}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "disabled",
+              "text": "\n    disabled={false}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "clearable",
+              "text": "\n    clearable",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onChange",
+              "text": "\n    onChange={(value: number | null) => value}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "label",
+                "required",
+                "value",
+                "disabled",
+                "clearable",
+                "onChange"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "editors-numberfield--with-error": {
+          "id": "editors-numberfield--with-error",
+          "name": "With Error",
+          "snippet": "const WithError = () => (\n  <NumberField\n    label={undefined}\n    required={false}\n    value={null}\n    disabled={false}\n    clearable={false}\n    onChange={(value: number | null) => value}\n    error\n  />\n);",
+          "template": [
+            "const WithError = () => (\n  <NumberField",
+            {
+              "kind": "attr",
+              "arg": "label",
+              "text": "\n    label={undefined}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "required",
+              "text": "\n    required={false}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "value",
+              "text": "\n    value={null}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "disabled",
+              "text": "\n    disabled={false}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "clearable",
+              "text": "\n    clearable={false}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onChange",
+              "text": "\n    onChange={(value: number | null) => value}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "error",
+              "text": "\n    error",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "label",
+                "required",
+                "value",
+                "disabled",
+                "clearable",
+                "onChange",
+                "error"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "editors-numberfield--with-error-message": {
+          "id": "editors-numberfield--with-error-message",
+          "name": "With Error Message",
+          "snippet": "const WithErrorMessage = () => (\n  <NumberField\n    label={undefined}\n    required={false}\n    value={null}\n    disabled={false}\n    clearable={false}\n    onChange={(value: number | null) => value}\n    errorMessage=\"Value is invalid\"\n  />\n);",
+          "template": [
+            "const WithErrorMessage = () => (\n  <NumberField",
+            {
+              "kind": "attr",
+              "arg": "label",
+              "text": "\n    label={undefined}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "required",
+              "text": "\n    required={false}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "value",
+              "text": "\n    value={null}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "disabled",
+              "text": "\n    disabled={false}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "clearable",
+              "text": "\n    clearable={false}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onChange",
+              "text": "\n    onChange={(value: number | null) => value}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "errorMessage",
+              "text": "\n    errorMessage=\"Value is invalid\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "label",
+                "required",
+                "value",
+                "disabled",
+                "clearable",
+                "onChange",
+                "errorMessage"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

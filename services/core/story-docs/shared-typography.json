@@ -1,0 +1,45 @@
+{
+  "components": {
+    "shared-typography": {
+      "id": "shared-typography",
+      "name": "Typography",
+      "path": "./src/components/shared/Typography/Typography.stories.tsx",
+      "import": "import { Typography } from '@embeddable.com/remarkable-ui';",
+      "stories": {
+        "shared-typography--default": {
+          "id": "shared-typography--default",
+          "name": "Default",
+          "snippet": "const Default = () => <Typography as=\"p\">Typography example</Typography>;",
+          "template": [
+            "const Default = () => <Typography",
+            {
+              "kind": "attr",
+              "arg": "as",
+              "text": " as=\"p\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "as",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "Typography example"
+            },
+            "</Typography>;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

@@ -1,0 +1,151 @@
+{
+  "components": {
+    "charts-table-tablepagination": {
+      "id": "charts-table-tablepagination",
+      "name": "TablePagination",
+      "path": "./src/components/charts/tables/Table/components/TablePagination/TablePagination.stories.tsx",
+      "import": "import { TablePagination } from '@embeddable.com/remarkable-ui';",
+      "stories": {
+        "charts-table-tablepagination--first-page": {
+          "id": "charts-table-tablepagination--first-page",
+          "name": "First Page",
+          "snippet": "const FirstPage = () => (\n  <TablePagination\n    pageSize={1}\n    page={0}\n    total={10}\n    onPageChange={(page: number) => console.log('Go to page:', page)}\n  />\n);",
+          "template": [
+            "const FirstPage = () => (\n  <TablePagination",
+            {
+              "kind": "attr",
+              "arg": "pageSize",
+              "text": "\n    pageSize={1}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "page",
+              "text": "\n    page={0}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "total",
+              "text": "\n    total={10}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onPageChange",
+              "text": "\n    onPageChange={(page: number) => console.log('Go to page:', page)}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "pageSize",
+                "page",
+                "total",
+                "onPageChange"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "charts-table-tablepagination--middle-page": {
+          "id": "charts-table-tablepagination--middle-page",
+          "name": "Middle Page",
+          "snippet": "const MiddlePage = () => (\n  <TablePagination\n    pageSize={1}\n    page={5}\n    total={10}\n    onPageChange={(page: number) => console.log('Go to page:', page)}\n  />\n);",
+          "template": [
+            "const MiddlePage = () => (\n  <TablePagination",
+            {
+              "kind": "attr",
+              "arg": "pageSize",
+              "text": "\n    pageSize={1}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "page",
+              "text": "\n    page={5}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "total",
+              "text": "\n    total={10}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onPageChange",
+              "text": "\n    onPageChange={(page: number) => console.log('Go to page:', page)}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "pageSize",
+                "page",
+                "total",
+                "onPageChange"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "charts-table-tablepagination--last-page": {
+          "id": "charts-table-tablepagination--last-page",
+          "name": "Last Page",
+          "snippet": "const LastPage = () => (\n  <TablePagination\n    pageSize={1}\n    page={9}\n    total={10}\n    onPageChange={(page: number) => console.log('Go to page:', page)}\n  />\n);",
+          "template": [
+            "const LastPage = () => (\n  <TablePagination",
+            {
+              "kind": "attr",
+              "arg": "pageSize",
+              "text": "\n    pageSize={1}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "page",
+              "text": "\n    page={9}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "total",
+              "text": "\n    total={10}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onPageChange",
+              "text": "\n    onPageChange={(page: number) => console.log('Go to page:', page)}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "pageSize",
+                "page",
+                "total",
+                "onPageChange"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

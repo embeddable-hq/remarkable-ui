@@ -1,0 +1,117 @@
+{
+  "components": {
+    "shared-markdowneditor": {
+      "id": "shared-markdowneditor",
+      "path": "./src/components/shared/MarkdownEditor/MarkdownEditor.stories.tsx",
+      "name": "MarkdownEditor",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "MarkdownEditor",
+        "exportName": "MarkdownEditor",
+        "filePath": "src/components/shared/MarkdownEditor/MarkdownEditor.tsx",
+        "props": {
+          "value": {
+            "name": "value",
+            "required": false,
+            "type": {
+              "name": "string | null | undefined"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "MarkdownEditorProps",
+              "fileName": "src/components/shared/MarkdownEditor/MarkdownEditor.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/shared/MarkdownEditor/MarkdownEditor.tsx"
+              }
+            ]
+          },
+          "onChange": {
+            "name": "onChange",
+            "required": false,
+            "type": {
+              "name": "(value: string) => void"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "MarkdownEditorProps",
+              "fileName": "src/components/shared/MarkdownEditor/MarkdownEditor.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/shared/MarkdownEditor/MarkdownEditor.tsx"
+              }
+            ]
+          },
+          "placeholder": {
+            "name": "placeholder",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "MarkdownEditorProps",
+              "fileName": "src/components/shared/MarkdownEditor/MarkdownEditor.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/shared/MarkdownEditor/MarkdownEditor.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "value": {
+          "name": "value",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "string | null | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "string | null | undefined"
+            }
+          }
+        },
+        "onChange": {
+          "name": "onChange",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "(value: string) => void"
+          },
+          "table": {
+            "type": {
+              "summary": "(value: string) => void"
+            }
+          }
+        },
+        "placeholder": {
+          "name": "placeholder",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        }
+      }
+    }
+  }
+}

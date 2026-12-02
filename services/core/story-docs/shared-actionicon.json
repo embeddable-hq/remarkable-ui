@@ -1,0 +1,77 @@
+{
+  "components": {
+    "shared-actionicon": {
+      "id": "shared-actionicon",
+      "name": "ActionIcon",
+      "path": "./src/components/shared/ActionIcon/ActionIcon.stories.tsx",
+      "import": "import { ActionIcon } from '@embeddable.com/remarkable-ui';\nimport { IconBoltFilled } from '@tabler/icons-react';",
+      "stories": {
+        "shared-actionicon--playground": {
+          "id": "shared-actionicon--playground",
+          "name": "Playground",
+          "snippet": "const Playground = () => <ActionIcon icon={IconBoltFilled} disabled={false} />;",
+          "template": [
+            "const Playground = () => <ActionIcon",
+            {
+              "kind": "attr",
+              "arg": "icon",
+              "text": " icon={IconBoltFilled}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "disabled",
+              "text": " disabled={false}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "icon",
+                "disabled"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "shared-actionicon--disabled": {
+          "id": "shared-actionicon--disabled",
+          "name": "Disabled",
+          "snippet": "const Disabled = () => <ActionIcon icon={IconBoltFilled} disabled />;",
+          "template": [
+            "const Disabled = () => <ActionIcon",
+            {
+              "kind": "attr",
+              "arg": "icon",
+              "text": " icon={IconBoltFilled}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "disabled",
+              "text": " disabled",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "icon",
+                "disabled"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

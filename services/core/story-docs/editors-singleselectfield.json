@@ -1,0 +1,818 @@
+{
+  "components": {
+    "editors-singleselectfield": {
+      "id": "editors-singleselectfield",
+      "name": "SingleSelectField",
+      "path": "./src/components/editors/selects/SingleSelectField/SingleSelectField.stories.tsx",
+      "import": "import { IconBoltFilled } from '@tabler/icons-react';\nimport { SingleSelectField } from '@embeddable.com/remarkable-ui';",
+      "stories": {
+        "editors-singleselectfield--playground": {
+          "id": "editors-singleselectfield--playground",
+          "name": "Playground",
+          "snippet": "const Playground = (args) => {\n  const [, updateArgs] = useArgs();\n\n  return (\n    <SingleSelectField\n      label=\"Label\" required value=\"\" disabled={false} searchable={false} clearable={false} options={[\n        {\n          startIcon: <IconBoltFilled />,\n          value: 'red',\n          label: 'Red',\n          rightLabel: 'This is color Red',\n          endIcon: <IconBoltFilled />,\n        },\n        {\n          startIcon: <IconBoltFilled />,\n          value: 'green',\n          label: 'Green',\n          rightLabel: 'This is color Green',\n          endIcon: <IconBoltFilled />,\n        },\n        {\n          startIcon: <IconBoltFilled />,\n          value: 'blue',\n          label: 'Blue',\n          rightLabel: 'This is color Blue',\n          endIcon: <IconBoltFilled />,\n        },\n        {\n          startIcon: <IconBoltFilled />,\n          value: 'yellow',\n          label: 'Yellow',\n          rightLabel: 'This is color Yellow',\n          endIcon: <IconBoltFilled />,\n        },\n        {\n          startIcon: <IconBoltFilled />,\n          value: 'orange',\n          label: 'Orange',\n          rightLabel: 'This is color Orange',\n          endIcon: <IconBoltFilled />,\n        },\n        {\n          startIcon: <IconBoltFilled />,\n          value: 'purple',\n          label: 'Purple',\n          rightLabel: 'This is color Purple',\n          endIcon: <IconBoltFilled />,\n        },\n        {\n          startIcon: <IconBoltFilled />,\n          value: 'pink',\n          label: 'Pink',\n          rightLabel: 'This is color Pink',\n          endIcon: <IconBoltFilled />,\n        },\n        {\n          startIcon: <IconBoltFilled />,\n          value: 'brown',\n          label: 'Brown',\n          rightLabel: 'This is color Brown',\n          endIcon: <IconBoltFilled />,\n        },\n        {\n          startIcon: <IconBoltFilled />,\n          value: 'gray',\n          label: 'Gray',\n          rightLabel: 'This is color Gray',\n          endIcon: <IconBoltFilled />,\n        },\n        {\n          startIcon: <IconBoltFilled />,\n          value: 'black',\n          label: 'Black',\n          rightLabel: 'This is color Black',\n          endIcon: <IconBoltFilled />,\n        },\n      ]}\n      onChange={(val) => {\n        updateArgs({ value: val });\n        args.onChange?.(val);\n      }}\n    />\n  );\n};",
+          "template": [
+            "const Playground = (args) => {\n  const [, updateArgs] = useArgs();\n\n  return (\n    <SingleSelectField",
+            {
+              "kind": "attr",
+              "arg": "label",
+              "text": "\n      label=\"Label\"",
+              "space": "\n      "
+            },
+            {
+              "kind": "attr",
+              "arg": "required",
+              "text": " required",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "value",
+              "text": " value=\"\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "disabled",
+              "text": " disabled={false}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "searchable",
+              "text": " searchable={false}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "clearable",
+              "text": " clearable={false}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "options",
+              "text": " options={[\n        {\n          startIcon: <IconBoltFilled />,\n          value: 'red',\n          label: 'Red',\n          rightLabel: 'This is color Red',\n          endIcon: <IconBoltFilled />,\n        },\n        {\n          startIcon: <IconBoltFilled />,\n          value: 'green',\n          label: 'Green',\n          rightLabel: 'This is color Green',\n          endIcon: <IconBoltFilled />,\n        },\n        {\n          startIcon: <IconBoltFilled />,\n          value: 'blue',\n          label: 'Blue',\n          rightLabel: 'This is color Blue',\n          endIcon: <IconBoltFilled />,\n        },\n        {\n          startIcon: <IconBoltFilled />,\n          value: 'yellow',\n          label: 'Yellow',\n          rightLabel: 'This is color Yellow',\n          endIcon: <IconBoltFilled />,\n        },\n        {\n          startIcon: <IconBoltFilled />,\n          value: 'orange',\n          label: 'Orange',\n          rightLabel: 'This is color Orange',\n          endIcon: <IconBoltFilled />,\n        },\n        {\n          startIcon: <IconBoltFilled />,\n          value: 'purple',\n          label: 'Purple',\n          rightLabel: 'This is color Purple',\n          endIcon: <IconBoltFilled />,\n        },\n        {\n          startIcon: <IconBoltFilled />,\n          value: 'pink',\n          label: 'Pink',\n          rightLabel: 'This is color Pink',\n          endIcon: <IconBoltFilled />,\n        },\n        {\n          startIcon: <IconBoltFilled />,\n          value: 'brown',\n          label: 'Brown',\n          rightLabel: 'This is color Brown',\n          endIcon: <IconBoltFilled />,\n        },\n        {\n          startIcon: <IconBoltFilled />,\n          value: 'gray',\n          label: 'Gray',\n          rightLabel: 'This is color Gray',\n          endIcon: <IconBoltFilled />,\n        },\n        {\n          startIcon: <IconBoltFilled />,\n          value: 'black',\n          label: 'Black',\n          rightLabel: 'This is color Black',\n          endIcon: <IconBoltFilled />,\n        },\n      ]}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "onChange",
+                "label",
+                "required",
+                "value",
+                "disabled",
+                "searchable",
+                "clearable",
+                "options"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            "\n      onChange={(val) => {\n        updateArgs({ value: val });\n        args.onChange?.(val);\n      }}\n    />\n  );\n};"
+          ]
+        },
+        "editors-singleselectfield--basic": {
+          "id": "editors-singleselectfield--basic",
+          "name": "Basic",
+          "snippet": "const Basic = () => (\n  <SingleSelectField\n    label={undefined}\n    required={false}\n    value=\"\"\n    disabled={false}\n    searchable={false}\n    clearable={false}\n    options={[\n      {\n        startIcon: <IconBoltFilled />,\n        value: 'red',\n        label: 'Red',\n        rightLabel: 'This is color Red',\n        endIcon: <IconBoltFilled />,\n      },\n      {\n        startIcon: <IconBoltFilled />,\n        value: 'green',\n        label: 'Green',\n        rightLabel: 'This is color Green',\n        endIcon: <IconBoltFilled />,\n      },\n      {\n        startIcon: <IconBoltFilled />,\n        value: 'blue',\n        label: 'Blue',\n        rightLabel: 'This is color Blue',\n        endIcon: <IconBoltFilled />,\n      },\n      {\n        startIcon: <IconBoltFilled />,\n        value: 'yellow',\n        label: 'Yellow',\n        rightLabel: 'This is color Yellow',\n        endIcon: <IconBoltFilled />,\n      },\n      {\n        startIcon: <IconBoltFilled />,\n        value: 'orange',\n        label: 'Orange',\n        rightLabel: 'This is color Orange',\n        endIcon: <IconBoltFilled />,\n      },\n      {\n        startIcon: <IconBoltFilled />,\n        value: 'purple',\n        label: 'Purple',\n        rightLabel: 'This is color Purple',\n        endIcon: <IconBoltFilled />,\n      },\n      {\n        startIcon: <IconBoltFilled />,\n        value: 'pink',\n        label: 'Pink',\n        rightLabel: 'This is color Pink',\n        endIcon: <IconBoltFilled />,\n      },\n      {\n        startIcon: <IconBoltFilled />,\n        value: 'brown',\n        label: 'Brown',\n        rightLabel: 'This is color Brown',\n        endIcon: <IconBoltFilled />,\n      },\n      {\n        startIcon: <IconBoltFilled />,\n        value: 'gray',\n        label: 'Gray',\n        rightLabel: 'This is color Gray',\n        endIcon: <IconBoltFilled />,\n      },\n      {\n        startIcon: <IconBoltFilled />,\n        value: 'black',\n        label: 'Black',\n        rightLabel: 'This is color Black',\n        endIcon: <IconBoltFilled />,\n      },\n    ]}\n    onChange={(value) => value}\n  />\n);",
+          "template": [
+            "const Basic = () => (\n  <SingleSelectField",
+            {
+              "kind": "attr",
+              "arg": "label",
+              "text": "\n    label={undefined}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "required",
+              "text": "\n    required={false}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "value",
+              "text": "\n    value=\"\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "disabled",
+              "text": "\n    disabled={false}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "searchable",
+              "text": "\n    searchable={false}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "clearable",
+              "text": "\n    clearable={false}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "options",
+              "text": "\n    options={[\n      {\n        startIcon: <IconBoltFilled />,\n        value: 'red',\n        label: 'Red',\n        rightLabel: 'This is color Red',\n        endIcon: <IconBoltFilled />,\n      },\n      {\n        startIcon: <IconBoltFilled />,\n        value: 'green',\n        label: 'Green',\n        rightLabel: 'This is color Green',\n        endIcon: <IconBoltFilled />,\n      },\n      {\n        startIcon: <IconBoltFilled />,\n        value: 'blue',\n        label: 'Blue',\n        rightLabel: 'This is color Blue',\n        endIcon: <IconBoltFilled />,\n      },\n      {\n        startIcon: <IconBoltFilled />,\n        value: 'yellow',\n        label: 'Yellow',\n        rightLabel: 'This is color Yellow',\n        endIcon: <IconBoltFilled />,\n      },\n      {\n        startIcon: <IconBoltFilled />,\n        value: 'orange',\n        label: 'Orange',\n        rightLabel: 'This is color Orange',\n        endIcon: <IconBoltFilled />,\n      },\n      {\n        startIcon: <IconBoltFilled />,\n        value: 'purple',\n        label: 'Purple',\n        rightLabel: 'This is color Purple',\n        endIcon: <IconBoltFilled />,\n      },\n      {\n        startIcon: <IconBoltFilled />,\n        value: 'pink',\n        label: 'Pink',\n        rightLabel: 'This is color Pink',\n        endIcon: <IconBoltFilled />,\n      },\n      {\n        startIcon: <IconBoltFilled />,\n        value: 'brown',\n        label: 'Brown',\n        rightLabel: 'This is color Brown',\n        endIcon: <IconBoltFilled />,\n      },\n      {\n        startIcon: <IconBoltFilled />,\n        value: 'gray',\n        label: 'Gray',\n        rightLabel: 'This is color Gray',\n        endIcon: <IconBoltFilled />,\n      },\n      {\n        startIcon: <IconBoltFilled />,\n        value: 'black',\n        label: 'Black',\n        rightLabel: 'This is color Black',\n        endIcon: <IconBoltFilled />,\n      },\n    ]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onChange",
+              "text": "\n    onChange={(value) => value}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "label",
+                "required",
+                "value",
+                "disabled",
+                "searchable",
+                "clearable",
+                "options",
+                "onChange"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "editors-singleselectfield--with-icons": {
+          "id": "editors-singleselectfield--with-icons",
+          "name": "With Icons",
+          "snippet": "const WithIcons = () => (\n  <SingleSelectField\n    label={undefined}\n    required={false}\n    value=\"\"\n    disabled={false}\n    searchable={false}\n    clearable={false}\n    options={[\n      {\n        startIcon: <IconBoltFilled />,\n        value: 'red',\n        label: 'Red',\n        rightLabel: 'This is color Red',\n        endIcon: <IconBoltFilled />,\n      },\n      {\n        startIcon: <IconBoltFilled />,\n        value: 'green',\n        label: 'Green',\n        rightLabel: 'This is color Green',\n        endIcon: <IconBoltFilled />,\n      },\n      {\n        startIcon: <IconBoltFilled />,\n        value: 'blue',\n        label: 'Blue',\n        rightLabel: 'This is color Blue',\n        endIcon: <IconBoltFilled />,\n      },\n      {\n        startIcon: <IconBoltFilled />,\n        value: 'yellow',\n        label: 'Yellow',\n        rightLabel: 'This is color Yellow',\n        endIcon: <IconBoltFilled />,\n      },\n      {\n        startIcon: <IconBoltFilled />,\n        value: 'orange',\n        label: 'Orange',\n        rightLabel: 'This is color Orange',\n        endIcon: <IconBoltFilled />,\n      },\n      {\n        startIcon: <IconBoltFilled />,\n        value: 'purple',\n        label: 'Purple',\n        rightLabel: 'This is color Purple',\n        endIcon: <IconBoltFilled />,\n      },\n      {\n        startIcon: <IconBoltFilled />,\n        value: 'pink',\n        label: 'Pink',\n        rightLabel: 'This is color Pink',\n        endIcon: <IconBoltFilled />,\n      },\n      {\n        startIcon: <IconBoltFilled />,\n        value: 'brown',\n        label: 'Brown',\n        rightLabel: 'This is color Brown',\n        endIcon: <IconBoltFilled />,\n      },\n      {\n        startIcon: <IconBoltFilled />,\n        value: 'gray',\n        label: 'Gray',\n        rightLabel: 'This is color Gray',\n        endIcon: <IconBoltFilled />,\n      },\n      {\n        startIcon: <IconBoltFilled />,\n        value: 'black',\n        label: 'Black',\n        rightLabel: 'This is color Black',\n        endIcon: <IconBoltFilled />,\n      },\n    ]}\n    onChange={(value) => value}\n    startIcon={IconBoltFilled}\n  />\n);",
+          "template": [
+            "const WithIcons = () => (\n  <SingleSelectField",
+            {
+              "kind": "attr",
+              "arg": "label",
+              "text": "\n    label={undefined}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "required",
+              "text": "\n    required={false}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "value",
+              "text": "\n    value=\"\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "disabled",
+              "text": "\n    disabled={false}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "searchable",
+              "text": "\n    searchable={false}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "clearable",
+              "text": "\n    clearable={false}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "options",
+              "text": "\n    options={[\n      {\n        startIcon: <IconBoltFilled />,\n        value: 'red',\n        label: 'Red',\n        rightLabel: 'This is color Red',\n        endIcon: <IconBoltFilled />,\n      },\n      {\n        startIcon: <IconBoltFilled />,\n        value: 'green',\n        label: 'Green',\n        rightLabel: 'This is color Green',\n        endIcon: <IconBoltFilled />,\n      },\n      {\n        startIcon: <IconBoltFilled />,\n        value: 'blue',\n        label: 'Blue',\n        rightLabel: 'This is color Blue',\n        endIcon: <IconBoltFilled />,\n      },\n      {\n        startIcon: <IconBoltFilled />,\n        value: 'yellow',\n        label: 'Yellow',\n        rightLabel: 'This is color Yellow',\n        endIcon: <IconBoltFilled />,\n      },\n      {\n        startIcon: <IconBoltFilled />,\n        value: 'orange',\n        label: 'Orange',\n        rightLabel: 'This is color Orange',\n        endIcon: <IconBoltFilled />,\n      },\n      {\n        startIcon: <IconBoltFilled />,\n        value: 'purple',\n        label: 'Purple',\n        rightLabel: 'This is color Purple',\n        endIcon: <IconBoltFilled />,\n      },\n      {\n        startIcon: <IconBoltFilled />,\n        value: 'pink',\n        label: 'Pink',\n        rightLabel: 'This is color Pink',\n        endIcon: <IconBoltFilled />,\n      },\n      {\n        startIcon: <IconBoltFilled />,\n        value: 'brown',\n        label: 'Brown',\n        rightLabel: 'This is color Brown',\n        endIcon: <IconBoltFilled />,\n      },\n      {\n        startIcon: <IconBoltFilled />,\n        value: 'gray',\n        label: 'Gray',\n        rightLabel: 'This is color Gray',\n        endIcon: <IconBoltFilled />,\n      },\n      {\n        startIcon: <IconBoltFilled />,\n        value: 'black',\n        label: 'Black',\n        rightLabel: 'This is color Black',\n        endIcon: <IconBoltFilled />,\n      },\n    ]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onChange",
+              "text": "\n    onChange={(value) => value}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "startIcon",
+              "text": "\n    startIcon={IconBoltFilled}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "label",
+                "required",
+                "value",
+                "disabled",
+                "searchable",
+                "clearable",
+                "options",
+                "onChange",
+                "startIcon"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "editors-singleselectfield--disabled": {
+          "id": "editors-singleselectfield--disabled",
+          "name": "Disabled",
+          "snippet": "const Disabled = () => (\n  <SingleSelectField\n    label={undefined}\n    required={false}\n    value=\"\"\n    disabled\n    searchable={false}\n    clearable={false}\n    options={[\n      {\n        startIcon: <IconBoltFilled />,\n        value: 'red',\n        label: 'Red',\n        rightLabel: 'This is color Red',\n        endIcon: <IconBoltFilled />,\n      },\n      {\n        startIcon: <IconBoltFilled />,\n        value: 'green',\n        label: 'Green',\n        rightLabel: 'This is color Green',\n        endIcon: <IconBoltFilled />,\n      },\n      {\n        startIcon: <IconBoltFilled />,\n        value: 'blue',\n        label: 'Blue',\n        rightLabel: 'This is color Blue',\n        endIcon: <IconBoltFilled />,\n      },\n      {\n        startIcon: <IconBoltFilled />,\n        value: 'yellow',\n        label: 'Yellow',\n        rightLabel: 'This is color Yellow',\n        endIcon: <IconBoltFilled />,\n      },\n      {\n        startIcon: <IconBoltFilled />,\n        value: 'orange',\n        label: 'Orange',\n        rightLabel: 'This is color Orange',\n        endIcon: <IconBoltFilled />,\n      },\n      {\n        startIcon: <IconBoltFilled />,\n        value: 'purple',\n        label: 'Purple',\n        rightLabel: 'This is color Purple',\n        endIcon: <IconBoltFilled />,\n      },\n      {\n        startIcon: <IconBoltFilled />,\n        value: 'pink',\n        label: 'Pink',\n        rightLabel: 'This is color Pink',\n        endIcon: <IconBoltFilled />,\n      },\n      {\n        startIcon: <IconBoltFilled />,\n        value: 'brown',\n        label: 'Brown',\n        rightLabel: 'This is color Brown',\n        endIcon: <IconBoltFilled />,\n      },\n      {\n        startIcon: <IconBoltFilled />,\n        value: 'gray',\n        label: 'Gray',\n        rightLabel: 'This is color Gray',\n        endIcon: <IconBoltFilled />,\n      },\n      {\n        startIcon: <IconBoltFilled />,\n        value: 'black',\n        label: 'Black',\n        rightLabel: 'This is color Black',\n        endIcon: <IconBoltFilled />,\n      },\n    ]}\n    onChange={(value) => value}\n  />\n);",
+          "template": [
+            "const Disabled = () => (\n  <SingleSelectField",
+            {
+              "kind": "attr",
+              "arg": "label",
+              "text": "\n    label={undefined}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "required",
+              "text": "\n    required={false}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "value",
+              "text": "\n    value=\"\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "disabled",
+              "text": "\n    disabled",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "searchable",
+              "text": "\n    searchable={false}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "clearable",
+              "text": "\n    clearable={false}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "options",
+              "text": "\n    options={[\n      {\n        startIcon: <IconBoltFilled />,\n        value: 'red',\n        label: 'Red',\n        rightLabel: 'This is color Red',\n        endIcon: <IconBoltFilled />,\n      },\n      {\n        startIcon: <IconBoltFilled />,\n        value: 'green',\n        label: 'Green',\n        rightLabel: 'This is color Green',\n        endIcon: <IconBoltFilled />,\n      },\n      {\n        startIcon: <IconBoltFilled />,\n        value: 'blue',\n        label: 'Blue',\n        rightLabel: 'This is color Blue',\n        endIcon: <IconBoltFilled />,\n      },\n      {\n        startIcon: <IconBoltFilled />,\n        value: 'yellow',\n        label: 'Yellow',\n        rightLabel: 'This is color Yellow',\n        endIcon: <IconBoltFilled />,\n      },\n      {\n        startIcon: <IconBoltFilled />,\n        value: 'orange',\n        label: 'Orange',\n        rightLabel: 'This is color Orange',\n        endIcon: <IconBoltFilled />,\n      },\n      {\n        startIcon: <IconBoltFilled />,\n        value: 'purple',\n        label: 'Purple',\n        rightLabel: 'This is color Purple',\n        endIcon: <IconBoltFilled />,\n      },\n      {\n        startIcon: <IconBoltFilled />,\n        value: 'pink',\n        label: 'Pink',\n        rightLabel: 'This is color Pink',\n        endIcon: <IconBoltFilled />,\n      },\n      {\n        startIcon: <IconBoltFilled />,\n        value: 'brown',\n        label: 'Brown',\n        rightLabel: 'This is color Brown',\n        endIcon: <IconBoltFilled />,\n      },\n      {\n        startIcon: <IconBoltFilled />,\n        value: 'gray',\n        label: 'Gray',\n        rightLabel: 'This is color Gray',\n        endIcon: <IconBoltFilled />,\n      },\n      {\n        startIcon: <IconBoltFilled />,\n        value: 'black',\n        label: 'Black',\n        rightLabel: 'This is color Black',\n        endIcon: <IconBoltFilled />,\n      },\n    ]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onChange",
+              "text": "\n    onChange={(value) => value}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "label",
+                "required",
+                "value",
+                "disabled",
+                "searchable",
+                "clearable",
+                "options",
+                "onChange"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "editors-singleselectfield--clearable": {
+          "id": "editors-singleselectfield--clearable",
+          "name": "Clearable",
+          "snippet": "const Clearable = () => (\n  <SingleSelectField\n    label={undefined}\n    required={false}\n    value=\"red\"\n    disabled={false}\n    searchable={false}\n    clearable\n    options={[\n      {\n        startIcon: <IconBoltFilled />,\n        value: 'red',\n        label: 'Red',\n        rightLabel: 'This is color Red',\n        endIcon: <IconBoltFilled />,\n      },\n      {\n        startIcon: <IconBoltFilled />,\n        value: 'green',\n        label: 'Green',\n        rightLabel: 'This is color Green',\n        endIcon: <IconBoltFilled />,\n      },\n      {\n        startIcon: <IconBoltFilled />,\n        value: 'blue',\n        label: 'Blue',\n        rightLabel: 'This is color Blue',\n        endIcon: <IconBoltFilled />,\n      },\n      {\n        startIcon: <IconBoltFilled />,\n        value: 'yellow',\n        label: 'Yellow',\n        rightLabel: 'This is color Yellow',\n        endIcon: <IconBoltFilled />,\n      },\n      {\n        startIcon: <IconBoltFilled />,\n        value: 'orange',\n        label: 'Orange',\n        rightLabel: 'This is color Orange',\n        endIcon: <IconBoltFilled />,\n      },\n      {\n        startIcon: <IconBoltFilled />,\n        value: 'purple',\n        label: 'Purple',\n        rightLabel: 'This is color Purple',\n        endIcon: <IconBoltFilled />,\n      },\n      {\n        startIcon: <IconBoltFilled />,\n        value: 'pink',\n        label: 'Pink',\n        rightLabel: 'This is color Pink',\n        endIcon: <IconBoltFilled />,\n      },\n      {\n        startIcon: <IconBoltFilled />,\n        value: 'brown',\n        label: 'Brown',\n        rightLabel: 'This is color Brown',\n        endIcon: <IconBoltFilled />,\n      },\n      {\n        startIcon: <IconBoltFilled />,\n        value: 'gray',\n        label: 'Gray',\n        rightLabel: 'This is color Gray',\n        endIcon: <IconBoltFilled />,\n      },\n      {\n        startIcon: <IconBoltFilled />,\n        value: 'black',\n        label: 'Black',\n        rightLabel: 'This is color Black',\n        endIcon: <IconBoltFilled />,\n      },\n    ]}\n    onChange={(value) => value}\n  />\n);",
+          "template": [
+            "const Clearable = () => (\n  <SingleSelectField",
+            {
+              "kind": "attr",
+              "arg": "label",
+              "text": "\n    label={undefined}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "required",
+              "text": "\n    required={false}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "value",
+              "text": "\n    value=\"red\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "disabled",
+              "text": "\n    disabled={false}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "searchable",
+              "text": "\n    searchable={false}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "clearable",
+              "text": "\n    clearable",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "options",
+              "text": "\n    options={[\n      {\n        startIcon: <IconBoltFilled />,\n        value: 'red',\n        label: 'Red',\n        rightLabel: 'This is color Red',\n        endIcon: <IconBoltFilled />,\n      },\n      {\n        startIcon: <IconBoltFilled />,\n        value: 'green',\n        label: 'Green',\n        rightLabel: 'This is color Green',\n        endIcon: <IconBoltFilled />,\n      },\n      {\n        startIcon: <IconBoltFilled />,\n        value: 'blue',\n        label: 'Blue',\n        rightLabel: 'This is color Blue',\n        endIcon: <IconBoltFilled />,\n      },\n      {\n        startIcon: <IconBoltFilled />,\n        value: 'yellow',\n        label: 'Yellow',\n        rightLabel: 'This is color Yellow',\n        endIcon: <IconBoltFilled />,\n      },\n      {\n        startIcon: <IconBoltFilled />,\n        value: 'orange',\n        label: 'Orange',\n        rightLabel: 'This is color Orange',\n        endIcon: <IconBoltFilled />,\n      },\n      {\n        startIcon: <IconBoltFilled />,\n        value: 'purple',\n        label: 'Purple',\n        rightLabel: 'This is color Purple',\n        endIcon: <IconBoltFilled />,\n      },\n      {\n        startIcon: <IconBoltFilled />,\n        value: 'pink',\n        label: 'Pink',\n        rightLabel: 'This is color Pink',\n        endIcon: <IconBoltFilled />,\n      },\n      {\n        startIcon: <IconBoltFilled />,\n        value: 'brown',\n        label: 'Brown',\n        rightLabel: 'This is color Brown',\n        endIcon: <IconBoltFilled />,\n      },\n      {\n        startIcon: <IconBoltFilled />,\n        value: 'gray',\n        label: 'Gray',\n        rightLabel: 'This is color Gray',\n        endIcon: <IconBoltFilled />,\n      },\n      {\n        startIcon: <IconBoltFilled />,\n        value: 'black',\n        label: 'Black',\n        rightLabel: 'This is color Black',\n        endIcon: <IconBoltFilled />,\n      },\n    ]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onChange",
+              "text": "\n    onChange={(value) => value}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "label",
+                "required",
+                "value",
+                "disabled",
+                "searchable",
+                "clearable",
+                "options",
+                "onChange"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "editors-singleselectfield--searchable": {
+          "id": "editors-singleselectfield--searchable",
+          "name": "Searchable",
+          "snippet": "const Searchable = () => (\n  <SingleSelectField\n    label={undefined}\n    required={false}\n    value=\"\"\n    disabled={false}\n    searchable\n    clearable={false}\n    options={[\n      {\n        startIcon: <IconBoltFilled />,\n        value: 'red',\n        label: 'Red',\n        rightLabel: 'This is color Red',\n        endIcon: <IconBoltFilled />,\n      },\n      {\n        startIcon: <IconBoltFilled />,\n        value: 'green',\n        label: 'Green',\n        rightLabel: 'This is color Green',\n        endIcon: <IconBoltFilled />,\n      },\n      {\n        startIcon: <IconBoltFilled />,\n        value: 'blue',\n        label: 'Blue',\n        rightLabel: 'This is color Blue',\n        endIcon: <IconBoltFilled />,\n      },\n      {\n        startIcon: <IconBoltFilled />,\n        value: 'yellow',\n        label: 'Yellow',\n        rightLabel: 'This is color Yellow',\n        endIcon: <IconBoltFilled />,\n      },\n      {\n        startIcon: <IconBoltFilled />,\n        value: 'orange',\n        label: 'Orange',\n        rightLabel: 'This is color Orange',\n        endIcon: <IconBoltFilled />,\n      },\n      {\n        startIcon: <IconBoltFilled />,\n        value: 'purple',\n        label: 'Purple',\n        rightLabel: 'This is color Purple',\n        endIcon: <IconBoltFilled />,\n      },\n      {\n        startIcon: <IconBoltFilled />,\n        value: 'pink',\n        label: 'Pink',\n        rightLabel: 'This is color Pink',\n        endIcon: <IconBoltFilled />,\n      },\n      {\n        startIcon: <IconBoltFilled />,\n        value: 'brown',\n        label: 'Brown',\n        rightLabel: 'This is color Brown',\n        endIcon: <IconBoltFilled />,\n      },\n      {\n        startIcon: <IconBoltFilled />,\n        value: 'gray',\n        label: 'Gray',\n        rightLabel: 'This is color Gray',\n        endIcon: <IconBoltFilled />,\n      },\n      {\n        startIcon: <IconBoltFilled />,\n        value: 'black',\n        label: 'Black',\n        rightLabel: 'This is color Black',\n        endIcon: <IconBoltFilled />,\n      },\n    ]}\n    onChange={(value) => value}\n  />\n);",
+          "template": [
+            "const Searchable = () => (\n  <SingleSelectField",
+            {
+              "kind": "attr",
+              "arg": "label",
+              "text": "\n    label={undefined}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "required",
+              "text": "\n    required={false}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "value",
+              "text": "\n    value=\"\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "disabled",
+              "text": "\n    disabled={false}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "searchable",
+              "text": "\n    searchable",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "clearable",
+              "text": "\n    clearable={false}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "options",
+              "text": "\n    options={[\n      {\n        startIcon: <IconBoltFilled />,\n        value: 'red',\n        label: 'Red',\n        rightLabel: 'This is color Red',\n        endIcon: <IconBoltFilled />,\n      },\n      {\n        startIcon: <IconBoltFilled />,\n        value: 'green',\n        label: 'Green',\n        rightLabel: 'This is color Green',\n        endIcon: <IconBoltFilled />,\n      },\n      {\n        startIcon: <IconBoltFilled />,\n        value: 'blue',\n        label: 'Blue',\n        rightLabel: 'This is color Blue',\n        endIcon: <IconBoltFilled />,\n      },\n      {\n        startIcon: <IconBoltFilled />,\n        value: 'yellow',\n        label: 'Yellow',\n        rightLabel: 'This is color Yellow',\n        endIcon: <IconBoltFilled />,\n      },\n      {\n        startIcon: <IconBoltFilled />,\n        value: 'orange',\n        label: 'Orange',\n        rightLabel: 'This is color Orange',\n        endIcon: <IconBoltFilled />,\n      },\n      {\n        startIcon: <IconBoltFilled />,\n        value: 'purple',\n        label: 'Purple',\n        rightLabel: 'This is color Purple',\n        endIcon: <IconBoltFilled />,\n      },\n      {\n        startIcon: <IconBoltFilled />,\n        value: 'pink',\n        label: 'Pink',\n        rightLabel: 'This is color Pink',\n        endIcon: <IconBoltFilled />,\n      },\n      {\n        startIcon: <IconBoltFilled />,\n        value: 'brown',\n        label: 'Brown',\n        rightLabel: 'This is color Brown',\n        endIcon: <IconBoltFilled />,\n      },\n      {\n        startIcon: <IconBoltFilled />,\n        value: 'gray',\n        label: 'Gray',\n        rightLabel: 'This is color Gray',\n        endIcon: <IconBoltFilled />,\n      },\n      {\n        startIcon: <IconBoltFilled />,\n        value: 'black',\n        label: 'Black',\n        rightLabel: 'This is color Black',\n        endIcon: <IconBoltFilled />,\n      },\n    ]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onChange",
+              "text": "\n    onChange={(value) => value}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "label",
+                "required",
+                "value",
+                "disabled",
+                "searchable",
+                "clearable",
+                "options",
+                "onChange"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "editors-singleselectfield--with-categories": {
+          "id": "editors-singleselectfield--with-categories",
+          "name": "With Categories",
+          "snippet": "const WithCategories = () => (\n  <SingleSelectField\n    label={undefined}\n    required={false}\n    value=\"\"\n    disabled={false}\n    searchable={false}\n    clearable={false}\n    options={[\n      {\n        startIcon: <IconBoltFilled />,\n        value: 'red',\n        label: 'Red',\n        rightLabel: 'This is color Red',\n        endIcon: <IconBoltFilled />,\n        category: 'Warm Colors',\n      },\n      {\n        startIcon: <IconBoltFilled />,\n        value: 'green',\n        label: 'Green',\n        rightLabel: 'This is color Green',\n        endIcon: <IconBoltFilled />,\n        category: 'Cool Colors',\n      },\n      {\n        startIcon: <IconBoltFilled />,\n        value: 'blue',\n        label: 'Blue',\n        rightLabel: 'This is color Blue',\n        endIcon: <IconBoltFilled />,\n        category: 'Cool Colors',\n      },\n      {\n        startIcon: <IconBoltFilled />,\n        value: 'yellow',\n        label: 'Yellow',\n        rightLabel: 'This is color Yellow',\n        endIcon: <IconBoltFilled />,\n        category: 'Warm Colors',\n      },\n      {\n        startIcon: <IconBoltFilled />,\n        value: 'orange',\n        label: 'Orange',\n        rightLabel: 'This is color Orange',\n        endIcon: <IconBoltFilled />,\n        category: 'Warm Colors',\n      },\n      {\n        startIcon: <IconBoltFilled />,\n        value: 'purple',\n        label: 'Purple',\n        rightLabel: 'This is color Purple',\n        endIcon: <IconBoltFilled />,\n        category: 'Cool Colors',\n      },\n      {\n        startIcon: <IconBoltFilled />,\n        value: 'pink',\n        label: 'Pink',\n        rightLabel: 'This is color Pink',\n        endIcon: <IconBoltFilled />,\n        category: 'Neutral Colors',\n      },\n      {\n        startIcon: <IconBoltFilled />,\n        value: 'brown',\n        label: 'Brown',\n        rightLabel: 'This is color Brown',\n        endIcon: <IconBoltFilled />,\n        category: 'Neutral Colors',\n      },\n      {\n        startIcon: <IconBoltFilled />,\n        value: 'gray',\n        label: 'Gray',\n        rightLabel: 'This is color Gray',\n        endIcon: <IconBoltFilled />,\n        category: 'Neutral Colors',\n      },\n      {\n        startIcon: <IconBoltFilled />,\n        value: 'black',\n        label: 'Black',\n        rightLabel: 'This is color Black',\n        endIcon: <IconBoltFilled />,\n        category: 'Neutral Colors',\n      },\n    ]}\n    onChange={(value) => value}\n  />\n);",
+          "template": [
+            "const WithCategories = () => (\n  <SingleSelectField",
+            {
+              "kind": "attr",
+              "arg": "label",
+              "text": "\n    label={undefined}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "required",
+              "text": "\n    required={false}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "value",
+              "text": "\n    value=\"\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "disabled",
+              "text": "\n    disabled={false}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "searchable",
+              "text": "\n    searchable={false}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "clearable",
+              "text": "\n    clearable={false}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "options",
+              "text": "\n    options={[\n      {\n        startIcon: <IconBoltFilled />,\n        value: 'red',\n        label: 'Red',\n        rightLabel: 'This is color Red',\n        endIcon: <IconBoltFilled />,\n        category: 'Warm Colors',\n      },\n      {\n        startIcon: <IconBoltFilled />,\n        value: 'green',\n        label: 'Green',\n        rightLabel: 'This is color Green',\n        endIcon: <IconBoltFilled />,\n        category: 'Cool Colors',\n      },\n      {\n        startIcon: <IconBoltFilled />,\n        value: 'blue',\n        label: 'Blue',\n        rightLabel: 'This is color Blue',\n        endIcon: <IconBoltFilled />,\n        category: 'Cool Colors',\n      },\n      {\n        startIcon: <IconBoltFilled />,\n        value: 'yellow',\n        label: 'Yellow',\n        rightLabel: 'This is color Yellow',\n        endIcon: <IconBoltFilled />,\n        category: 'Warm Colors',\n      },\n      {\n        startIcon: <IconBoltFilled />,\n        value: 'orange',\n        label: 'Orange',\n        rightLabel: 'This is color Orange',\n        endIcon: <IconBoltFilled />,\n        category: 'Warm Colors',\n      },\n      {\n        startIcon: <IconBoltFilled />,\n        value: 'purple',\n        label: 'Purple',\n        rightLabel: 'This is color Purple',\n        endIcon: <IconBoltFilled />,\n        category: 'Cool Colors',\n      },\n      {\n        startIcon: <IconBoltFilled />,\n        value: 'pink',\n        label: 'Pink',\n        rightLabel: 'This is color Pink',\n        endIcon: <IconBoltFilled />,\n        category: 'Neutral Colors',\n      },\n      {\n        startIcon: <IconBoltFilled />,\n        value: 'brown',\n        label: 'Brown',\n        rightLabel: 'This is color Brown',\n        endIcon: <IconBoltFilled />,\n        category: 'Neutral Colors',\n      },\n      {\n        startIcon: <IconBoltFilled />,\n        value: 'gray',\n        label: 'Gray',\n        rightLabel: 'This is color Gray',\n        endIcon: <IconBoltFilled />,\n        category: 'Neutral Colors',\n      },\n      {\n        startIcon: <IconBoltFilled />,\n        value: 'black',\n        label: 'Black',\n        rightLabel: 'This is color Black',\n        endIcon: <IconBoltFilled />,\n        category: 'Neutral Colors',\n      },\n    ]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onChange",
+              "text": "\n    onChange={(value) => value}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "label",
+                "required",
+                "value",
+                "disabled",
+                "searchable",
+                "clearable",
+                "options",
+                "onChange"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "editors-singleselectfield--with-error": {
+          "id": "editors-singleselectfield--with-error",
+          "name": "With Error",
+          "snippet": "const WithError = () => (\n  <SingleSelectField\n    label={undefined}\n    required={false}\n    value=\"\"\n    disabled={false}\n    searchable={false}\n    clearable={false}\n    options={[\n      {\n        startIcon: <IconBoltFilled />,\n        value: 'red',\n        label: 'Red',\n        rightLabel: 'This is color Red',\n        endIcon: <IconBoltFilled />,\n      },\n      {\n        startIcon: <IconBoltFilled />,\n        value: 'green',\n        label: 'Green',\n        rightLabel: 'This is color Green',\n        endIcon: <IconBoltFilled />,\n      },\n      {\n        startIcon: <IconBoltFilled />,\n        value: 'blue',\n        label: 'Blue',\n        rightLabel: 'This is color Blue',\n        endIcon: <IconBoltFilled />,\n      },\n      {\n        startIcon: <IconBoltFilled />,\n        value: 'yellow',\n        label: 'Yellow',\n        rightLabel: 'This is color Yellow',\n        endIcon: <IconBoltFilled />,\n      },\n      {\n        startIcon: <IconBoltFilled />,\n        value: 'orange',\n        label: 'Orange',\n        rightLabel: 'This is color Orange',\n        endIcon: <IconBoltFilled />,\n      },\n      {\n        startIcon: <IconBoltFilled />,\n        value: 'purple',\n        label: 'Purple',\n        rightLabel: 'This is color Purple',\n        endIcon: <IconBoltFilled />,\n      },\n      {\n        startIcon: <IconBoltFilled />,\n        value: 'pink',\n        label: 'Pink',\n        rightLabel: 'This is color Pink',\n        endIcon: <IconBoltFilled />,\n      },\n      {\n        startIcon: <IconBoltFilled />,\n        value: 'brown',\n        label: 'Brown',\n        rightLabel: 'This is color Brown',\n        endIcon: <IconBoltFilled />,\n      },\n      {\n        startIcon: <IconBoltFilled />,\n        value: 'gray',\n        label: 'Gray',\n        rightLabel: 'This is color Gray',\n        endIcon: <IconBoltFilled />,\n      },\n      {\n        startIcon: <IconBoltFilled />,\n        value: 'black',\n        label: 'Black',\n        rightLabel: 'This is color Black',\n        endIcon: <IconBoltFilled />,\n      },\n    ]}\n    onChange={(value) => value}\n    error\n  />\n);",
+          "template": [
+            "const WithError = () => (\n  <SingleSelectField",
+            {
+              "kind": "attr",
+              "arg": "label",
+              "text": "\n    label={undefined}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "required",
+              "text": "\n    required={false}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "value",
+              "text": "\n    value=\"\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "disabled",
+              "text": "\n    disabled={false}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "searchable",
+              "text": "\n    searchable={false}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "clearable",
+              "text": "\n    clearable={false}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "options",
+              "text": "\n    options={[\n      {\n        startIcon: <IconBoltFilled />,\n        value: 'red',\n        label: 'Red',\n        rightLabel: 'This is color Red',\n        endIcon: <IconBoltFilled />,\n      },\n      {\n        startIcon: <IconBoltFilled />,\n        value: 'green',\n        label: 'Green',\n        rightLabel: 'This is color Green',\n        endIcon: <IconBoltFilled />,\n      },\n      {\n        startIcon: <IconBoltFilled />,\n        value: 'blue',\n        label: 'Blue',\n        rightLabel: 'This is color Blue',\n        endIcon: <IconBoltFilled />,\n      },\n      {\n        startIcon: <IconBoltFilled />,\n        value: 'yellow',\n        label: 'Yellow',\n        rightLabel: 'This is color Yellow',\n        endIcon: <IconBoltFilled />,\n      },\n      {\n        startIcon: <IconBoltFilled />,\n        value: 'orange',\n        label: 'Orange',\n        rightLabel: 'This is color Orange',\n        endIcon: <IconBoltFilled />,\n      },\n      {\n        startIcon: <IconBoltFilled />,\n        value: 'purple',\n        label: 'Purple',\n        rightLabel: 'This is color Purple',\n        endIcon: <IconBoltFilled />,\n      },\n      {\n        startIcon: <IconBoltFilled />,\n        value: 'pink',\n        label: 'Pink',\n        rightLabel: 'This is color Pink',\n        endIcon: <IconBoltFilled />,\n      },\n      {\n        startIcon: <IconBoltFilled />,\n        value: 'brown',\n        label: 'Brown',\n        rightLabel: 'This is color Brown',\n        endIcon: <IconBoltFilled />,\n      },\n      {\n        startIcon: <IconBoltFilled />,\n        value: 'gray',\n        label: 'Gray',\n        rightLabel: 'This is color Gray',\n        endIcon: <IconBoltFilled />,\n      },\n      {\n        startIcon: <IconBoltFilled />,\n        value: 'black',\n        label: 'Black',\n        rightLabel: 'This is color Black',\n        endIcon: <IconBoltFilled />,\n      },\n    ]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onChange",
+              "text": "\n    onChange={(value) => value}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "error",
+              "text": "\n    error",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "label",
+                "required",
+                "value",
+                "disabled",
+                "searchable",
+                "clearable",
+                "options",
+                "onChange",
+                "error"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "editors-singleselectfield--with-error-message": {
+          "id": "editors-singleselectfield--with-error-message",
+          "name": "With Error Message",
+          "snippet": "const WithErrorMessage = () => (\n  <SingleSelectField\n    label={undefined}\n    required={false}\n    value=\"\"\n    disabled={false}\n    searchable={false}\n    clearable={false}\n    options={[\n      {\n        startIcon: <IconBoltFilled />,\n        value: 'red',\n        label: 'Red',\n        rightLabel: 'This is color Red',\n        endIcon: <IconBoltFilled />,\n      },\n      {\n        startIcon: <IconBoltFilled />,\n        value: 'green',\n        label: 'Green',\n        rightLabel: 'This is color Green',\n        endIcon: <IconBoltFilled />,\n      },\n      {\n        startIcon: <IconBoltFilled />,\n        value: 'blue',\n        label: 'Blue',\n        rightLabel: 'This is color Blue',\n        endIcon: <IconBoltFilled />,\n      },\n      {\n        startIcon: <IconBoltFilled />,\n        value: 'yellow',\n        label: 'Yellow',\n        rightLabel: 'This is color Yellow',\n        endIcon: <IconBoltFilled />,\n      },\n      {\n        startIcon: <IconBoltFilled />,\n        value: 'orange',\n        label: 'Orange',\n        rightLabel: 'This is color Orange',\n        endIcon: <IconBoltFilled />,\n      },\n      {\n        startIcon: <IconBoltFilled />,\n        value: 'purple',\n        label: 'Purple',\n        rightLabel: 'This is color Purple',\n        endIcon: <IconBoltFilled />,\n      },\n      {\n        startIcon: <IconBoltFilled />,\n        value: 'pink',\n        label: 'Pink',\n        rightLabel: 'This is color Pink',\n        endIcon: <IconBoltFilled />,\n      },\n      {\n        startIcon: <IconBoltFilled />,\n        value: 'brown',\n        label: 'Brown',\n        rightLabel: 'This is color Brown',\n        endIcon: <IconBoltFilled />,\n      },\n      {\n        startIcon: <IconBoltFilled />,\n        value: 'gray',\n        label: 'Gray',\n        rightLabel: 'This is color Gray',\n        endIcon: <IconBoltFilled />,\n      },\n      {\n        startIcon: <IconBoltFilled />,\n        value: 'black',\n        label: 'Black',\n        rightLabel: 'This is color Black',\n        endIcon: <IconBoltFilled />,\n      },\n    ]}\n    onChange={(value) => value}\n    errorMessage=\"Value is invalid\"\n  />\n);",
+          "template": [
+            "const WithErrorMessage = () => (\n  <SingleSelectField",
+            {
+              "kind": "attr",
+              "arg": "label",
+              "text": "\n    label={undefined}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "required",
+              "text": "\n    required={false}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "value",
+              "text": "\n    value=\"\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "disabled",
+              "text": "\n    disabled={false}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "searchable",
+              "text": "\n    searchable={false}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "clearable",
+              "text": "\n    clearable={false}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "options",
+              "text": "\n    options={[\n      {\n        startIcon: <IconBoltFilled />,\n        value: 'red',\n        label: 'Red',\n        rightLabel: 'This is color Red',\n        endIcon: <IconBoltFilled />,\n      },\n      {\n        startIcon: <IconBoltFilled />,\n        value: 'green',\n        label: 'Green',\n        rightLabel: 'This is color Green',\n        endIcon: <IconBoltFilled />,\n      },\n      {\n        startIcon: <IconBoltFilled />,\n        value: 'blue',\n        label: 'Blue',\n        rightLabel: 'This is color Blue',\n        endIcon: <IconBoltFilled />,\n      },\n      {\n        startIcon: <IconBoltFilled />,\n        value: 'yellow',\n        label: 'Yellow',\n        rightLabel: 'This is color Yellow',\n        endIcon: <IconBoltFilled />,\n      },\n      {\n        startIcon: <IconBoltFilled />,\n        value: 'orange',\n        label: 'Orange',\n        rightLabel: 'This is color Orange',\n        endIcon: <IconBoltFilled />,\n      },\n      {\n        startIcon: <IconBoltFilled />,\n        value: 'purple',\n        label: 'Purple',\n        rightLabel: 'This is color Purple',\n        endIcon: <IconBoltFilled />,\n      },\n      {\n        startIcon: <IconBoltFilled />,\n        value: 'pink',\n        label: 'Pink',\n        rightLabel: 'This is color Pink',\n        endIcon: <IconBoltFilled />,\n      },\n      {\n        startIcon: <IconBoltFilled />,\n        value: 'brown',\n        label: 'Brown',\n        rightLabel: 'This is color Brown',\n        endIcon: <IconBoltFilled />,\n      },\n      {\n        startIcon: <IconBoltFilled />,\n        value: 'gray',\n        label: 'Gray',\n        rightLabel: 'This is color Gray',\n        endIcon: <IconBoltFilled />,\n      },\n      {\n        startIcon: <IconBoltFilled />,\n        value: 'black',\n        label: 'Black',\n        rightLabel: 'This is color Black',\n        endIcon: <IconBoltFilled />,\n      },\n    ]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onChange",
+              "text": "\n    onChange={(value) => value}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "errorMessage",
+              "text": "\n    errorMessage=\"Value is invalid\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "label",
+                "required",
+                "value",
+                "disabled",
+                "searchable",
+                "clearable",
+                "options",
+                "onChange",
+                "errorMessage"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "editors-singleselectfield--with-booleans": {
+          "id": "editors-singleselectfield--with-booleans",
+          "name": "With Booleans",
+          "snippet": "const WithBooleans = (args) => {\n  const [, updateArgs] = useArgs();\n\n  return (\n    <SingleSelectField\n      label=\"Label\" required value=\"\" disabled={false} searchable={false} clearable={false}\n      options={[\n        { value: true, label: 'True' },\n        { value: false, label: 'False' },\n      ]}\n      onChange={(value) => {\n        updateArgs({ value });\n        args.onChange?.(value);\n      }}\n    />\n  );\n};",
+          "template": [
+            "const WithBooleans = (args) => {\n  const [, updateArgs] = useArgs();\n\n  return (\n    <SingleSelectField",
+            {
+              "kind": "attr",
+              "arg": "label",
+              "text": "\n      label=\"Label\"",
+              "space": "\n      "
+            },
+            {
+              "kind": "attr",
+              "arg": "required",
+              "text": " required",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "value",
+              "text": " value=\"\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "disabled",
+              "text": " disabled={false}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "searchable",
+              "text": " searchable={false}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "clearable",
+              "text": " clearable={false}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "options",
+                "onChange",
+                "label",
+                "required",
+                "value",
+                "disabled",
+                "searchable",
+                "clearable"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            "\n      options={[\n        { value: true, label: 'True' },\n        { value: false, label: 'False' },\n      ]}\n      onChange={(value) => {\n        updateArgs({ value });\n        args.onChange?.(value);\n      }}\n    />\n  );\n};"
+          ]
+        },
+        "editors-singleselectfield--with-numbers": {
+          "id": "editors-singleselectfield--with-numbers",
+          "name": "With Numbers",
+          "snippet": "const WithNumbers = (args) => {\n  const [, updateArgs] = useArgs();\n\n  return (\n    <SingleSelectField\n      label=\"Label\" required value=\"\" disabled={false} searchable={false} clearable={false}\n      options={[\n        { value: 1, label: 'One' },\n        { value: 2, label: 'Two' },\n        { value: 3, label: 'Three' },\n      ]}\n      onChange={(value) => {\n        updateArgs({ value });\n        args.onChange?.(value);\n      }}\n    />\n  );\n};",
+          "template": [
+            "const WithNumbers = (args) => {\n  const [, updateArgs] = useArgs();\n\n  return (\n    <SingleSelectField",
+            {
+              "kind": "attr",
+              "arg": "label",
+              "text": "\n      label=\"Label\"",
+              "space": "\n      "
+            },
+            {
+              "kind": "attr",
+              "arg": "required",
+              "text": " required",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "value",
+              "text": " value=\"\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "disabled",
+              "text": " disabled={false}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "searchable",
+              "text": " searchable={false}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "clearable",
+              "text": " clearable={false}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "options",
+                "onChange",
+                "label",
+                "required",
+                "value",
+                "disabled",
+                "searchable",
+                "clearable"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            "\n      options={[\n        { value: 1, label: 'One' },\n        { value: 2, label: 'Two' },\n        { value: 3, label: 'Three' },\n      ]}\n      onChange={(value) => {\n        updateArgs({ value });\n        args.onChange?.(value);\n      }}\n    />\n  );\n};"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

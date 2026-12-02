@@ -1,0 +1,1053 @@
+{
+  "components": {
+    "charts-pivottable": {
+      "id": "charts-pivottable",
+      "path": "./src/components/charts/tables/PivotTable/PivotTable.stories.tsx",
+      "name": "PivotTable",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "PivotTable",
+        "exportName": "PivotTable",
+        "filePath": "src/components/charts/tables/PivotTable/PivotTable.tsx",
+        "props": {
+          "data": {
+            "name": "data",
+            "required": true,
+            "type": {
+              "name": "any[]",
+              "element": {
+                "name": "any"
+              }
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "PivotTableProps",
+              "fileName": "src/components/charts/tables/PivotTable/PivotTable.types.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/charts/tables/PivotTable/PivotTable.types.tsx"
+              }
+            ]
+          },
+          "measures": {
+            "name": "measures",
+            "required": true,
+            "type": {
+              "name": "PivotTablePropsMeasure<any>[]",
+              "element": {
+                "name": "PivotTablePropsMeasure<any>"
+              }
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "PivotTableProps",
+              "fileName": "src/components/charts/tables/PivotTable/PivotTable.types.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/charts/tables/PivotTable/PivotTable.types.tsx"
+              }
+            ]
+          },
+          "rowDimension": {
+            "name": "rowDimension",
+            "required": true,
+            "type": {
+              "name": "PivotTablePropsRowDimension<any>"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "PivotTableProps",
+              "fileName": "src/components/charts/tables/PivotTable/PivotTable.types.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/charts/tables/PivotTable/PivotTable.types.tsx"
+              }
+            ]
+          },
+          "columnDimension": {
+            "name": "columnDimension",
+            "required": true,
+            "type": {
+              "name": "PivotTablePropsColumnDimension<any>"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "PivotTableProps",
+              "fileName": "src/components/charts/tables/PivotTable/PivotTable.types.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/charts/tables/PivotTable/PivotTable.types.tsx"
+              }
+            ]
+          },
+          "progressive": {
+            "name": "progressive",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "true"
+            },
+            "parent": {
+              "name": "PivotTableProps",
+              "fileName": "src/components/charts/tables/PivotTable/PivotTable.types.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/charts/tables/PivotTable/PivotTable.types.tsx"
+              }
+            ]
+          },
+          "batchSize": {
+            "name": "batchSize",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "100"
+            },
+            "parent": {
+              "name": "PivotTableProps",
+              "fileName": "src/components/charts/tables/PivotTable/PivotTable.types.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/charts/tables/PivotTable/PivotTable.types.tsx"
+              }
+            ]
+          },
+          "batchDelayMs": {
+            "name": "batchDelayMs",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "0"
+            },
+            "parent": {
+              "name": "PivotTableProps",
+              "fileName": "src/components/charts/tables/PivotTable/PivotTable.types.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/charts/tables/PivotTable/PivotTable.types.tsx"
+              }
+            ]
+          },
+          "rowSumFor": {
+            "name": "rowSumFor",
+            "required": false,
+            "type": {
+              "name": "MeasureKeys<any>",
+              "element": {
+                "name": "string"
+              }
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "[]"
+            },
+            "parent": {
+              "name": "PivotTableProps",
+              "fileName": "src/components/charts/tables/PivotTable/PivotTable.types.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/charts/tables/PivotTable/PivotTable.types.tsx"
+              }
+            ]
+          },
+          "rowMinFor": {
+            "name": "rowMinFor",
+            "required": false,
+            "type": {
+              "name": "MeasureKeys<any>",
+              "element": {
+                "name": "string"
+              }
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "[]"
+            },
+            "parent": {
+              "name": "PivotTableProps",
+              "fileName": "src/components/charts/tables/PivotTable/PivotTable.types.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/charts/tables/PivotTable/PivotTable.types.tsx"
+              }
+            ]
+          },
+          "rowMaxFor": {
+            "name": "rowMaxFor",
+            "required": false,
+            "type": {
+              "name": "MeasureKeys<any>",
+              "element": {
+                "name": "string"
+              }
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "[]"
+            },
+            "parent": {
+              "name": "PivotTableProps",
+              "fileName": "src/components/charts/tables/PivotTable/PivotTable.types.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/charts/tables/PivotTable/PivotTable.types.tsx"
+              }
+            ]
+          },
+          "rowAverageFor": {
+            "name": "rowAverageFor",
+            "required": false,
+            "type": {
+              "name": "MeasureKeys<any>",
+              "element": {
+                "name": "string"
+              }
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "[]"
+            },
+            "parent": {
+              "name": "PivotTableProps",
+              "fileName": "src/components/charts/tables/PivotTable/PivotTable.types.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/charts/tables/PivotTable/PivotTable.types.tsx"
+              }
+            ]
+          },
+          "columnSumFor": {
+            "name": "columnSumFor",
+            "required": false,
+            "type": {
+              "name": "MeasureKeys<any>",
+              "element": {
+                "name": "string"
+              }
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "[]"
+            },
+            "parent": {
+              "name": "PivotTableProps",
+              "fileName": "src/components/charts/tables/PivotTable/PivotTable.types.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/charts/tables/PivotTable/PivotTable.types.tsx"
+              }
+            ]
+          },
+          "columnMinFor": {
+            "name": "columnMinFor",
+            "required": false,
+            "type": {
+              "name": "MeasureKeys<any>",
+              "element": {
+                "name": "string"
+              }
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "[]"
+            },
+            "parent": {
+              "name": "PivotTableProps",
+              "fileName": "src/components/charts/tables/PivotTable/PivotTable.types.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/charts/tables/PivotTable/PivotTable.types.tsx"
+              }
+            ]
+          },
+          "columnMaxFor": {
+            "name": "columnMaxFor",
+            "required": false,
+            "type": {
+              "name": "MeasureKeys<any>",
+              "element": {
+                "name": "string"
+              }
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "[]"
+            },
+            "parent": {
+              "name": "PivotTableProps",
+              "fileName": "src/components/charts/tables/PivotTable/PivotTable.types.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/charts/tables/PivotTable/PivotTable.types.tsx"
+              }
+            ]
+          },
+          "columnAverageFor": {
+            "name": "columnAverageFor",
+            "required": false,
+            "type": {
+              "name": "MeasureKeys<any>",
+              "element": {
+                "name": "string"
+              }
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "[]"
+            },
+            "parent": {
+              "name": "PivotTableProps",
+              "fileName": "src/components/charts/tables/PivotTable/PivotTable.types.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/charts/tables/PivotTable/PivotTable.types.tsx"
+              }
+            ]
+          },
+          "sumLabel": {
+            "name": "sumLabel",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "PivotTableProps",
+              "fileName": "src/components/charts/tables/PivotTable/PivotTable.types.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/charts/tables/PivotTable/PivotTable.types.tsx"
+              }
+            ]
+          },
+          "minLabel": {
+            "name": "minLabel",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "PivotTableProps",
+              "fileName": "src/components/charts/tables/PivotTable/PivotTable.types.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/charts/tables/PivotTable/PivotTable.types.tsx"
+              }
+            ]
+          },
+          "maxLabel": {
+            "name": "maxLabel",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "PivotTableProps",
+              "fileName": "src/components/charts/tables/PivotTable/PivotTable.types.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/charts/tables/PivotTable/PivotTable.types.tsx"
+              }
+            ]
+          },
+          "averageLabel": {
+            "name": "averageLabel",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "PivotTableProps",
+              "fileName": "src/components/charts/tables/PivotTable/PivotTable.types.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/charts/tables/PivotTable/PivotTable.types.tsx"
+              }
+            ]
+          },
+          "percentageDecimalPlaces": {
+            "name": "percentageDecimalPlaces",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "PivotTableProps",
+              "fileName": "src/components/charts/tables/PivotTable/PivotTable.types.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/charts/tables/PivotTable/PivotTable.types.tsx"
+              }
+            ]
+          },
+          "columnWidth": {
+            "name": "columnWidth",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "PivotTableProps",
+              "fileName": "src/components/charts/tables/PivotTable/PivotTable.types.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/charts/tables/PivotTable/PivotTable.types.tsx"
+              }
+            ]
+          },
+          "firstColumnWidth": {
+            "name": "firstColumnWidth",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "PivotTableProps",
+              "fileName": "src/components/charts/tables/PivotTable/PivotTable.types.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/charts/tables/PivotTable/PivotTable.types.tsx"
+              }
+            ]
+          },
+          "className": {
+            "name": "className",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "PivotTableProps",
+              "fileName": "src/components/charts/tables/PivotTable/PivotTable.types.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/charts/tables/PivotTable/PivotTable.types.tsx"
+              }
+            ]
+          },
+          "expandableRows": {
+            "name": "expandableRows",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "false"
+            },
+            "parent": {
+              "name": "PivotTableProps",
+              "fileName": "src/components/charts/tables/PivotTable/PivotTable.types.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/charts/tables/PivotTable/PivotTable.types.tsx"
+              }
+            ]
+          },
+          "subRowsByRow": {
+            "name": "subRowsByRow",
+            "required": false,
+            "type": {
+              "name": "Map<string, any[]>"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "PivotTableProps",
+              "fileName": "src/components/charts/tables/PivotTable/PivotTable.types.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/charts/tables/PivotTable/PivotTable.types.tsx"
+              }
+            ]
+          },
+          "loadingRows": {
+            "name": "loadingRows",
+            "required": false,
+            "type": {
+              "name": "Set<string>"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "PivotTableProps",
+              "fileName": "src/components/charts/tables/PivotTable/PivotTable.types.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/charts/tables/PivotTable/PivotTable.types.tsx"
+              }
+            ]
+          },
+          "onRowExpand": {
+            "name": "onRowExpand",
+            "required": false,
+            "type": {
+              "name": "(rowKey: string) => void"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "PivotTableProps",
+              "fileName": "src/components/charts/tables/PivotTable/PivotTable.types.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/charts/tables/PivotTable/PivotTable.types.tsx"
+              }
+            ]
+          },
+          "subRowDimension": {
+            "name": "subRowDimension",
+            "required": false,
+            "type": {
+              "name": "PivotTablePropsRowDimension<any>"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "PivotTableProps",
+              "fileName": "src/components/charts/tables/PivotTable/PivotTable.types.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/charts/tables/PivotTable/PivotTable.types.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "data": {
+          "name": "data",
+          "description": "",
+          "type": {
+            "required": true,
+            "raw": "any[]",
+            "name": "array",
+            "value": {
+              "name": "other",
+              "value": "any"
+            }
+          },
+          "table": {
+            "type": {
+              "summary": "any[]"
+            }
+          }
+        },
+        "measures": {
+          "name": "measures",
+          "description": "",
+          "type": {
+            "required": true,
+            "raw": "PivotTablePropsMeasure<any>[]",
+            "name": "array",
+            "value": {
+              "name": "other",
+              "value": "PivotTablePropsMeasure<any>"
+            }
+          },
+          "table": {
+            "type": {
+              "summary": "PivotTablePropsMeasure<any>[]"
+            }
+          }
+        },
+        "rowDimension": {
+          "name": "rowDimension",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "other",
+            "value": "PivotTablePropsRowDimension<any>"
+          },
+          "table": {
+            "type": {
+              "summary": "PivotTablePropsRowDimension<any>"
+            }
+          }
+        },
+        "columnDimension": {
+          "name": "columnDimension",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "other",
+            "value": "PivotTablePropsColumnDimension<any>"
+          },
+          "table": {
+            "type": {
+              "summary": "PivotTablePropsColumnDimension<any>"
+            }
+          }
+        },
+        "progressive": {
+          "name": "progressive",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "true"
+            }
+          }
+        },
+        "batchSize": {
+          "name": "batchSize",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            },
+            "defaultValue": {
+              "summary": "100"
+            }
+          }
+        },
+        "batchDelayMs": {
+          "name": "batchDelayMs",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            },
+            "defaultValue": {
+              "summary": "0"
+            }
+          }
+        },
+        "rowSumFor": {
+          "name": "rowSumFor",
+          "description": "",
+          "type": {
+            "required": false,
+            "raw": "MeasureKeys<any>",
+            "name": "array",
+            "value": {
+              "name": "string"
+            }
+          },
+          "table": {
+            "type": {
+              "summary": "MeasureKeys<any>"
+            },
+            "defaultValue": {
+              "summary": "[]"
+            }
+          }
+        },
+        "rowMinFor": {
+          "name": "rowMinFor",
+          "description": "",
+          "type": {
+            "required": false,
+            "raw": "MeasureKeys<any>",
+            "name": "array",
+            "value": {
+              "name": "string"
+            }
+          },
+          "table": {
+            "type": {
+              "summary": "MeasureKeys<any>"
+            },
+            "defaultValue": {
+              "summary": "[]"
+            }
+          }
+        },
+        "rowMaxFor": {
+          "name": "rowMaxFor",
+          "description": "",
+          "type": {
+            "required": false,
+            "raw": "MeasureKeys<any>",
+            "name": "array",
+            "value": {
+              "name": "string"
+            }
+          },
+          "table": {
+            "type": {
+              "summary": "MeasureKeys<any>"
+            },
+            "defaultValue": {
+              "summary": "[]"
+            }
+          }
+        },
+        "rowAverageFor": {
+          "name": "rowAverageFor",
+          "description": "",
+          "type": {
+            "required": false,
+            "raw": "MeasureKeys<any>",
+            "name": "array",
+            "value": {
+              "name": "string"
+            }
+          },
+          "table": {
+            "type": {
+              "summary": "MeasureKeys<any>"
+            },
+            "defaultValue": {
+              "summary": "[]"
+            }
+          }
+        },
+        "columnSumFor": {
+          "name": "columnSumFor",
+          "description": "",
+          "type": {
+            "required": false,
+            "raw": "MeasureKeys<any>",
+            "name": "array",
+            "value": {
+              "name": "string"
+            }
+          },
+          "table": {
+            "type": {
+              "summary": "MeasureKeys<any>"
+            },
+            "defaultValue": {
+              "summary": "[]"
+            }
+          }
+        },
+        "columnMinFor": {
+          "name": "columnMinFor",
+          "description": "",
+          "type": {
+            "required": false,
+            "raw": "MeasureKeys<any>",
+            "name": "array",
+            "value": {
+              "name": "string"
+            }
+          },
+          "table": {
+            "type": {
+              "summary": "MeasureKeys<any>"
+            },
+            "defaultValue": {
+              "summary": "[]"
+            }
+          }
+        },
+        "columnMaxFor": {
+          "name": "columnMaxFor",
+          "description": "",
+          "type": {
+            "required": false,
+            "raw": "MeasureKeys<any>",
+            "name": "array",
+            "value": {
+              "name": "string"
+            }
+          },
+          "table": {
+            "type": {
+              "summary": "MeasureKeys<any>"
+            },
+            "defaultValue": {
+              "summary": "[]"
+            }
+          }
+        },
+        "columnAverageFor": {
+          "name": "columnAverageFor",
+          "description": "",
+          "type": {
+            "required": false,
+            "raw": "MeasureKeys<any>",
+            "name": "array",
+            "value": {
+              "name": "string"
+            }
+          },
+          "table": {
+            "type": {
+              "summary": "MeasureKeys<any>"
+            },
+            "defaultValue": {
+              "summary": "[]"
+            }
+          }
+        },
+        "sumLabel": {
+          "name": "sumLabel",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "minLabel": {
+          "name": "minLabel",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "maxLabel": {
+          "name": "maxLabel",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "averageLabel": {
+          "name": "averageLabel",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "percentageDecimalPlaces": {
+          "name": "percentageDecimalPlaces",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            }
+          }
+        },
+        "columnWidth": {
+          "name": "columnWidth",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            }
+          }
+        },
+        "firstColumnWidth": {
+          "name": "firstColumnWidth",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            }
+          }
+        },
+        "className": {
+          "name": "className",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "expandableRows": {
+          "name": "expandableRows",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "false"
+            }
+          }
+        },
+        "subRowsByRow": {
+          "name": "subRowsByRow",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "Map<string, any[]>"
+          },
+          "table": {
+            "type": {
+              "summary": "Map<string, any[]>"
+            }
+          }
+        },
+        "loadingRows": {
+          "name": "loadingRows",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "Set<string>"
+          },
+          "table": {
+            "type": {
+              "summary": "Set<string>"
+            }
+          }
+        },
+        "onRowExpand": {
+          "name": "onRowExpand",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "(rowKey: string) => void"
+          },
+          "table": {
+            "type": {
+              "summary": "(rowKey: string) => void"
+            }
+          }
+        },
+        "subRowDimension": {
+          "name": "subRowDimension",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "PivotTablePropsRowDimension<any>"
+          },
+          "table": {
+            "type": {
+              "summary": "PivotTablePropsRowDimension<any>"
+            }
+          }
+        }
+      }
+    }
+  }
+}

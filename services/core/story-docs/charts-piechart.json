@@ -1,0 +1,63 @@
+{
+  "components": {
+    "charts-piechart": {
+      "id": "charts-piechart",
+      "name": "PieChart",
+      "path": "./src/components/charts/pies/PieChart/PieChart.stories.tsx",
+      "import": "import { PieChart } from '@embeddable.com/remarkable-ui';\nimport { pieDataMock } from '../pies.mock';",
+      "stories": {
+        "charts-piechart--default": {
+          "id": "charts-piechart--default",
+          "name": "Default",
+          "snippet": "const Default = () => <PieChart data={pieDataMock} />;",
+          "template": [
+            "const Default = () => <PieChart",
+            {
+              "kind": "attr",
+              "arg": "data",
+              "text": " data={pieDataMock}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "data"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "charts-piechart--resize": {
+          "id": "charts-piechart--resize",
+          "name": "Resize",
+          "snippet": "const Resize = () => <PieChart data={pieDataMock} />;",
+          "template": [
+            "const Resize = () => <PieChart",
+            {
+              "kind": "attr",
+              "arg": "data",
+              "text": " data={pieDataMock}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "data"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

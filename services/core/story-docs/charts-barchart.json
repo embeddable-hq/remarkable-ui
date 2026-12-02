@@ -1,0 +1,610 @@
+{
+  "components": {
+    "charts-barchart": {
+      "id": "charts-barchart",
+      "name": "BarChart",
+      "path": "./src/components/charts/bars/BarChart.stories.tsx",
+      "import": "import { BarChart } from '@embeddable.com/remarkable-ui';",
+      "stories": {
+        "charts-barchart--default": {
+          "id": "charts-barchart--default",
+          "name": "Default",
+          "snippet": "const Default = () => (\n  <BarChart\n    data={{\n      labels,\n      datasets: [\n        {\n          label: 'Sales',\n          data: [100, 50, 50, 20, 80, 60, 70],\n        },\n        {\n          label: 'Active Users',\n          data: [20, 30, 50, 90, 60, 30, 60],\n        },\n      ],\n    }}\n    showValueLabels\n    showLegend\n    showTooltips\n    horizontal={false}\n    showLogarithmicScale={false}\n    xAxisLabel=\"Months\"\n    yAxisLabel=\"Count\"\n    reverseXAxis={false}\n    reverseYAxis={false}\n    stacked={false}\n  />\n);",
+          "template": [
+            "const Default = () => (\n  <BarChart",
+            {
+              "kind": "attr",
+              "arg": "data",
+              "text": "\n    data={{\n      labels,\n      datasets: [\n        {\n          label: 'Sales',\n          data: [100, 50, 50, 20, 80, 60, 70],\n        },\n        {\n          label: 'Active Users',\n          data: [20, 30, 50, 90, 60, 30, 60],\n        },\n      ],\n    }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "showValueLabels",
+              "text": "\n    showValueLabels",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "showLegend",
+              "text": "\n    showLegend",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "showTooltips",
+              "text": "\n    showTooltips",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "horizontal",
+              "text": "\n    horizontal={false}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "showLogarithmicScale",
+              "text": "\n    showLogarithmicScale={false}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "xAxisLabel",
+              "text": "\n    xAxisLabel=\"Months\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "yAxisLabel",
+              "text": "\n    yAxisLabel=\"Count\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "reverseXAxis",
+              "text": "\n    reverseXAxis={false}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "reverseYAxis",
+              "text": "\n    reverseYAxis={false}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "stacked",
+              "text": "\n    stacked={false}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "data",
+                "showValueLabels",
+                "showLegend",
+                "showTooltips",
+                "horizontal",
+                "showLogarithmicScale",
+                "xAxisLabel",
+                "yAxisLabel",
+                "reverseXAxis",
+                "reverseYAxis",
+                "stacked"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ],
+          "warning": "Incomplete snippet: `labels` could not be resolved statically."
+        },
+        "charts-barchart--stacked": {
+          "id": "charts-barchart--stacked",
+          "name": "Stacked",
+          "snippet": "const Stacked = () => (\n  <BarChart\n    data={{\n      labels,\n      datasets: [\n        {\n          label: 'Sales',\n          data: [100, 50, 50, 20, 80, 60, 70],\n        },\n        {\n          label: 'Active Users',\n          data: [20, 30, 50, 90, 60, 30, 60],\n        },\n      ],\n    }}\n    showValueLabels={false}\n    showLegend\n    showTooltips\n    horizontal={false}\n    showLogarithmicScale={false}\n    xAxisLabel=\"Months\"\n    yAxisLabel=\"Count\"\n    reverseXAxis={false}\n    reverseYAxis={false}\n    stacked\n    showTotalLabels\n  />\n);",
+          "template": [
+            "const Stacked = () => (\n  <BarChart",
+            {
+              "kind": "attr",
+              "arg": "data",
+              "text": "\n    data={{\n      labels,\n      datasets: [\n        {\n          label: 'Sales',\n          data: [100, 50, 50, 20, 80, 60, 70],\n        },\n        {\n          label: 'Active Users',\n          data: [20, 30, 50, 90, 60, 30, 60],\n        },\n      ],\n    }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "showValueLabels",
+              "text": "\n    showValueLabels={false}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "showLegend",
+              "text": "\n    showLegend",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "showTooltips",
+              "text": "\n    showTooltips",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "horizontal",
+              "text": "\n    horizontal={false}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "showLogarithmicScale",
+              "text": "\n    showLogarithmicScale={false}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "xAxisLabel",
+              "text": "\n    xAxisLabel=\"Months\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "yAxisLabel",
+              "text": "\n    yAxisLabel=\"Count\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "reverseXAxis",
+              "text": "\n    reverseXAxis={false}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "reverseYAxis",
+              "text": "\n    reverseYAxis={false}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "stacked",
+              "text": "\n    stacked",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "showTotalLabels",
+              "text": "\n    showTotalLabels",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "data",
+                "showValueLabels",
+                "showLegend",
+                "showTooltips",
+                "horizontal",
+                "showLogarithmicScale",
+                "xAxisLabel",
+                "yAxisLabel",
+                "reverseXAxis",
+                "reverseYAxis",
+                "stacked",
+                "showTotalLabels"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ],
+          "warning": "Incomplete snippet: `labels` could not be resolved statically."
+        },
+        "charts-barchart--logarithmic-scale": {
+          "id": "charts-barchart--logarithmic-scale",
+          "name": "Logarithmic Scale",
+          "snippet": "const LogarithmicScale = () => (\n  <BarChart\n    data={{\n      labels,\n      datasets: [\n        {\n          label: 'Sales',\n          data: [100, 50, 50, 20, 80, 60, 70],\n        },\n        {\n          label: 'Active Users',\n          data: [20, 30, 50, 90, 60, 30, 60],\n        },\n      ],\n    }}\n    showValueLabels\n    showLegend\n    showTooltips\n    horizontal={false}\n    showLogarithmicScale\n    xAxisLabel=\"Months\"\n    yAxisLabel=\"Count\"\n    reverseXAxis={false}\n    reverseYAxis={false}\n    stacked={false}\n  />\n);",
+          "template": [
+            "const LogarithmicScale = () => (\n  <BarChart",
+            {
+              "kind": "attr",
+              "arg": "data",
+              "text": "\n    data={{\n      labels,\n      datasets: [\n        {\n          label: 'Sales',\n          data: [100, 50, 50, 20, 80, 60, 70],\n        },\n        {\n          label: 'Active Users',\n          data: [20, 30, 50, 90, 60, 30, 60],\n        },\n      ],\n    }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "showValueLabels",
+              "text": "\n    showValueLabels",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "showLegend",
+              "text": "\n    showLegend",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "showTooltips",
+              "text": "\n    showTooltips",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "horizontal",
+              "text": "\n    horizontal={false}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "showLogarithmicScale",
+              "text": "\n    showLogarithmicScale",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "xAxisLabel",
+              "text": "\n    xAxisLabel=\"Months\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "yAxisLabel",
+              "text": "\n    yAxisLabel=\"Count\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "reverseXAxis",
+              "text": "\n    reverseXAxis={false}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "reverseYAxis",
+              "text": "\n    reverseYAxis={false}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "stacked",
+              "text": "\n    stacked={false}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "data",
+                "showValueLabels",
+                "showLegend",
+                "showTooltips",
+                "horizontal",
+                "showLogarithmicScale",
+                "xAxisLabel",
+                "yAxisLabel",
+                "reverseXAxis",
+                "reverseYAxis",
+                "stacked"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ],
+          "warning": "Incomplete snippet: `labels` could not be resolved statically."
+        },
+        "charts-barchart--width-range": {
+          "id": "charts-barchart--width-range",
+          "name": "Width Range",
+          "snippet": "const WidthRange = () => (\n  <BarChart\n    data={{\n      labels,\n      datasets: [\n        {\n          label: 'Sales',\n          data: [100, 50, 50, 20, 80, 60, 70],\n        },\n        {\n          label: 'Active Users',\n          data: [20, 30, 50, 90, 60, 30, 60],\n        },\n      ],\n    }}\n    showValueLabels\n    showLegend\n    showTooltips\n    horizontal={false}\n    showLogarithmicScale={false}\n    xAxisLabel=\"Months\"\n    yAxisLabel=\"Count\"\n    reverseXAxis={false}\n    reverseYAxis={false}\n    stacked={false}\n    yAxisRangeMin={10}\n    yAxisRangeMax={70}\n  />\n);",
+          "template": [
+            "const WidthRange = () => (\n  <BarChart",
+            {
+              "kind": "attr",
+              "arg": "data",
+              "text": "\n    data={{\n      labels,\n      datasets: [\n        {\n          label: 'Sales',\n          data: [100, 50, 50, 20, 80, 60, 70],\n        },\n        {\n          label: 'Active Users',\n          data: [20, 30, 50, 90, 60, 30, 60],\n        },\n      ],\n    }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "showValueLabels",
+              "text": "\n    showValueLabels",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "showLegend",
+              "text": "\n    showLegend",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "showTooltips",
+              "text": "\n    showTooltips",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "horizontal",
+              "text": "\n    horizontal={false}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "showLogarithmicScale",
+              "text": "\n    showLogarithmicScale={false}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "xAxisLabel",
+              "text": "\n    xAxisLabel=\"Months\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "yAxisLabel",
+              "text": "\n    yAxisLabel=\"Count\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "reverseXAxis",
+              "text": "\n    reverseXAxis={false}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "reverseYAxis",
+              "text": "\n    reverseYAxis={false}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "stacked",
+              "text": "\n    stacked={false}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "yAxisRangeMin",
+              "text": "\n    yAxisRangeMin={10}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "yAxisRangeMax",
+              "text": "\n    yAxisRangeMax={70}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "data",
+                "showValueLabels",
+                "showLegend",
+                "showTooltips",
+                "horizontal",
+                "showLogarithmicScale",
+                "xAxisLabel",
+                "yAxisLabel",
+                "reverseXAxis",
+                "reverseYAxis",
+                "stacked",
+                "yAxisRangeMin",
+                "yAxisRangeMax"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ],
+          "warning": "Incomplete snippet: `labels` could not be resolved statically."
+        },
+        "charts-barchart--horizontal": {
+          "id": "charts-barchart--horizontal",
+          "name": "Horizontal",
+          "snippet": "const Horizontal = () => (\n  <BarChart\n    data={{\n      labels,\n      datasets: [\n        {\n          label: 'Sales',\n          data: [100, 50, 50, 20, 80, 60, 70],\n        },\n        {\n          label: 'Active Users',\n          data: [20, 30, 50, 90, 60, 30, 60],\n        },\n      ],\n    }}\n    showValueLabels\n    showLegend\n    showTooltips\n    horizontal\n    showLogarithmicScale={false}\n    xAxisLabel=\"Months\"\n    yAxisLabel=\"Count\"\n    reverseXAxis={false}\n    reverseYAxis={false}\n    stacked={false}\n  />\n);",
+          "template": [
+            "const Horizontal = () => (\n  <BarChart",
+            {
+              "kind": "attr",
+              "arg": "data",
+              "text": "\n    data={{\n      labels,\n      datasets: [\n        {\n          label: 'Sales',\n          data: [100, 50, 50, 20, 80, 60, 70],\n        },\n        {\n          label: 'Active Users',\n          data: [20, 30, 50, 90, 60, 30, 60],\n        },\n      ],\n    }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "showValueLabels",
+              "text": "\n    showValueLabels",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "showLegend",
+              "text": "\n    showLegend",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "showTooltips",
+              "text": "\n    showTooltips",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "horizontal",
+              "text": "\n    horizontal",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "showLogarithmicScale",
+              "text": "\n    showLogarithmicScale={false}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "xAxisLabel",
+              "text": "\n    xAxisLabel=\"Months\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "yAxisLabel",
+              "text": "\n    yAxisLabel=\"Count\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "reverseXAxis",
+              "text": "\n    reverseXAxis={false}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "reverseYAxis",
+              "text": "\n    reverseYAxis={false}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "stacked",
+              "text": "\n    stacked={false}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "data",
+                "showValueLabels",
+                "showLegend",
+                "showTooltips",
+                "horizontal",
+                "showLogarithmicScale",
+                "xAxisLabel",
+                "yAxisLabel",
+                "reverseXAxis",
+                "reverseYAxis",
+                "stacked"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ],
+          "warning": "Incomplete snippet: `labels` could not be resolved statically."
+        },
+        "charts-barchart--resize": {
+          "id": "charts-barchart--resize",
+          "name": "Resize",
+          "snippet": "const Resize = () => (\n  <BarChart\n    data={{\n      labels,\n      datasets: [\n        {\n          label: 'Sales',\n          data: [100, 50, 50, 20, 80, 60, 70],\n        },\n        {\n          label: 'Active Users',\n          data: [20, 30, 50, 90, 60, 30, 60],\n        },\n      ],\n    }}\n    showValueLabels\n    showLegend\n    showTooltips\n    horizontal={false}\n    showLogarithmicScale={false}\n    xAxisLabel=\"Months\"\n    yAxisLabel=\"Count\"\n    reverseXAxis={false}\n    reverseYAxis={false}\n    stacked={false}\n  />\n);",
+          "template": [
+            "const Resize = () => (\n  <BarChart",
+            {
+              "kind": "attr",
+              "arg": "data",
+              "text": "\n    data={{\n      labels,\n      datasets: [\n        {\n          label: 'Sales',\n          data: [100, 50, 50, 20, 80, 60, 70],\n        },\n        {\n          label: 'Active Users',\n          data: [20, 30, 50, 90, 60, 30, 60],\n        },\n      ],\n    }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "showValueLabels",
+              "text": "\n    showValueLabels",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "showLegend",
+              "text": "\n    showLegend",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "showTooltips",
+              "text": "\n    showTooltips",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "horizontal",
+              "text": "\n    horizontal={false}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "showLogarithmicScale",
+              "text": "\n    showLogarithmicScale={false}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "xAxisLabel",
+              "text": "\n    xAxisLabel=\"Months\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "yAxisLabel",
+              "text": "\n    yAxisLabel=\"Count\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "reverseXAxis",
+              "text": "\n    reverseXAxis={false}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "reverseYAxis",
+              "text": "\n    reverseYAxis={false}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "stacked",
+              "text": "\n    stacked={false}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "data",
+                "showValueLabels",
+                "showLegend",
+                "showTooltips",
+                "horizontal",
+                "showLogarithmicScale",
+                "xAxisLabel",
+                "yAxisLabel",
+                "reverseXAxis",
+                "reverseYAxis",
+                "stacked"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ],
+          "warning": "Incomplete snippet: `labels` could not be resolved statically."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

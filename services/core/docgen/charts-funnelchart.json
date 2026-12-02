@@ -1,0 +1,399 @@
+{
+  "components": {
+    "charts-funnelchart": {
+      "id": "charts-funnelchart",
+      "path": "./src/components/charts/funnel/FunnelChart.stories.tsx",
+      "name": "FunnelChart",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "FunnelChart",
+        "exportName": "FunnelChart",
+        "filePath": "src/components/charts/funnel/FunnelChart.tsx",
+        "props": {
+          "data": {
+            "name": "data",
+            "required": true,
+            "type": {
+              "name": "ChartData<\"funnel\", number[], unknown>"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseFunnelChartProps",
+              "fileName": "src/components/charts/funnel/funnel.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/charts/funnel/funnel.types.ts"
+              }
+            ]
+          },
+          "options": {
+            "name": "options",
+            "required": false,
+            "type": {
+              "name": "Partial<_DeepPartialObject<CoreChartOptions<\"funnel\"> & ElementChartOptions<\"funnel\"> & PluginChartOptions<\"funnel\"> & DatasetChartOptions<\"funnel\"> & ScaleChartOptions<...> & FunnelChartOptions>>"
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "{}"
+            },
+            "parent": {
+              "name": "BaseFunnelChartProps",
+              "fileName": "src/components/charts/funnel/funnel.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/charts/funnel/funnel.types.ts"
+              }
+            ]
+          },
+          "onClick": {
+            "name": "onClick",
+            "required": false,
+            "type": {
+              "name": "(args: ChartClickArgs) => void"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseFunnelChartProps",
+              "fileName": "src/components/charts/funnel/funnel.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/charts/funnel/funnel.types.ts"
+              }
+            ]
+          },
+          "showLegend": {
+            "name": "showLegend",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "true"
+            },
+            "parent": {
+              "name": "FunnelChartConfigurationProps",
+              "fileName": "src/components/charts/funnel/funnel.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/charts/funnel/funnel.types.ts"
+              }
+            ]
+          },
+          "showTooltips": {
+            "name": "showTooltips",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "true"
+            },
+            "parent": {
+              "name": "FunnelChartConfigurationProps",
+              "fileName": "src/components/charts/funnel/funnel.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/charts/funnel/funnel.types.ts"
+              }
+            ]
+          },
+          "showValueLabels": {
+            "name": "showValueLabels",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "true"
+            },
+            "parent": {
+              "name": "FunnelChartConfigurationProps",
+              "fileName": "src/components/charts/funnel/funnel.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/charts/funnel/funnel.types.ts"
+              }
+            ]
+          },
+          "showPercentage": {
+            "name": "showPercentage",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "false"
+            },
+            "parent": {
+              "name": "FunnelChartConfigurationProps",
+              "fileName": "src/components/charts/funnel/funnel.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/charts/funnel/funnel.types.ts"
+              }
+            ]
+          },
+          "percentageDecimalPlaces": {
+            "name": "percentageDecimalPlaces",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "1"
+            },
+            "parent": {
+              "name": "FunnelChartConfigurationProps",
+              "fileName": "src/components/charts/funnel/funnel.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/charts/funnel/funnel.types.ts"
+              }
+            ]
+          },
+          "shrinkAnchor": {
+            "name": "shrinkAnchor",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"bottom\" | \"middle\" | \"none\" | \"top\"",
+              "value": [
+                {
+                  "value": "\"bottom\""
+                },
+                {
+                  "value": "\"middle\""
+                },
+                {
+                  "value": "\"none\""
+                },
+                {
+                  "value": "\"top\""
+                }
+              ]
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "'middle'"
+            },
+            "parent": {
+              "name": "FunnelChartConfigurationProps",
+              "fileName": "src/components/charts/funnel/funnel.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/charts/funnel/funnel.types.ts"
+              }
+            ]
+          },
+          "shrinkFraction": {
+            "name": "shrinkFraction",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "FunnelChartConfigurationProps",
+              "fileName": "src/components/charts/funnel/funnel.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/charts/funnel/funnel.types.ts"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "data": {
+          "name": "data",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "other",
+            "value": "ChartData<\"funnel\", number[], unknown>"
+          },
+          "table": {
+            "type": {
+              "summary": "ChartData<\"funnel\", number[], unknown>"
+            }
+          }
+        },
+        "options": {
+          "name": "options",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "Partial<_DeepPartialObject<CoreChartOptions<\"funnel\"> & ElementChartOptions<\"funnel\"> & PluginChartOptions<\"funnel\"> & DatasetChartOptions<\"funnel\"> & ScaleChartOptions<...> & FunnelChartOptions>>"
+          },
+          "table": {
+            "type": {
+              "summary": "Partial<_DeepPartialObject<CoreChartOptions<\"funnel\"> & ElementChartOptions<\"funnel\"> & PluginChartOptions<\"funnel\"> & DatasetChartOptions<\"funnel\"> & ScaleChartOptions<...> & FunnelChartOptions>>"
+            },
+            "defaultValue": {
+              "summary": "{  }"
+            }
+          }
+        },
+        "onClick": {
+          "name": "onClick",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "(args: ChartClickArgs) => void"
+          },
+          "table": {
+            "type": {
+              "summary": "(args: ChartClickArgs) => void"
+            }
+          }
+        },
+        "showLegend": {
+          "name": "showLegend",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "true"
+            }
+          }
+        },
+        "showTooltips": {
+          "name": "showTooltips",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "true"
+            }
+          }
+        },
+        "showValueLabels": {
+          "name": "showValueLabels",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "true"
+            }
+          }
+        },
+        "showPercentage": {
+          "name": "showPercentage",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "false"
+            }
+          }
+        },
+        "percentageDecimalPlaces": {
+          "name": "percentageDecimalPlaces",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            },
+            "defaultValue": {
+              "summary": "1"
+            }
+          }
+        },
+        "shrinkAnchor": {
+          "name": "shrinkAnchor",
+          "description": "",
+          "type": {
+            "required": false,
+            "raw": "\"bottom\" | \"middle\" | \"none\" | \"top\"",
+            "name": "enum",
+            "value": [
+              "bottom",
+              "middle",
+              "none",
+              "top"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"bottom\" | \"middle\" | \"none\" | \"top\""
+            },
+            "defaultValue": {
+              "summary": "'middle'"
+            }
+          }
+        },
+        "shrinkFraction": {
+          "name": "shrinkFraction",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            }
+          }
+        }
+      }
+    }
+  }
+}

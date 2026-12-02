@@ -1,0 +1,77 @@
+{
+  "components": {
+    "shared-card": {
+      "id": "shared-card",
+      "name": "Card",
+      "path": "./src/components/shared/Card/Card.stories.tsx",
+      "import": "import { Card, CardContent, CardFeedback, CardHeader } from '@embeddable.com/remarkable-ui';",
+      "stories": {
+        "shared-card--default": {
+          "id": "shared-card--default",
+          "name": "Default",
+          "snippet": "const Default = () => (\n  <Card>\n    <CardHeader title=\"Title\" subtitle=\"Subtitle\" />\n    <CardContent>This is the content of the card.</CardContent>\n  </Card>\n);",
+          "template": [
+            "const Default = () => (\n  <Card>\n    <CardHeader title=\"Title\" subtitle=\"Subtitle\" />\n    <CardContent>This is the content of the card.</CardContent>\n  </Card>\n);"
+          ]
+        },
+        "shared-card--with-tooltip": {
+          "id": "shared-card--with-tooltip",
+          "name": "With Tooltip",
+          "snippet": "const WithTooltip = () => (\n  <Card>\n    <CardHeader title=\"Title\" subtitle=\"Subtitle\" tooltip=\"Tooltip\" />\n    <CardContent>This is the content of the card.</CardContent>\n  </Card>\n);",
+          "template": [
+            "const WithTooltip = () => (\n  <Card>\n    <CardHeader title=\"Title\" subtitle=\"Subtitle\" tooltip=\"Tooltip\" />\n    <CardContent>This is the content of the card.</CardContent>\n  </Card>\n);"
+          ]
+        },
+        "shared-card--with-long-tooltip": {
+          "id": "shared-card--with-long-tooltip",
+          "name": "With Long Tooltip",
+          "snippet": "const WithLongTooltip = () => (\n  <Card>\n    <CardHeader\n      title=\"Title\"\n      subtitle=\"Subtitle\"\n      tooltip=\"This longer tooltip should align to the end of the info icon so it expands away from right-edge scrollbars.\"\n    />\n    <CardContent>This is the content of the card.</CardContent>\n  </Card>\n);",
+          "template": [
+            "const WithLongTooltip = () => (\n  <Card>\n    <CardHeader\n      title=\"Title\"\n      subtitle=\"Subtitle\"\n      tooltip=\"This longer tooltip should align to the end of the info icon so it expands away from right-edge scrollbars.\"\n    />\n    <CardContent>This is the content of the card.</CardContent>\n  </Card>\n);"
+          ]
+        },
+        "shared-card--right-edge-long-tooltip": {
+          "id": "shared-card--right-edge-long-tooltip",
+          "name": "Right Edge Long Tooltip",
+          "snippet": "const RightEdgeLongTooltip = () => (\n  <div style={{ display: 'flex', justifyContent: 'flex-end' }}>\n    <div style={{ width: 300 }}>\n      <Card>\n        <CardHeader\n          title=\"Right edge card\"\n          subtitle=\"Hover the info icon\"\n          tooltip=\"This longer tooltip should stay readable when the card is close to the right edge of the viewport.\"\n        />\n        <CardContent>\n          This story demonstrates long tooltip alignment near the right edge.\n        </CardContent>\n      </Card>\n    </div>\n  </div>\n);",
+          "template": [
+            "const RightEdgeLongTooltip = () => (\n  <div style={{ display: 'flex', justifyContent: 'flex-end' }}>\n    <div style={{ width: 300 }}>\n      <Card>\n        <CardHeader\n          title=\"Right edge card\"\n          subtitle=\"Hover the info icon\"\n          tooltip=\"This longer tooltip should stay readable when the card is close to the right edge of the viewport.\"\n        />\n        <CardContent>\n          This story demonstrates long tooltip alignment near the right edge.\n        </CardContent>\n      </Card>\n    </div>\n  </div>\n);"
+          ]
+        },
+        "shared-card--long-title": {
+          "id": "shared-card--long-title",
+          "name": "Long Title",
+          "snippet": "const LongTitle = () => (\n  <div style={{ maxWidth: 300 }}>\n    <Card>\n      <CardHeader\n        title=\"This is the title of the Card component of remarkable-ui\"\n        subtitle=\"This is the subtitle of the Card component of remarkable-ui\"\n      />\n      <CardContent>This is the content of the Card component of remarkable-ui</CardContent>\n    </Card>\n  </div>\n);",
+          "template": [
+            "const LongTitle = () => (\n  <div style={{ maxWidth: 300 }}>\n    <Card>\n      <CardHeader\n        title=\"This is the title of the Card component of remarkable-ui\"\n        subtitle=\"This is the subtitle of the Card component of remarkable-ui\"\n      />\n      <CardContent>This is the content of the Card component of remarkable-ui</CardContent>\n    </Card>\n  </div>\n);"
+          ]
+        },
+        "shared-card--feedback-info": {
+          "id": "shared-card--feedback-info",
+          "name": "Feedback Info",
+          "snippet": "const FeedbackInfo = () => (\n  <Card>\n    <CardHeader title=\"Title\" subtitle=\"Subtitle\" />\n    <CardContent>\n      <CardFeedback\n        icon={IconBoltFilled}\n        title=\"It's a bit empty here.\"\n        message=\"Try adding something.\"\n      />\n    </CardContent>\n  </Card>\n);",
+          "template": [
+            "const FeedbackInfo = () => (\n  <Card>\n    <CardHeader title=\"Title\" subtitle=\"Subtitle\" />\n    <CardContent>\n      <CardFeedback\n        icon={IconBoltFilled}\n        title=\"It's a bit empty here.\"\n        message=\"Try adding something.\"\n      />\n    </CardContent>\n  </Card>\n);"
+          ]
+        },
+        "shared-card--feedback-error": {
+          "id": "shared-card--feedback-error",
+          "name": "Feedback Error",
+          "snippet": "const FeedbackError = () => (\n  <Card>\n    <CardHeader title=\"Title\" subtitle=\"Subtitle\" />\n    <CardContent>\n      <CardFeedback\n        variant=\"error\"\n        icon={IconBoltFilled}\n        title=\"Something went wrong\"\n        message=\"Please try again.\"\n      />\n    </CardContent>\n  </Card>\n);",
+          "template": [
+            "const FeedbackError = () => (\n  <Card>\n    <CardHeader title=\"Title\" subtitle=\"Subtitle\" />\n    <CardContent>\n      <CardFeedback\n        variant=\"error\"\n        icon={IconBoltFilled}\n        title=\"Something went wrong\"\n        message=\"Please try again.\"\n      />\n    </CardContent>\n  </Card>\n);"
+          ]
+        },
+        "shared-card--resize": {
+          "id": "shared-card--resize",
+          "name": "Resize",
+          "snippet": "const Resize = () => (\n  <div style={{ width: '250px', height: '250px', resize: 'both', overflow: 'auto' }}>\n    <Card>\n      <CardHeader title=\"Title\" subtitle=\"Subtitle\" />\n      <CardContent>\n        <CardFeedback\n          icon={IconBoltFilled}\n          title=\"It's a bit empty here.\"\n          message=\"Try adding something.\"\n        />\n      </CardContent>\n    </Card>\n  </div>\n);",
+          "template": [
+            "const Resize = () => (\n  <div style={{ width: '250px', height: '250px', resize: 'both', overflow: 'auto' }}>\n    <Card>\n      <CardHeader title=\"Title\" subtitle=\"Subtitle\" />\n      <CardContent>\n        <CardFeedback\n          icon={IconBoltFilled}\n          title=\"It's a bit empty here.\"\n          message=\"Try adding something.\"\n        />\n      </CardContent>\n    </Card>\n  </div>\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

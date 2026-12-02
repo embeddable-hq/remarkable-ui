@@ -1,0 +1,105 @@
+{
+  "components": {
+    "charts-funnelchart": {
+      "id": "charts-funnelchart",
+      "name": "FunnelChart",
+      "path": "./src/components/charts/funnel/FunnelChart.stories.tsx",
+      "import": "import { FunnelChart } from '@embeddable.com/remarkable-ui';\nimport { funnelDataMock } from './funnel.mock';",
+      "stories": {
+        "charts-funnelchart--default": {
+          "id": "charts-funnelchart--default",
+          "name": "Default",
+          "snippet": "const Default = () => (\n  <FunnelChart\n    data={funnelDataMock}\n    showValueLabels\n    showPercentage={false}\n    percentageDecimalPlaces={1}\n  />\n);",
+          "template": [
+            "const Default = () => (\n  <FunnelChart",
+            {
+              "kind": "attr",
+              "arg": "data",
+              "text": "\n    data={funnelDataMock}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "showValueLabels",
+              "text": "\n    showValueLabels",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "showPercentage",
+              "text": "\n    showPercentage={false}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "percentageDecimalPlaces",
+              "text": "\n    percentageDecimalPlaces={1}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "data",
+                "showValueLabels",
+                "showPercentage",
+                "percentageDecimalPlaces"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "charts-funnelchart--resize": {
+          "id": "charts-funnelchart--resize",
+          "name": "Resize",
+          "snippet": "const Resize = () => (\n  <FunnelChart\n    data={funnelDataMock}\n    showValueLabels\n    showPercentage={false}\n    percentageDecimalPlaces={1}\n  />\n);",
+          "template": [
+            "const Resize = () => (\n  <FunnelChart",
+            {
+              "kind": "attr",
+              "arg": "data",
+              "text": "\n    data={funnelDataMock}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "showValueLabels",
+              "text": "\n    showValueLabels",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "showPercentage",
+              "text": "\n    showPercentage={false}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "percentageDecimalPlaces",
+              "text": "\n    percentageDecimalPlaces={1}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "data",
+                "showValueLabels",
+                "showPercentage",
+                "percentageDecimalPlaces"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

@@ -1,0 +1,21 @@
+{
+  "components": {
+    "shared-overlay": {
+      "id": "shared-overlay",
+      "name": "Overlay",
+      "path": "./src/components/shared/Overlay/Overlay.stories.tsx",
+      "import": "import { Card, Overlay } from '@embeddable.com/remarkable-ui';",
+      "stories": {
+        "shared-overlay--default": {
+          "id": "shared-overlay--default",
+          "name": "Default",
+          "snippet": "const Default = () => {\n  return (\n    <Overlay>\n      <Card style={{ width: '200px', height: '200px' }} />\n    </Overlay>\n  );\n};",
+          "template": [
+            "const Default = () => {\n  return (\n    <Overlay>\n      <Card style={{ width: '200px', height: '200px' }} />\n    </Overlay>\n  );\n};"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

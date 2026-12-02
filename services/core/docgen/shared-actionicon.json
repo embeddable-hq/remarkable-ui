@@ -1,0 +1,88 @@
+{
+  "components": {
+    "shared-actionicon": {
+      "id": "shared-actionicon",
+      "path": "./src/components/shared/ActionIcon/ActionIcon.stories.tsx",
+      "name": "ActionIcon",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "ActionIcon",
+        "exportName": "ActionIcon",
+        "filePath": "src/components/shared/ActionIcon/ActionIcon.tsx",
+        "props": {
+          "className": {
+            "name": "className",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "ActionIconProps",
+              "fileName": "src/components/shared/ActionIcon/ActionIcon.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/shared/ActionIcon/ActionIcon.tsx"
+              },
+              {
+                "name": "HTMLAttributes",
+                "fileName": "node_modules/@types/react/index.d.ts"
+              }
+            ]
+          },
+          "icon": {
+            "name": "icon",
+            "required": true,
+            "type": {
+              "name": "ComponentType<IconProps>"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "ActionIconProps",
+              "fileName": "src/components/shared/ActionIcon/ActionIcon.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/shared/ActionIcon/ActionIcon.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "className": {
+          "name": "className",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "icon": {
+          "name": "icon",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "other",
+            "value": "ComponentType<IconProps>"
+          },
+          "table": {
+            "type": {
+              "summary": "ComponentType<IconProps>"
+            }
+          }
+        }
+      }
+    }
+  }
+}

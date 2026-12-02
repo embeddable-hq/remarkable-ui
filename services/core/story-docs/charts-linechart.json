@@ -1,0 +1,249 @@
+{
+  "components": {
+    "charts-linechart": {
+      "id": "charts-linechart",
+      "name": "LineChart",
+      "path": "./src/components/charts/lines/LineChart.stories.tsx",
+      "import": "import { LineChart } from '@embeddable.com/remarkable-ui';",
+      "stories": {
+        "charts-linechart--default": {
+          "id": "charts-linechart--default",
+          "name": "Default",
+          "snippet": "const Default = () => (\n  <LineChart\n    data={{\n      labels: ['Jan', 'Feb', 'Mar', 'Apr', 'May'],\n      datasets: [\n        {\n          label: 'Primary Dataset',\n          data: [10, 20, 5, 80, 10],\n          xAxisID: 'x',\n        },\n        {\n          label: 'Secondary Dataset',\n          data: [20, 60, 30, 50, 80],\n          xAxisID: 'x',\n        },\n      ],\n    }}\n    showValueLabels\n    showLegend\n    showTooltips\n    xAxisLabel=\"Months\"\n    yAxisLabel=\"Count\"\n    reverseXAxis={false}\n    showLogarithmicScale={false}\n  />\n);",
+          "template": [
+            "const Default = () => (\n  <LineChart",
+            {
+              "kind": "attr",
+              "arg": "data",
+              "text": "\n    data={{\n      labels: ['Jan', 'Feb', 'Mar', 'Apr', 'May'],\n      datasets: [\n        {\n          label: 'Primary Dataset',\n          data: [10, 20, 5, 80, 10],\n          xAxisID: 'x',\n        },\n        {\n          label: 'Secondary Dataset',\n          data: [20, 60, 30, 50, 80],\n          xAxisID: 'x',\n        },\n      ],\n    }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "showValueLabels",
+              "text": "\n    showValueLabels",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "showLegend",
+              "text": "\n    showLegend",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "showTooltips",
+              "text": "\n    showTooltips",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "xAxisLabel",
+              "text": "\n    xAxisLabel=\"Months\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "yAxisLabel",
+              "text": "\n    yAxisLabel=\"Count\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "reverseXAxis",
+              "text": "\n    reverseXAxis={false}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "showLogarithmicScale",
+              "text": "\n    showLogarithmicScale={false}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "data",
+                "showValueLabels",
+                "showLegend",
+                "showTooltips",
+                "xAxisLabel",
+                "yAxisLabel",
+                "reverseXAxis",
+                "showLogarithmicScale"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "charts-linechart--width-range": {
+          "id": "charts-linechart--width-range",
+          "name": "Width Range",
+          "snippet": "const WidthRange = () => (\n  <LineChart\n    data={{\n      labels: ['Jan', 'Feb', 'Mar', 'Apr', 'May'],\n      datasets: [\n        {\n          label: 'Primary Dataset',\n          data: [10, 20, 5, 80, 10],\n          xAxisID: 'x',\n        },\n        {\n          label: 'Secondary Dataset',\n          data: [20, 60, 30, 50, 80],\n          xAxisID: 'x',\n        },\n      ],\n    }}\n    showValueLabels\n    showLegend\n    showTooltips\n    xAxisLabel=\"Months\"\n    yAxisLabel=\"Count\"\n    reverseXAxis={false}\n    showLogarithmicScale={false}\n    yAxisRangeMin={10}\n    yAxisRangeMax={70}\n  />\n);",
+          "template": [
+            "const WidthRange = () => (\n  <LineChart",
+            {
+              "kind": "attr",
+              "arg": "data",
+              "text": "\n    data={{\n      labels: ['Jan', 'Feb', 'Mar', 'Apr', 'May'],\n      datasets: [\n        {\n          label: 'Primary Dataset',\n          data: [10, 20, 5, 80, 10],\n          xAxisID: 'x',\n        },\n        {\n          label: 'Secondary Dataset',\n          data: [20, 60, 30, 50, 80],\n          xAxisID: 'x',\n        },\n      ],\n    }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "showValueLabels",
+              "text": "\n    showValueLabels",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "showLegend",
+              "text": "\n    showLegend",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "showTooltips",
+              "text": "\n    showTooltips",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "xAxisLabel",
+              "text": "\n    xAxisLabel=\"Months\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "yAxisLabel",
+              "text": "\n    yAxisLabel=\"Count\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "reverseXAxis",
+              "text": "\n    reverseXAxis={false}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "showLogarithmicScale",
+              "text": "\n    showLogarithmicScale={false}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "yAxisRangeMin",
+              "text": "\n    yAxisRangeMin={10}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "yAxisRangeMax",
+              "text": "\n    yAxisRangeMax={70}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "data",
+                "showValueLabels",
+                "showLegend",
+                "showTooltips",
+                "xAxisLabel",
+                "yAxisLabel",
+                "reverseXAxis",
+                "showLogarithmicScale",
+                "yAxisRangeMin",
+                "yAxisRangeMax"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "charts-linechart--resize": {
+          "id": "charts-linechart--resize",
+          "name": "Resize",
+          "snippet": "const Resize = () => (\n  <LineChart\n    data={{\n      labels: ['Jan', 'Feb', 'Mar', 'Apr', 'May'],\n      datasets: [\n        {\n          label: 'Primary Dataset',\n          data: [10, 20, 5, 80, 10],\n          xAxisID: 'x',\n        },\n        {\n          label: 'Secondary Dataset',\n          data: [20, 60, 30, 50, 80],\n          xAxisID: 'x',\n        },\n      ],\n    }}\n    showValueLabels\n    showLegend\n    showTooltips\n    xAxisLabel=\"Months\"\n    yAxisLabel=\"Count\"\n    reverseXAxis={false}\n    showLogarithmicScale={false}\n  />\n);",
+          "template": [
+            "const Resize = () => (\n  <LineChart",
+            {
+              "kind": "attr",
+              "arg": "data",
+              "text": "\n    data={{\n      labels: ['Jan', 'Feb', 'Mar', 'Apr', 'May'],\n      datasets: [\n        {\n          label: 'Primary Dataset',\n          data: [10, 20, 5, 80, 10],\n          xAxisID: 'x',\n        },\n        {\n          label: 'Secondary Dataset',\n          data: [20, 60, 30, 50, 80],\n          xAxisID: 'x',\n        },\n      ],\n    }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "showValueLabels",
+              "text": "\n    showValueLabels",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "showLegend",
+              "text": "\n    showLegend",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "showTooltips",
+              "text": "\n    showTooltips",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "xAxisLabel",
+              "text": "\n    xAxisLabel=\"Months\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "yAxisLabel",
+              "text": "\n    yAxisLabel=\"Count\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "reverseXAxis",
+              "text": "\n    reverseXAxis={false}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "showLogarithmicScale",
+              "text": "\n    showLogarithmicScale={false}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "data",
+                "showValueLabels",
+                "showLegend",
+                "showTooltips",
+                "xAxisLabel",
+                "yAxisLabel",
+                "reverseXAxis",
+                "showLogarithmicScale"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

@@ -1,0 +1,52 @@
+{
+  "components": {
+    "shared-ghostbuttonicon": {
+      "id": "shared-ghostbuttonicon",
+      "path": "./src/components/shared/GhostButtonIcon/GhostButtonIcon.stories.tsx",
+      "name": "GhostButtonIcon",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "GhostButtonIcon",
+        "exportName": "GhostButtonIcon",
+        "filePath": "src/components/shared/GhostButtonIcon/GhostButtonIcon.tsx",
+        "props": {
+          "icon": {
+            "name": "icon",
+            "required": true,
+            "type": {
+              "name": "ComponentType<IconProps>"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "GhostButtonIconProps",
+              "fileName": "src/components/shared/GhostButtonIcon/GhostButtonIcon.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/shared/GhostButtonIcon/GhostButtonIcon.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "icon": {
+          "name": "icon",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "other",
+            "value": "ComponentType<IconProps>"
+          },
+          "table": {
+            "type": {
+              "summary": "ComponentType<IconProps>"
+            }
+          }
+        }
+      }
+    }
+  }
+}

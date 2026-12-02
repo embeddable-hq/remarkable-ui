@@ -1,0 +1,14 @@
+{
+  "components": {
+    "foundations-borderradius": {
+      "id": "foundations-borderradius",
+      "path": "./src/components/shared/Foundations/BorderRadius.stories.tsx",
+      "name": "BorderRadius",
+      "jsDocTags": {},
+      "error": {
+        "name": "No component found",
+        "message": "We could not detect the component from your story file. Specify meta.component.\nsrc/components/shared/Foundations/BorderRadius.stories.tsx: (4:0)\n> 4 | export default {\n    | ^\n\n./src/components/shared/Foundations/BorderRadius.stories.tsx:\nimport { storybookStyleLabel } from '../../../storybook.constants';\nimport { stylesTokensCore } from '../../../styles/global.tokens';\n\nexport default {\n  title: 'Foundations/BorderRadius',\n};\n\nconst stylesBorderRadius = Object.fromEntries(\n  Object.entries(stylesTokensCore).filter(([k]) => k.startsWith('--em-core-border-radius--')),\n);\n\nconst style = {\n  width: '100px',\n  height: '50px',\n  backgroundColor: stylesTokensCore['--em-core-color-gray--1000'],\n  display: 'flex',\n  justifyContent: 'center',\n  alignItems: 'center',\n};\n\nexport const Default = () => {\n  return (\n    <table className=\"storybook-table\">\n      <thead>\n        <tr>\n          <th>Variable Name</th>\n          <th>Value/Preview</th>\n        </tr>\n      </thead>\n      <tbody>\n        {Object.entries(stylesBorderRadius).map(([key, value]) => (\n          <tr key={key}>\n            <td>{key}</td>\n            <td>\n              <div style={{ ...style, borderRadius: value }}>\n                <div style={storybookStyleLabel}>{value}</div>\n              </div>\n            </td>\n          </tr>\n        ))}\n      </tbody>\n    </table>\n  );\n};\n"
+      }
+    }
+  }
+}

@@ -1,0 +1,459 @@
+{
+  "components": {
+    "charts-kpichart": {
+      "id": "charts-kpichart",
+      "path": "./src/components/charts/kpis/KpiChart.stories.tsx",
+      "name": "KpiChart",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "KpiChart",
+        "exportName": "KpiChart",
+        "filePath": "src/components/charts/kpis/KpiChart.tsx",
+        "props": {
+          "value": {
+            "name": "value",
+            "required": true,
+            "type": {
+              "name": "number | null"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "KpiChartProps",
+              "fileName": "src/components/charts/kpis/KpiChart.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/charts/kpis/KpiChart.types.ts"
+              }
+            ]
+          },
+          "trendFontSize": {
+            "name": "trendFontSize",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "KpiChartProps",
+              "fileName": "src/components/charts/kpis/KpiChart.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/charts/kpis/KpiChart.types.ts"
+              }
+            ]
+          },
+          "comparisonValue": {
+            "name": "comparisonValue",
+            "required": false,
+            "type": {
+              "name": "number | null | undefined"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "KpiChartProps",
+              "fileName": "src/components/charts/kpis/KpiChart.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/charts/kpis/KpiChart.types.ts"
+              }
+            ]
+          },
+          "showChangeAsPercentage": {
+            "name": "showChangeAsPercentage",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "KpiChartProps",
+              "fileName": "src/components/charts/kpis/KpiChart.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/charts/kpis/KpiChart.types.ts"
+              }
+            ]
+          },
+          "invertChangeColors": {
+            "name": "invertChangeColors",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "KpiChartProps",
+              "fileName": "src/components/charts/kpis/KpiChart.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/charts/kpis/KpiChart.types.ts"
+              }
+            ]
+          },
+          "invertTrendDirection": {
+            "name": "invertTrendDirection",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "Reverses only the trend arrow. Defaults to `invertChangeColors`.",
+            "defaultValue": null,
+            "parent": {
+              "name": "KpiChartProps",
+              "fileName": "src/components/charts/kpis/KpiChart.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/charts/kpis/KpiChart.types.ts"
+              }
+            ]
+          },
+          "comparisonLabel": {
+            "name": "comparisonLabel",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "KpiChartProps",
+              "fileName": "src/components/charts/kpis/KpiChart.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/charts/kpis/KpiChart.types.ts"
+              }
+            ]
+          },
+          "equalComparisonLabel": {
+            "name": "equalComparisonLabel",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "'No change'"
+            },
+            "parent": {
+              "name": "KpiChartProps",
+              "fileName": "src/components/charts/kpis/KpiChart.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/charts/kpis/KpiChart.types.ts"
+              }
+            ]
+          },
+          "percentageDecimalPlaces": {
+            "name": "percentageDecimalPlaces",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "1"
+            },
+            "parent": {
+              "name": "KpiChartProps",
+              "fileName": "src/components/charts/kpis/KpiChart.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/charts/kpis/KpiChart.types.ts"
+              }
+            ]
+          },
+          "valueFontSize": {
+            "name": "valueFontSize",
+            "required": false,
+            "type": {
+              "name": "CssSize | undefined"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "KpiChartProps",
+              "fileName": "src/components/charts/kpis/KpiChart.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/charts/kpis/KpiChart.types.ts"
+              }
+            ]
+          },
+          "noPreviousDataLabel": {
+            "name": "noPreviousDataLabel",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "'No previous data'"
+            },
+            "parent": {
+              "name": "KpiChartProps",
+              "fileName": "src/components/charts/kpis/KpiChart.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/charts/kpis/KpiChart.types.ts"
+              }
+            ]
+          },
+          "displayNullAs": {
+            "name": "displayNullAs",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "''"
+            },
+            "parent": {
+              "name": "KpiChartProps",
+              "fileName": "src/components/charts/kpis/KpiChart.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/charts/kpis/KpiChart.types.ts"
+              }
+            ]
+          },
+          "valueFormatter": {
+            "name": "valueFormatter",
+            "required": false,
+            "type": {
+              "name": "(value: number) => string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "KpiChartProps",
+              "fileName": "src/components/charts/kpis/KpiChart.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/charts/kpis/KpiChart.types.ts"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "value": {
+          "name": "value",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "other",
+            "value": "number | null"
+          },
+          "table": {
+            "type": {
+              "summary": "number | null"
+            }
+          }
+        },
+        "trendFontSize": {
+          "name": "trendFontSize",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            }
+          }
+        },
+        "comparisonValue": {
+          "name": "comparisonValue",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "number | null | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "number | null | undefined"
+            }
+          }
+        },
+        "showChangeAsPercentage": {
+          "name": "showChangeAsPercentage",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "invertChangeColors": {
+          "name": "invertChangeColors",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "invertTrendDirection": {
+          "name": "invertTrendDirection",
+          "description": "Reverses only the trend arrow. Defaults to `invertChangeColors`.",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "comparisonLabel": {
+          "name": "comparisonLabel",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "equalComparisonLabel": {
+          "name": "equalComparisonLabel",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {
+              "summary": "'No change'"
+            }
+          }
+        },
+        "percentageDecimalPlaces": {
+          "name": "percentageDecimalPlaces",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            },
+            "defaultValue": {
+              "summary": "1"
+            }
+          }
+        },
+        "valueFontSize": {
+          "name": "valueFontSize",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "CssSize | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "CssSize | undefined"
+            }
+          }
+        },
+        "noPreviousDataLabel": {
+          "name": "noPreviousDataLabel",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {
+              "summary": "'No previous data'"
+            }
+          }
+        },
+        "displayNullAs": {
+          "name": "displayNullAs",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {
+              "summary": "''"
+            }
+          }
+        },
+        "valueFormatter": {
+          "name": "valueFormatter",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "(value: number) => string"
+          },
+          "table": {
+            "type": {
+              "summary": "(value: number) => string"
+            }
+          }
+        }
+      }
+    }
+  }
+}

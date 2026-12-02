@@ -1,0 +1,644 @@
+{
+  "components": {
+    "editors-daterangepickerfield": {
+      "id": "editors-daterangepickerfield",
+      "path": "./src/components/editors/dates/DateRangePickerField/DateRangePickerField.stories.tsx",
+      "name": "DateRangePickerField",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "DateRangePickerField",
+        "exportName": "DateRangePickerField",
+        "filePath": "src/components/editors/dates/DateRangePickerField/DateRangePickerField.tsx",
+        "props": {
+          "displayValue": {
+            "name": "displayValue",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "DateRangePickerFieldProps",
+              "fileName": "src/components/editors/dates/DateRangePickerField/DateRangePickerField.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/editors/dates/DateRangePickerField/DateRangePickerField.tsx"
+              }
+            ]
+          },
+          "startIcon": {
+            "name": "startIcon",
+            "required": false,
+            "type": {
+              "name": "ComponentType<IconProps> | undefined"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "DateRangePickerFieldProps",
+              "fileName": "src/components/editors/dates/DateRangePickerField/DateRangePickerField.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/editors/dates/DateRangePickerField/DateRangePickerField.tsx"
+              }
+            ]
+          },
+          "placeholder": {
+            "name": "placeholder",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "DateRangePickerFieldProps",
+              "fileName": "src/components/editors/dates/DateRangePickerField/DateRangePickerField.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/editors/dates/DateRangePickerField/DateRangePickerField.tsx"
+              }
+            ]
+          },
+          "disabled": {
+            "name": "disabled",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "DateRangePickerFieldProps",
+              "fileName": "src/components/editors/dates/DateRangePickerField/DateRangePickerField.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/editors/dates/DateRangePickerField/DateRangePickerField.tsx"
+              }
+            ]
+          },
+          "error": {
+            "name": "error",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "DateRangePickerFieldProps",
+              "fileName": "src/components/editors/dates/DateRangePickerField/DateRangePickerField.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/editors/dates/DateRangePickerField/DateRangePickerField.tsx"
+              }
+            ]
+          },
+          "errorMessage": {
+            "name": "errorMessage",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "DateRangePickerFieldProps",
+              "fileName": "src/components/editors/dates/DateRangePickerField/DateRangePickerField.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/editors/dates/DateRangePickerField/DateRangePickerField.tsx"
+              }
+            ]
+          },
+          "clearable": {
+            "name": "clearable",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "DateRangePickerFieldProps",
+              "fileName": "src/components/editors/dates/DateRangePickerField/DateRangePickerField.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/editors/dates/DateRangePickerField/DateRangePickerField.tsx"
+              }
+            ]
+          },
+          "onChange": {
+            "name": "onChange",
+            "required": true,
+            "type": {
+              "name": "((dateRange: DateRange | undefined) => void) & ((dateRange: DateRange | undefined) => void)"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "DateRangePickerFieldProps",
+              "fileName": "src/components/editors/dates/DateRangePickerField/DateRangePickerField.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/editors/dates/DateRangePickerField/DateRangePickerField.tsx"
+              },
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/editors/dates/DateRangePicker/DateRangePicker.tsx"
+              }
+            ]
+          },
+          "submitLabel": {
+            "name": "submitLabel",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "'Apply'"
+            },
+            "parent": {
+              "name": "DateRangePickerFieldProps",
+              "fileName": "src/components/editors/dates/DateRangePickerField/DateRangePickerField.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/editors/dates/DateRangePickerField/DateRangePickerField.tsx"
+              }
+            ]
+          },
+          "avoidCollisions": {
+            "name": "avoidCollisions",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "DateRangePickerFieldProps",
+              "fileName": "src/components/editors/dates/DateRangePickerField/DateRangePickerField.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/editors/dates/DateRangePickerField/DateRangePickerField.tsx"
+              }
+            ]
+          },
+          "ariaLabel": {
+            "name": "ariaLabel",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "DateRangePickerFieldProps",
+              "fileName": "src/components/editors/dates/DateRangePickerField/DateRangePickerField.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/editors/dates/DateRangePickerField/DateRangePickerField.tsx"
+              }
+            ]
+          },
+          "clearLabel": {
+            "name": "clearLabel",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "DateRangePickerFieldProps",
+              "fileName": "src/components/editors/dates/DateRangePickerField/DateRangePickerField.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/editors/dates/DateRangePickerField/DateRangePickerField.tsx"
+              }
+            ]
+          },
+          "className": {
+            "name": "className",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "FieldHeaderProps",
+              "fileName": "src/components/shared/Field/FieldHeader.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/shared/Field/FieldHeader.tsx"
+              }
+            ]
+          },
+          "label": {
+            "name": "label",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "FieldHeaderProps",
+              "fileName": "src/components/shared/Field/FieldHeader.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/shared/Field/FieldHeader.tsx"
+              }
+            ]
+          },
+          "required": {
+            "name": "required",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "FieldHeaderProps",
+              "fileName": "src/components/shared/Field/FieldHeader.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/shared/Field/FieldHeader.tsx"
+              }
+            ]
+          },
+          "requiredLabel": {
+            "name": "requiredLabel",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "FieldHeaderProps",
+              "fileName": "src/components/shared/Field/FieldHeader.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/shared/Field/FieldHeader.tsx"
+              }
+            ]
+          },
+          "numberOfMonths": {
+            "name": "numberOfMonths",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "1"
+            },
+            "parent": {
+              "name": "DateRangePickerProps",
+              "fileName": "src/components/editors/dates/DateRangePicker/DateRangePicker.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/editors/dates/DateRangePicker/DateRangePicker.tsx"
+              }
+            ]
+          },
+          "locale": {
+            "name": "locale",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "DateRangePickerProps",
+              "fileName": "src/components/editors/dates/DateRangePicker/DateRangePicker.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/editors/dates/DateRangePicker/DateRangePicker.tsx"
+              }
+            ]
+          },
+          "value": {
+            "name": "value",
+            "required": false,
+            "type": {
+              "name": "DateRange"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "DateRangePickerProps",
+              "fileName": "src/components/editors/dates/DateRangePicker/DateRangePicker.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/editors/dates/DateRangePicker/DateRangePicker.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "displayValue": {
+          "name": "displayValue",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "startIcon": {
+          "name": "startIcon",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "ComponentType<IconProps> | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "ComponentType<IconProps> | undefined"
+            }
+          }
+        },
+        "placeholder": {
+          "name": "placeholder",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "disabled": {
+          "name": "disabled",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "error": {
+          "name": "error",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "errorMessage": {
+          "name": "errorMessage",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "clearable": {
+          "name": "clearable",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "onChange": {
+          "name": "onChange",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "function",
+            "value": "((dateRange: DateRange | undefined) => void) & ((dateRange: DateRange | undefined) => void)"
+          },
+          "table": {
+            "type": {
+              "summary": "((dateRange: DateRange | undefined) => void) & ((dateRange: DateRange | undefined) => void)"
+            }
+          }
+        },
+        "submitLabel": {
+          "name": "submitLabel",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {
+              "summary": "'Apply'"
+            }
+          }
+        },
+        "avoidCollisions": {
+          "name": "avoidCollisions",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "ariaLabel": {
+          "name": "ariaLabel",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "clearLabel": {
+          "name": "clearLabel",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "className": {
+          "name": "className",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "label": {
+          "name": "label",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "required": {
+          "name": "required",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "requiredLabel": {
+          "name": "requiredLabel",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "numberOfMonths": {
+          "name": "numberOfMonths",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            },
+            "defaultValue": {
+              "summary": "1"
+            }
+          }
+        },
+        "locale": {
+          "name": "locale",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "value": {
+          "name": "value",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "DateRange"
+          },
+          "table": {
+            "type": {
+              "summary": "DateRange"
+            }
+          }
+        }
+      }
+    }
+  }
+}

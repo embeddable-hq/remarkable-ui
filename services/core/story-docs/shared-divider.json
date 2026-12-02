@@ -1,0 +1,105 @@
+{
+  "components": {
+    "shared-divider": {
+      "id": "shared-divider",
+      "name": "Divider",
+      "path": "./src/components/shared/Divider/Divider.stories.tsx",
+      "import": "import { Divider } from '@embeddable.com/remarkable-ui';",
+      "stories": {
+        "shared-divider--horizontal": {
+          "id": "shared-divider--horizontal",
+          "name": "Horizontal",
+          "snippet": "const Horizontal = () => <Divider />;",
+          "template": [
+            "const Horizontal = () => <Divider",
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "shared-divider--vertical": {
+          "id": "shared-divider--vertical",
+          "name": "Vertical",
+          "snippet": "const Vertical = () => <Divider vertical />;",
+          "template": [
+            "const Vertical = () => <Divider",
+            {
+              "kind": "attr",
+              "arg": "vertical",
+              "text": " vertical",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "vertical"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "shared-divider--with-thickness": {
+          "id": "shared-divider--with-thickness",
+          "name": "With Thickness",
+          "snippet": "const WithThickness = () => <Divider thickness={4} />;",
+          "template": [
+            "const WithThickness = () => <Divider",
+            {
+              "kind": "attr",
+              "arg": "thickness",
+              "text": " thickness={4}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "thickness"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "shared-divider--with-color": {
+          "id": "shared-divider--with-color",
+          "name": "With Color",
+          "snippet": "const WithColor = () => <Divider color=\"red\" />;",
+          "template": [
+            "const WithColor = () => <Divider",
+            {
+              "kind": "attr",
+              "arg": "color",
+              "text": " color=\"red\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "color"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

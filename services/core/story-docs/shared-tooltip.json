@@ -1,0 +1,79 @@
+{
+  "components": {
+    "shared-tooltip": {
+      "id": "shared-tooltip",
+      "name": "Tooltip",
+      "path": "./src/components/shared/Tooltip/Tooltip.stories.tsx",
+      "import": "import { Button, Tooltip } from '@embeddable.com/remarkable-ui';",
+      "stories": {
+        "shared-tooltip--default": {
+          "id": "shared-tooltip--default",
+          "name": "Default",
+          "snippet": "const Default = () => (\n  <Tooltip trigger={<Button>Hover me</Button>}>\n    This is a tooltip content\n  </Tooltip>\n);",
+          "template": [
+            "const Default = () => (\n  <Tooltip",
+            {
+              "kind": "attr",
+              "arg": "trigger",
+              "text": " trigger={<Button>Hover me</Button>}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "trigger",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "\n    This is a tooltip content",
+              "space": "\n    "
+            },
+            "\n  </Tooltip>\n);"
+          ]
+        },
+        "shared-tooltip--long-tooltip": {
+          "id": "shared-tooltip--long-tooltip",
+          "name": "Long Tooltip",
+          "snippet": "const LongTooltip = () => (\n  <Tooltip trigger={<Button>Hover me</Button>}>\n    This is a tooltip content with a bit longer text to demonstrate how it looks like when there is more content inside the tooltip.\n  </Tooltip>\n);",
+          "template": [
+            "const LongTooltip = () => (\n  <Tooltip",
+            {
+              "kind": "attr",
+              "arg": "trigger",
+              "text": " trigger={<Button>Hover me</Button>}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "trigger",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "\n    This is a tooltip content with a bit longer text to demonstrate how it looks like when there is more content inside the tooltip.",
+              "space": "\n    "
+            },
+            "\n  </Tooltip>\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

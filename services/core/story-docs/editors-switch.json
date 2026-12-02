@@ -1,0 +1,170 @@
+{
+  "components": {
+    "editors-switch": {
+      "id": "editors-switch",
+      "name": "Switch",
+      "path": "./src/components/editors/Switch/Switch.stories.tsx",
+      "import": "import { Switch } from '@embeddable.com/remarkable-ui';",
+      "stories": {
+        "editors-switch--playground": {
+          "id": "editors-switch--playground",
+          "name": "Playground",
+          "snippet": "const Playground = (args) => {\n  const [, updateArgs] = useArgs();\n\n  const handleChange = (checked: boolean) => {\n    updateArgs({ checked });\n    args.onChange?.(checked);\n  };\n\n  return <Switch\n    checked={false}\n    disabled={false}\n    label=\"Switch Label\"\n    onChange={handleChange}\n  />;\n};",
+          "template": [
+            "const Playground = (args) => {\n  const [, updateArgs] = useArgs();\n\n  const handleChange = (checked: boolean) => {\n    updateArgs({ checked });\n    args.onChange?.(checked);\n  };\n\n  return <Switch",
+            {
+              "kind": "attr",
+              "arg": "checked",
+              "text": "\n    checked={false}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "disabled",
+              "text": "\n    disabled={false}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "label",
+              "text": "\n    label=\"Switch Label\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "onChange",
+                "checked",
+                "disabled",
+                "label"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n    onChange={handleChange}\n  />;\n};"
+          ]
+        },
+        "editors-switch--basic": {
+          "id": "editors-switch--basic",
+          "name": "Basic",
+          "snippet": "const Basic = () => (\n  <Switch checked={false} disabled={false} label={undefined} />\n);",
+          "template": [
+            "const Basic = () => (\n  <Switch",
+            {
+              "kind": "attr",
+              "arg": "checked",
+              "text": " checked={false}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "disabled",
+              "text": " disabled={false}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "label",
+              "text": " label={undefined}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "checked",
+                "disabled",
+                "label"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />\n);"
+          ]
+        },
+        "editors-switch--with-label": {
+          "id": "editors-switch--with-label",
+          "name": "With Label",
+          "snippet": "const WithLabel = () => (\n  <Switch checked={false} disabled={false} label=\"Switch Label\" />\n);",
+          "template": [
+            "const WithLabel = () => (\n  <Switch",
+            {
+              "kind": "attr",
+              "arg": "checked",
+              "text": " checked={false}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "disabled",
+              "text": " disabled={false}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "label",
+              "text": " label=\"Switch Label\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "checked",
+                "disabled",
+                "label"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />\n);"
+          ]
+        },
+        "editors-switch--disabled": {
+          "id": "editors-switch--disabled",
+          "name": "Disabled",
+          "snippet": "const Disabled = () => <Switch checked={false} disabled label={undefined} />;",
+          "template": [
+            "const Disabled = () => <Switch",
+            {
+              "kind": "attr",
+              "arg": "checked",
+              "text": " checked={false}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "disabled",
+              "text": " disabled",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "label",
+              "text": " label={undefined}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "checked",
+                "disabled",
+                "label"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

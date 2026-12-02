@@ -1,0 +1,17 @@
+{
+  "components": {
+    "shared-skeleton": {
+      "id": "shared-skeleton",
+      "path": "./src/components/shared/Skeleton/Skeleton.stories.tsx",
+      "name": "Skeleton",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "Skeleton",
+        "exportName": "Skeleton",
+        "filePath": "src/components/shared/Skeleton/Skeleton.tsx",
+        "props": {}
+      },
+      "argTypes": {}
+    }
+  }
+}

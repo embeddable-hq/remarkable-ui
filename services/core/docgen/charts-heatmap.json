@@ -1,0 +1,556 @@
+{
+  "components": {
+    "charts-heatmap": {
+      "id": "charts-heatmap",
+      "path": "./src/components/charts/tables/HeatMap/HeatMap.stories.tsx",
+      "name": "HeatMap",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "HeatMap",
+        "exportName": "HeatMap",
+        "filePath": "src/components/charts/tables/HeatMap/HeatMap.tsx",
+        "props": {
+          "data": {
+            "name": "data",
+            "required": true,
+            "type": {
+              "name": "T[]",
+              "element": {
+                "name": "Record<string, unknown>"
+              }
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "HeatMapProps",
+              "fileName": "src/components/charts/tables/HeatMap/HeatMap.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/charts/tables/HeatMap/HeatMap.types.ts"
+              }
+            ]
+          },
+          "measure": {
+            "name": "measure",
+            "required": true,
+            "type": {
+              "name": "HeatMapPropsMeasure<T>"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "HeatMapProps",
+              "fileName": "src/components/charts/tables/HeatMap/HeatMap.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/charts/tables/HeatMap/HeatMap.types.ts"
+              }
+            ]
+          },
+          "rowDimension": {
+            "name": "rowDimension",
+            "required": true,
+            "type": {
+              "name": "HeatMapPropsDimension<T>"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "HeatMapProps",
+              "fileName": "src/components/charts/tables/HeatMap/HeatMap.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/charts/tables/HeatMap/HeatMap.types.ts"
+              }
+            ]
+          },
+          "columnDimension": {
+            "name": "columnDimension",
+            "required": true,
+            "type": {
+              "name": "HeatMapPropsDimension<T>"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "HeatMapProps",
+              "fileName": "src/components/charts/tables/HeatMap/HeatMap.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/charts/tables/HeatMap/HeatMap.types.ts"
+              }
+            ]
+          },
+          "showValues": {
+            "name": "showValues",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "false"
+            },
+            "parent": {
+              "name": "HeatMapProps",
+              "fileName": "src/components/charts/tables/HeatMap/HeatMap.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/charts/tables/HeatMap/HeatMap.types.ts"
+              }
+            ]
+          },
+          "className": {
+            "name": "className",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "HeatMapProps",
+              "fileName": "src/components/charts/tables/HeatMap/HeatMap.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/charts/tables/HeatMap/HeatMap.types.ts"
+              }
+            ]
+          },
+          "displayNullAs": {
+            "name": "displayNullAs",
+            "required": false,
+            "type": {
+              "name": "string | number | undefined"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "HeatMapProps",
+              "fileName": "src/components/charts/tables/HeatMap/HeatMap.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/charts/tables/HeatMap/HeatMap.types.ts"
+              }
+            ]
+          },
+          "minThreshold": {
+            "name": "minThreshold",
+            "required": false,
+            "type": {
+              "name": "HeatMapPropsThreshold"
+            },
+            "description": "Color thresholds — number = raw value, \"NN%\" = percentage of [min..max].",
+            "defaultValue": null,
+            "parent": {
+              "name": "HeatMapProps",
+              "fileName": "src/components/charts/tables/HeatMap/HeatMap.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/charts/tables/HeatMap/HeatMap.types.ts"
+              }
+            ]
+          },
+          "maxThreshold": {
+            "name": "maxThreshold",
+            "required": false,
+            "type": {
+              "name": "HeatMapPropsThreshold"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "HeatMapProps",
+              "fileName": "src/components/charts/tables/HeatMap/HeatMap.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/charts/tables/HeatMap/HeatMap.types.ts"
+              }
+            ]
+          },
+          "minColor": {
+            "name": "minColor",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "HeatMapProps",
+              "fileName": "src/components/charts/tables/HeatMap/HeatMap.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/charts/tables/HeatMap/HeatMap.types.ts"
+              }
+            ]
+          },
+          "midColor": {
+            "name": "midColor",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "getStyle('--em-tablechart-heatmap-color', '#FF5400')"
+            },
+            "parent": {
+              "name": "HeatMapProps",
+              "fileName": "src/components/charts/tables/HeatMap/HeatMap.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/charts/tables/HeatMap/HeatMap.types.ts"
+              }
+            ]
+          },
+          "maxColor": {
+            "name": "maxColor",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "HeatMapProps",
+              "fileName": "src/components/charts/tables/HeatMap/HeatMap.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/charts/tables/HeatMap/HeatMap.types.ts"
+              }
+            ]
+          },
+          "columnWidth": {
+            "name": "columnWidth",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "HeatMapProps",
+              "fileName": "src/components/charts/tables/HeatMap/HeatMap.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/charts/tables/HeatMap/HeatMap.types.ts"
+              }
+            ]
+          },
+          "firstColumnWidth": {
+            "name": "firstColumnWidth",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "HeatMapProps",
+              "fileName": "src/components/charts/tables/HeatMap/HeatMap.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/charts/tables/HeatMap/HeatMap.types.ts"
+              }
+            ]
+          },
+          "missingCellColor": {
+            "name": "missingCellColor",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "HeatMapProps",
+              "fileName": "src/components/charts/tables/HeatMap/HeatMap.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/charts/tables/HeatMap/HeatMap.types.ts"
+              }
+            ]
+          },
+          "onCellClick": {
+            "name": "onCellClick",
+            "required": false,
+            "type": {
+              "name": "(args: HeatMapCellClickArg) => void"
+            },
+            "description": "Optional click handler — called when a data cell is clicked.",
+            "defaultValue": null,
+            "parent": {
+              "name": "HeatMapProps",
+              "fileName": "src/components/charts/tables/HeatMap/HeatMap.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/charts/tables/HeatMap/HeatMap.types.ts"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "data": {
+          "name": "data",
+          "description": "",
+          "type": {
+            "required": true,
+            "raw": "T[]",
+            "name": "array",
+            "value": {
+              "name": "other",
+              "value": "Record<string, unknown>"
+            }
+          },
+          "table": {
+            "type": {
+              "summary": "T[]"
+            }
+          }
+        },
+        "measure": {
+          "name": "measure",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "other",
+            "value": "HeatMapPropsMeasure<T>"
+          },
+          "table": {
+            "type": {
+              "summary": "HeatMapPropsMeasure<T>"
+            }
+          }
+        },
+        "rowDimension": {
+          "name": "rowDimension",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "other",
+            "value": "HeatMapPropsDimension<T>"
+          },
+          "table": {
+            "type": {
+              "summary": "HeatMapPropsDimension<T>"
+            }
+          }
+        },
+        "columnDimension": {
+          "name": "columnDimension",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "other",
+            "value": "HeatMapPropsDimension<T>"
+          },
+          "table": {
+            "type": {
+              "summary": "HeatMapPropsDimension<T>"
+            }
+          }
+        },
+        "showValues": {
+          "name": "showValues",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "false"
+            }
+          }
+        },
+        "className": {
+          "name": "className",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "displayNullAs": {
+          "name": "displayNullAs",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "string | number | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "string | number | undefined"
+            }
+          }
+        },
+        "minThreshold": {
+          "name": "minThreshold",
+          "description": "Color thresholds — number = raw value, \"NN%\" = percentage of [min..max].",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "HeatMapPropsThreshold"
+          },
+          "table": {
+            "type": {
+              "summary": "HeatMapPropsThreshold"
+            }
+          }
+        },
+        "maxThreshold": {
+          "name": "maxThreshold",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "HeatMapPropsThreshold"
+          },
+          "table": {
+            "type": {
+              "summary": "HeatMapPropsThreshold"
+            }
+          }
+        },
+        "minColor": {
+          "name": "minColor",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "midColor": {
+          "name": "midColor",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {
+              "summary": "getStyle('--em-tablechart-heatmap-color', '#FF5400')"
+            }
+          }
+        },
+        "maxColor": {
+          "name": "maxColor",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "columnWidth": {
+          "name": "columnWidth",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            }
+          }
+        },
+        "firstColumnWidth": {
+          "name": "firstColumnWidth",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            }
+          }
+        },
+        "missingCellColor": {
+          "name": "missingCellColor",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "onCellClick": {
+          "name": "onCellClick",
+          "description": "Optional click handler — called when a data cell is clicked.",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "(args: HeatMapCellClickArg) => void"
+          },
+          "table": {
+            "type": {
+              "summary": "(args: HeatMapCellClickArg) => void"
+            }
+          }
+        }
+      }
+    }
+  }
+}

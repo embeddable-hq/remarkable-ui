@@ -1,0 +1,157 @@
+{
+  "components": {
+    "charts-shared-kpitrend": {
+      "id": "charts-shared-kpitrend",
+      "path": "./src/components/shared/KpiTrend/KpiTrend.stories.tsx",
+      "name": "KpiTrend",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "KpiTrend",
+        "exportName": "KpiTrend",
+        "filePath": "src/components/shared/KpiTrend/KpiTrend.tsx",
+        "props": {
+          "value": {
+            "name": "value",
+            "required": true,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "KpiTrendProps",
+              "fileName": "src/components/shared/KpiTrend/KpiTrend.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/shared/KpiTrend/KpiTrend.tsx"
+              }
+            ]
+          },
+          "reverseTrend": {
+            "name": "reverseTrend",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "false"
+            },
+            "parent": {
+              "name": "KpiTrendProps",
+              "fileName": "src/components/shared/KpiTrend/KpiTrend.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/shared/KpiTrend/KpiTrend.tsx"
+              }
+            ]
+          },
+          "reverseColor": {
+            "name": "reverseColor",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "Controls badge color independently of arrow direction. Defaults to `reverseTrend`.",
+            "defaultValue": {
+              "value": "false"
+            },
+            "parent": {
+              "name": "KpiTrendProps",
+              "fileName": "src/components/shared/KpiTrend/KpiTrend.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/shared/KpiTrend/KpiTrend.tsx"
+              }
+            ]
+          },
+          "className": {
+            "name": "className",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "KpiTrendProps",
+              "fileName": "src/components/shared/KpiTrend/KpiTrend.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/shared/KpiTrend/KpiTrend.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "value": {
+          "name": "value",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "reverseTrend": {
+          "name": "reverseTrend",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "false"
+            }
+          }
+        },
+        "reverseColor": {
+          "name": "reverseColor",
+          "description": "Controls badge color independently of arrow direction. Defaults to `reverseTrend`.",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "false"
+            }
+          }
+        },
+        "className": {
+          "name": "className",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        }
+      }
+    }
+  }
+}

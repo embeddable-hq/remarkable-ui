@@ -1,0 +1,20 @@
+{
+  "components": {
+    "foundations-borderradius": {
+      "id": "foundations-borderradius",
+      "name": "BorderRadius",
+      "path": "./src/components/shared/Foundations/BorderRadius.stories.tsx",
+      "stories": {
+        "foundations-borderradius--default": {
+          "id": "foundations-borderradius--default",
+          "name": "Default",
+          "snippet": "const Default = () => {\n  return (\n    <table className=\"storybook-table\">\n      <thead>\n        <tr>\n          <th>Variable Name</th>\n          <th>Value/Preview</th>\n        </tr>\n      </thead>\n      <tbody>\n        {Object.entries(stylesBorderRadius).map(([key, value]) => (\n          <tr key={key}>\n            <td>{key}</td>\n            <td>\n              <div style={{ ...style, borderRadius: value }}>\n                <div style={storybookStyleLabel}>{value}</div>\n              </div>\n            </td>\n          </tr>\n        ))}\n      </tbody>\n    </table>\n  );\n};",
+          "template": [
+            "const Default = () => {\n  return (\n    <table className=\"storybook-table\">\n      <thead>\n        <tr>\n          <th>Variable Name</th>\n          <th>Value/Preview</th>\n        </tr>\n      </thead>\n      <tbody>\n        {Object.entries(stylesBorderRadius).map(([key, value]) => (\n          <tr key={key}>\n            <td>{key}</td>\n            <td>\n              <div style={{ ...style, borderRadius: value }}>\n                <div style={storybookStyleLabel}>{value}</div>\n              </div>\n            </td>\n          </tr>\n        ))}\n      </tbody>\n    </table>\n  );\n};"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

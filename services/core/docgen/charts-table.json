@@ -1,0 +1,466 @@
+{
+  "components": {
+    "charts-table": {
+      "id": "charts-table",
+      "path": "./src/components/charts/tables/Table/TablePaginated/TablePaginated.stories.tsx",
+      "name": "TablePaginatedChart",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "TablePaginated",
+        "exportName": "TablePaginated",
+        "filePath": "src/components/charts/tables/Table/TablePaginated/TablePaginated.tsx",
+        "props": {
+          "showIndex": {
+            "name": "showIndex",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "false"
+            },
+            "parent": {
+              "name": "TablePaginatedProps",
+              "fileName": "src/components/charts/tables/Table/TablePaginated/TablePaginated.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/charts/tables/Table/TablePaginated/TablePaginated.tsx"
+              }
+            ]
+          },
+          "className": {
+            "name": "className",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "TablePaginatedProps",
+              "fileName": "src/components/charts/tables/Table/TablePaginated/TablePaginated.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/charts/tables/Table/TablePaginated/TablePaginated.tsx"
+              }
+            ]
+          },
+          "headers": {
+            "name": "headers",
+            "required": true,
+            "type": {
+              "name": "TableHeaderItem<any>[]",
+              "element": {
+                "name": "TableHeaderItem<any>"
+              }
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "TablePaginatedProps",
+              "fileName": "src/components/charts/tables/Table/TablePaginated/TablePaginated.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/charts/tables/Table/TablePaginated/TablePaginated.tsx"
+              }
+            ]
+          },
+          "rows": {
+            "name": "rows",
+            "required": true,
+            "type": {
+              "name": "any[]",
+              "element": {
+                "name": "any"
+              }
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "TablePaginatedProps",
+              "fileName": "src/components/charts/tables/Table/TablePaginated/TablePaginated.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/charts/tables/Table/TablePaginated/TablePaginated.tsx"
+              }
+            ]
+          },
+          "page": {
+            "name": "page",
+            "required": true,
+            "type": {
+              "name": "number"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "TablePaginatedProps",
+              "fileName": "src/components/charts/tables/Table/TablePaginated/TablePaginated.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/charts/tables/Table/TablePaginated/TablePaginated.tsx"
+              }
+            ]
+          },
+          "pageSize": {
+            "name": "pageSize",
+            "required": true,
+            "type": {
+              "name": "number"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "TablePaginatedProps",
+              "fileName": "src/components/charts/tables/Table/TablePaginated/TablePaginated.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/charts/tables/Table/TablePaginated/TablePaginated.tsx"
+              }
+            ]
+          },
+          "paginationLabel": {
+            "name": "paginationLabel",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "TablePaginatedProps",
+              "fileName": "src/components/charts/tables/Table/TablePaginated/TablePaginated.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/charts/tables/Table/TablePaginated/TablePaginated.tsx"
+              }
+            ]
+          },
+          "total": {
+            "name": "total",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "TablePaginatedProps",
+              "fileName": "src/components/charts/tables/Table/TablePaginated/TablePaginated.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/charts/tables/Table/TablePaginated/TablePaginated.tsx"
+              }
+            ]
+          },
+          "sort": {
+            "name": "sort",
+            "required": false,
+            "type": {
+              "name": "TableSort<any>"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "TablePaginatedProps",
+              "fileName": "src/components/charts/tables/Table/TablePaginated/TablePaginated.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/charts/tables/Table/TablePaginated/TablePaginated.tsx"
+              }
+            ]
+          },
+          "onRowIndexClick": {
+            "name": "onRowIndexClick",
+            "required": false,
+            "type": {
+              "name": "(rowIndex: number) => void"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "TablePaginatedProps",
+              "fileName": "src/components/charts/tables/Table/TablePaginated/TablePaginated.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/charts/tables/Table/TablePaginated/TablePaginated.tsx"
+              }
+            ]
+          },
+          "onPageChange": {
+            "name": "onPageChange",
+            "required": true,
+            "type": {
+              "name": "(page: number) => void"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "TablePaginatedProps",
+              "fileName": "src/components/charts/tables/Table/TablePaginated/TablePaginated.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/charts/tables/Table/TablePaginated/TablePaginated.tsx"
+              }
+            ]
+          },
+          "onSortChange": {
+            "name": "onSortChange",
+            "required": false,
+            "type": {
+              "name": "(value: TableSort<any> | undefined) => void"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "TablePaginatedProps",
+              "fileName": "src/components/charts/tables/Table/TablePaginated/TablePaginated.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/charts/tables/Table/TablePaginated/TablePaginated.tsx"
+              }
+            ]
+          },
+          "ref": {
+            "name": "ref",
+            "required": false,
+            "type": {
+              "name": "Ref<HTMLDivElement> | undefined"
+            },
+            "description": "Allows getting a ref to the component instance.\nOnce the component unmounts, React will set `ref.current` to `null`\n(or call the ref with `null` if you passed a callback ref).",
+            "defaultValue": null,
+            "parent": {
+              "name": "RefAttributes",
+              "fileName": "node_modules/@types/react/index.d.ts"
+            },
+            "declarations": [
+              {
+                "name": "RefAttributes",
+                "fileName": "node_modules/@types/react/index.d.ts"
+              }
+            ]
+          },
+          "key": {
+            "name": "key",
+            "required": false,
+            "type": {
+              "name": "Key | null | undefined"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "Attributes",
+              "fileName": "node_modules/@types/react/index.d.ts"
+            },
+            "declarations": [
+              {
+                "name": "Attributes",
+                "fileName": "node_modules/@types/react/index.d.ts"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "showIndex": {
+          "name": "showIndex",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "false"
+            }
+          }
+        },
+        "className": {
+          "name": "className",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "headers": {
+          "name": "headers",
+          "description": "",
+          "type": {
+            "required": true,
+            "raw": "TableHeaderItem<any>[]",
+            "name": "array",
+            "value": {
+              "name": "other",
+              "value": "TableHeaderItem<any>"
+            }
+          },
+          "table": {
+            "type": {
+              "summary": "TableHeaderItem<any>[]"
+            }
+          }
+        },
+        "rows": {
+          "name": "rows",
+          "description": "",
+          "type": {
+            "required": true,
+            "raw": "any[]",
+            "name": "array",
+            "value": {
+              "name": "other",
+              "value": "any"
+            }
+          },
+          "table": {
+            "type": {
+              "summary": "any[]"
+            }
+          }
+        },
+        "page": {
+          "name": "page",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            }
+          }
+        },
+        "pageSize": {
+          "name": "pageSize",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            }
+          }
+        },
+        "paginationLabel": {
+          "name": "paginationLabel",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "total": {
+          "name": "total",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            }
+          }
+        },
+        "sort": {
+          "name": "sort",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "TableSort<any>"
+          },
+          "table": {
+            "type": {
+              "summary": "TableSort<any>"
+            }
+          }
+        },
+        "onRowIndexClick": {
+          "name": "onRowIndexClick",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "(rowIndex: number) => void"
+          },
+          "table": {
+            "type": {
+              "summary": "(rowIndex: number) => void"
+            }
+          }
+        },
+        "onPageChange": {
+          "name": "onPageChange",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "function",
+            "value": "(page: number) => void"
+          },
+          "table": {
+            "type": {
+              "summary": "(page: number) => void"
+            }
+          }
+        },
+        "onSortChange": {
+          "name": "onSortChange",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "(value: TableSort<any> | undefined) => void"
+          },
+          "table": {
+            "type": {
+              "summary": "(value: TableSort<any> | undefined) => void"
+            }
+          }
+        }
+      }
+    }
+  }
+}

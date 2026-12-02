@@ -1,0 +1,51 @@
+{
+  "components": {
+    "shared-markdown": {
+      "id": "shared-markdown",
+      "path": "./src/components/shared/Markdown/Markdown.stories.tsx",
+      "name": "Markdown",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "Markdown",
+        "exportName": "Markdown",
+        "filePath": "src/components/shared/Markdown/Markdown.tsx",
+        "props": {
+          "content": {
+            "name": "content",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "MarkdownProps",
+              "fileName": "src/components/shared/Markdown/Markdown.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/shared/Markdown/Markdown.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "content": {
+          "name": "content",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,428 @@
+{
+  "components": {
+    "charts-bubblechart": {
+      "id": "charts-bubblechart",
+      "name": "BubbleChart",
+      "path": "./src/components/charts/scatter/BubbleChart/BubbleChart.stories.tsx",
+      "import": "import { BubbleChart } from '@embeddable.com/remarkable-ui';",
+      "stories": {
+        "charts-bubblechart--default": {
+          "id": "charts-bubblechart--default",
+          "name": "Default",
+          "snippet": "const Default = () => (\n  <BubbleChart\n    data={{\n      datasets: [\n        {\n          label: 'North America',\n          data: [\n            { x: 42, y: 18, size: 320, label: 'Toronto' },\n            { x: 55, y: 24, size: 580, label: 'Chicago' },\n            { x: 38, y: 31, size: 410, label: 'Seattle' },\n            { x: 62, y: 14, size: 190, label: 'Miami' },\n          ],\n        },\n        {\n          label: 'Europe',\n          data: [\n            { x: 35, y: 22, size: 270, label: 'Berlin' },\n            { x: 48, y: 28, size: 490, label: 'Paris' },\n            { x: 44, y: 19, size: 210, label: 'Madrid' },\n          ],\n        },\n      ],\n    }}\n    showValueLabels={false}\n    showPointLabels={false}\n    showLegend\n    showTooltips\n    xAxisLabel=\"Average order value ($)\"\n    yAxisLabel=\"Orders (thousands)\"\n    reverseXAxis={false}\n    showLogarithmicScale={false}\n    bubbleRadiusMin={5}\n    bubbleRadiusMax={20}\n  />\n);",
+          "template": [
+            "const Default = () => (\n  <BubbleChart",
+            {
+              "kind": "attr",
+              "arg": "data",
+              "text": "\n    data={{\n      datasets: [\n        {\n          label: 'North America',\n          data: [\n            { x: 42, y: 18, size: 320, label: 'Toronto' },\n            { x: 55, y: 24, size: 580, label: 'Chicago' },\n            { x: 38, y: 31, size: 410, label: 'Seattle' },\n            { x: 62, y: 14, size: 190, label: 'Miami' },\n          ],\n        },\n        {\n          label: 'Europe',\n          data: [\n            { x: 35, y: 22, size: 270, label: 'Berlin' },\n            { x: 48, y: 28, size: 490, label: 'Paris' },\n            { x: 44, y: 19, size: 210, label: 'Madrid' },\n          ],\n        },\n      ],\n    }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "showValueLabels",
+              "text": "\n    showValueLabels={false}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "showPointLabels",
+              "text": "\n    showPointLabels={false}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "showLegend",
+              "text": "\n    showLegend",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "showTooltips",
+              "text": "\n    showTooltips",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "xAxisLabel",
+              "text": "\n    xAxisLabel=\"Average order value ($)\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "yAxisLabel",
+              "text": "\n    yAxisLabel=\"Orders (thousands)\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "reverseXAxis",
+              "text": "\n    reverseXAxis={false}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "showLogarithmicScale",
+              "text": "\n    showLogarithmicScale={false}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "bubbleRadiusMin",
+              "text": "\n    bubbleRadiusMin={5}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "bubbleRadiusMax",
+              "text": "\n    bubbleRadiusMax={20}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "data",
+                "showValueLabels",
+                "showPointLabels",
+                "showLegend",
+                "showTooltips",
+                "xAxisLabel",
+                "yAxisLabel",
+                "reverseXAxis",
+                "showLogarithmicScale",
+                "bubbleRadiusMin",
+                "bubbleRadiusMax"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "charts-bubblechart--with-range": {
+          "id": "charts-bubblechart--with-range",
+          "name": "With Range",
+          "snippet": "const WithRange = () => (\n  <BubbleChart\n    data={{\n      datasets: [\n        {\n          label: 'North America',\n          data: [\n            { x: 42, y: 18, size: 320, label: 'Toronto' },\n            { x: 55, y: 24, size: 580, label: 'Chicago' },\n            { x: 38, y: 31, size: 410, label: 'Seattle' },\n            { x: 62, y: 14, size: 190, label: 'Miami' },\n          ],\n        },\n        {\n          label: 'Europe',\n          data: [\n            { x: 35, y: 22, size: 270, label: 'Berlin' },\n            { x: 48, y: 28, size: 490, label: 'Paris' },\n            { x: 44, y: 19, size: 210, label: 'Madrid' },\n          ],\n        },\n      ],\n    }}\n    showValueLabels\n    showPointLabels\n    showLegend\n    showTooltips\n    xAxisLabel=\"Average order value ($)\"\n    yAxisLabel=\"Orders (thousands)\"\n    reverseXAxis={false}\n    showLogarithmicScale={false}\n    bubbleRadiusMin={5}\n    bubbleRadiusMax={20}\n    xAxisRangeMin={30}\n    xAxisRangeMax={70}\n    yAxisRangeMin={10}\n    yAxisRangeMax={35}\n  />\n);",
+          "template": [
+            "const WithRange = () => (\n  <BubbleChart",
+            {
+              "kind": "attr",
+              "arg": "data",
+              "text": "\n    data={{\n      datasets: [\n        {\n          label: 'North America',\n          data: [\n            { x: 42, y: 18, size: 320, label: 'Toronto' },\n            { x: 55, y: 24, size: 580, label: 'Chicago' },\n            { x: 38, y: 31, size: 410, label: 'Seattle' },\n            { x: 62, y: 14, size: 190, label: 'Miami' },\n          ],\n        },\n        {\n          label: 'Europe',\n          data: [\n            { x: 35, y: 22, size: 270, label: 'Berlin' },\n            { x: 48, y: 28, size: 490, label: 'Paris' },\n            { x: 44, y: 19, size: 210, label: 'Madrid' },\n          ],\n        },\n      ],\n    }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "showValueLabels",
+              "text": "\n    showValueLabels",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "showPointLabels",
+              "text": "\n    showPointLabels",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "showLegend",
+              "text": "\n    showLegend",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "showTooltips",
+              "text": "\n    showTooltips",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "xAxisLabel",
+              "text": "\n    xAxisLabel=\"Average order value ($)\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "yAxisLabel",
+              "text": "\n    yAxisLabel=\"Orders (thousands)\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "reverseXAxis",
+              "text": "\n    reverseXAxis={false}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "showLogarithmicScale",
+              "text": "\n    showLogarithmicScale={false}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "bubbleRadiusMin",
+              "text": "\n    bubbleRadiusMin={5}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "bubbleRadiusMax",
+              "text": "\n    bubbleRadiusMax={20}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "xAxisRangeMin",
+              "text": "\n    xAxisRangeMin={30}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "xAxisRangeMax",
+              "text": "\n    xAxisRangeMax={70}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "yAxisRangeMin",
+              "text": "\n    yAxisRangeMin={10}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "yAxisRangeMax",
+              "text": "\n    yAxisRangeMax={35}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "data",
+                "showValueLabels",
+                "showPointLabels",
+                "showLegend",
+                "showTooltips",
+                "xAxisLabel",
+                "yAxisLabel",
+                "reverseXAxis",
+                "showLogarithmicScale",
+                "bubbleRadiusMin",
+                "bubbleRadiusMax",
+                "xAxisRangeMin",
+                "xAxisRangeMax",
+                "yAxisRangeMin",
+                "yAxisRangeMax"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "charts-bubblechart--resize": {
+          "id": "charts-bubblechart--resize",
+          "name": "Resize",
+          "snippet": "const Resize = () => (\n  <BubbleChart\n    data={{\n      datasets: [\n        {\n          label: 'North America',\n          data: [\n            { x: 42, y: 18, size: 320, label: 'Toronto' },\n            { x: 55, y: 24, size: 580, label: 'Chicago' },\n            { x: 38, y: 31, size: 410, label: 'Seattle' },\n            { x: 62, y: 14, size: 190, label: 'Miami' },\n          ],\n        },\n        {\n          label: 'Europe',\n          data: [\n            { x: 35, y: 22, size: 270, label: 'Berlin' },\n            { x: 48, y: 28, size: 490, label: 'Paris' },\n            { x: 44, y: 19, size: 210, label: 'Madrid' },\n          ],\n        },\n      ],\n    }}\n    showValueLabels={false}\n    showPointLabels={false}\n    showLegend\n    showTooltips\n    xAxisLabel=\"Average order value ($)\"\n    yAxisLabel=\"Orders (thousands)\"\n    reverseXAxis={false}\n    showLogarithmicScale={false}\n    bubbleRadiusMin={5}\n    bubbleRadiusMax={20}\n  />\n);",
+          "template": [
+            "const Resize = () => (\n  <BubbleChart",
+            {
+              "kind": "attr",
+              "arg": "data",
+              "text": "\n    data={{\n      datasets: [\n        {\n          label: 'North America',\n          data: [\n            { x: 42, y: 18, size: 320, label: 'Toronto' },\n            { x: 55, y: 24, size: 580, label: 'Chicago' },\n            { x: 38, y: 31, size: 410, label: 'Seattle' },\n            { x: 62, y: 14, size: 190, label: 'Miami' },\n          ],\n        },\n        {\n          label: 'Europe',\n          data: [\n            { x: 35, y: 22, size: 270, label: 'Berlin' },\n            { x: 48, y: 28, size: 490, label: 'Paris' },\n            { x: 44, y: 19, size: 210, label: 'Madrid' },\n          ],\n        },\n      ],\n    }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "showValueLabels",
+              "text": "\n    showValueLabels={false}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "showPointLabels",
+              "text": "\n    showPointLabels={false}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "showLegend",
+              "text": "\n    showLegend",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "showTooltips",
+              "text": "\n    showTooltips",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "xAxisLabel",
+              "text": "\n    xAxisLabel=\"Average order value ($)\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "yAxisLabel",
+              "text": "\n    yAxisLabel=\"Orders (thousands)\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "reverseXAxis",
+              "text": "\n    reverseXAxis={false}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "showLogarithmicScale",
+              "text": "\n    showLogarithmicScale={false}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "bubbleRadiusMin",
+              "text": "\n    bubbleRadiusMin={5}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "bubbleRadiusMax",
+              "text": "\n    bubbleRadiusMax={20}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "data",
+                "showValueLabels",
+                "showPointLabels",
+                "showLegend",
+                "showTooltips",
+                "xAxisLabel",
+                "yAxisLabel",
+                "reverseXAxis",
+                "showLogarithmicScale",
+                "bubbleRadiusMin",
+                "bubbleRadiusMax"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "charts-bubblechart--null-measures": {
+          "id": "charts-bubblechart--null-measures",
+          "name": "Null Measures",
+          "snippet": "const NullMeasures = () => (\n  <BubbleChart\n    data={{\n      datasets: [\n        {\n          label: 'Series A',\n          data: [\n            { x: 40, y: 25, size: 400, label: 'Full' },\n            { x: null, y: 18, size: 200, label: 'Null X' },\n            { x: 52, y: null, size: 300, label: 'Null Y' },\n            { x: null, y: null, size: 150, label: 'Both null' },\n            { x: 35, y: 30, size: 500, label: 'Full 2' },\n          ],\n        },\n      ],\n    }}\n    showValueLabels={false}\n    showPointLabels={false}\n    showLegend\n    showTooltips\n    xAxisLabel=\"Measure A\"\n    yAxisLabel=\"Measure B\"\n    reverseXAxis={false}\n    showLogarithmicScale={false}\n    bubbleRadiusMin={5}\n    bubbleRadiusMax={20}\n    nullBandLabel=\"No value\"\n  />\n);",
+          "template": [
+            "const NullMeasures = () => (\n  <BubbleChart",
+            {
+              "kind": "attr",
+              "arg": "data",
+              "text": "\n    data={{\n      datasets: [\n        {\n          label: 'Series A',\n          data: [\n            { x: 40, y: 25, size: 400, label: 'Full' },\n            { x: null, y: 18, size: 200, label: 'Null X' },\n            { x: 52, y: null, size: 300, label: 'Null Y' },\n            { x: null, y: null, size: 150, label: 'Both null' },\n            { x: 35, y: 30, size: 500, label: 'Full 2' },\n          ],\n        },\n      ],\n    }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "showValueLabels",
+              "text": "\n    showValueLabels={false}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "showPointLabels",
+              "text": "\n    showPointLabels={false}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "showLegend",
+              "text": "\n    showLegend",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "showTooltips",
+              "text": "\n    showTooltips",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "xAxisLabel",
+              "text": "\n    xAxisLabel=\"Measure A\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "yAxisLabel",
+              "text": "\n    yAxisLabel=\"Measure B\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "reverseXAxis",
+              "text": "\n    reverseXAxis={false}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "showLogarithmicScale",
+              "text": "\n    showLogarithmicScale={false}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "bubbleRadiusMin",
+              "text": "\n    bubbleRadiusMin={5}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "bubbleRadiusMax",
+              "text": "\n    bubbleRadiusMax={20}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "nullBandLabel",
+              "text": "\n    nullBandLabel=\"No value\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "data",
+                "showValueLabels",
+                "showPointLabels",
+                "showLegend",
+                "showTooltips",
+                "xAxisLabel",
+                "yAxisLabel",
+                "reverseXAxis",
+                "showLogarithmicScale",
+                "bubbleRadiusMin",
+                "bubbleRadiusMax",
+                "nullBandLabel"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

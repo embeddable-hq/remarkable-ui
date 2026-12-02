@@ -1,0 +1,166 @@
+{
+  "components": {
+    "charts-shared-kpitrend": {
+      "id": "charts-shared-kpitrend",
+      "name": "KpiTrend",
+      "path": "./src/components/shared/KpiTrend/KpiTrend.stories.tsx",
+      "import": "import { KpiTrend } from '@embeddable.com/remarkable-ui';",
+      "stories": {
+        "charts-shared-kpitrend--increasing": {
+          "id": "charts-shared-kpitrend--increasing",
+          "name": "Increasing",
+          "snippet": "const Increasing = () => <KpiTrend value=\"+15%\" />;",
+          "template": [
+            "const Increasing = () => <KpiTrend",
+            {
+              "kind": "attr",
+              "arg": "value",
+              "text": " value=\"+15%\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "value"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "charts-shared-kpitrend--decreasing": {
+          "id": "charts-shared-kpitrend--decreasing",
+          "name": "Decreasing",
+          "snippet": "const Decreasing = () => <KpiTrend value=\"-10%\" />;",
+          "template": [
+            "const Decreasing = () => <KpiTrend",
+            {
+              "kind": "attr",
+              "arg": "value",
+              "text": " value=\"-10%\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "value"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "charts-shared-kpitrend--increasing-reversed": {
+          "id": "charts-shared-kpitrend--increasing-reversed",
+          "name": "Increasing Reversed",
+          "snippet": "const IncreasingReversed = () => <KpiTrend value=\"+15%\" reverseTrend />;",
+          "template": [
+            "const IncreasingReversed = () => <KpiTrend",
+            {
+              "kind": "attr",
+              "arg": "value",
+              "text": " value=\"+15%\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "reverseTrend",
+              "text": " reverseTrend",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "value",
+                "reverseTrend"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "charts-shared-kpitrend--decreasing-reversed": {
+          "id": "charts-shared-kpitrend--decreasing-reversed",
+          "name": "Decreasing Reversed",
+          "snippet": "const DecreasingReversed = () => <KpiTrend value=\"-10%\" reverseTrend />;",
+          "template": [
+            "const DecreasingReversed = () => <KpiTrend",
+            {
+              "kind": "attr",
+              "arg": "value",
+              "text": " value=\"-10%\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "reverseTrend",
+              "text": " reverseTrend",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "value",
+                "reverseTrend"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "charts-shared-kpitrend--increasing-with-reversed-color-only": {
+          "id": "charts-shared-kpitrend--increasing-with-reversed-color-only",
+          "name": "Increasing With Reversed Color Only",
+          "snippet": "const IncreasingWithReversedColorOnly = () => (\n  <KpiTrend value=\"+15%\" reverseTrend={false} reverseColor />\n);",
+          "template": [
+            "const IncreasingWithReversedColorOnly = () => (\n  <KpiTrend",
+            {
+              "kind": "attr",
+              "arg": "value",
+              "text": " value=\"+15%\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "reverseTrend",
+              "text": " reverseTrend={false}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "reverseColor",
+              "text": " reverseColor",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "value",
+                "reverseTrend",
+                "reverseColor"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

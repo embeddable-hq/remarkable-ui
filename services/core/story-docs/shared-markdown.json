@@ -1,0 +1,63 @@
+{
+  "components": {
+    "shared-markdown": {
+      "id": "shared-markdown",
+      "name": "Markdown",
+      "path": "./src/components/shared/Markdown/Markdown.stories.tsx",
+      "import": "import { Markdown } from '@embeddable.com/remarkable-ui';",
+      "stories": {
+        "shared-markdown--default": {
+          "id": "shared-markdown--default",
+          "name": "Default",
+          "snippet": "const Default = () => (\n  <Markdown\n    content={[\n      '# Hello',\n      '',\n      'This is **markdown** rendered with `react-markdown`.',\n      '',\n      '- Item 1',\n      '- Item 2',\n      '- Item 3',\n      '',\n      '[Link to Embeddable](https://embeddable.com)',\n      '',\n      '~ignore this line~',\n    ].join('\\n')}\n  />\n);",
+          "template": [
+            "const Default = () => (\n  <Markdown",
+            {
+              "kind": "attr",
+              "arg": "content",
+              "text": "\n    content={[\n      '# Hello',\n      '',\n      'This is **markdown** rendered with `react-markdown`.',\n      '',\n      '- Item 1',\n      '- Item 2',\n      '- Item 3',\n      '',\n      '[Link to Embeddable](https://embeddable.com)',\n      '',\n      '~ignore this line~',\n    ].join('\\n')}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "content"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "shared-markdown--resize": {
+          "id": "shared-markdown--resize",
+          "name": "Resize",
+          "snippet": "const Resize = () => (\n  <Markdown\n    content={[\n      '# Hello',\n      '',\n      'This is **markdown** rendered with `react-markdown`.',\n      '',\n      '- Item 1',\n      '- Item 2',\n      '- Item 3',\n      '',\n      '[Link to Embeddable](https://embeddable.com)',\n      '',\n      '~ignore this line~',\n    ].join('\\n')}\n  />\n);",
+          "template": [
+            "const Resize = () => (\n  <Markdown",
+            {
+              "kind": "attr",
+              "arg": "content",
+              "text": "\n    content={[\n      '# Hello',\n      '',\n      'This is **markdown** rendered with `react-markdown`.',\n      '',\n      '- Item 1',\n      '- Item 2',\n      '- Item 3',\n      '',\n      '[Link to Embeddable](https://embeddable.com)',\n      '',\n      '~ignore this line~',\n    ].join('\\n')}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "content"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

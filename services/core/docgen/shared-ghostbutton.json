@@ -1,0 +1,85 @@
+{
+  "components": {
+    "shared-ghostbutton": {
+      "id": "shared-ghostbutton",
+      "path": "./src/components/shared/GhostButton/GhostButton.stories.tsx",
+      "name": "GhostButton",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "GhostButton",
+        "exportName": "GhostButton",
+        "filePath": "src/components/shared/GhostButton/GhostButton.tsx",
+        "props": {
+          "startIcon": {
+            "name": "startIcon",
+            "required": false,
+            "type": {
+              "name": "Icon"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "GhostButtonProps",
+              "fileName": "src/components/shared/GhostButton/GhostButton.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/shared/GhostButton/GhostButton.tsx"
+              }
+            ]
+          },
+          "endIcon": {
+            "name": "endIcon",
+            "required": false,
+            "type": {
+              "name": "Icon"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "GhostButtonProps",
+              "fileName": "src/components/shared/GhostButton/GhostButton.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/shared/GhostButton/GhostButton.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "startIcon": {
+          "name": "startIcon",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "Icon"
+          },
+          "table": {
+            "type": {
+              "summary": "Icon"
+            }
+          }
+        },
+        "endIcon": {
+          "name": "endIcon",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "Icon"
+          },
+          "table": {
+            "type": {
+              "summary": "Icon"
+            }
+          }
+        }
+      }
+    }
+  }
+}

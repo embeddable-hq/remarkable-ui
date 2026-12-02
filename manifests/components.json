@@ -1,0 +1,410 @@
+{
+  "v": 1,
+  "components": {
+    "charts-barchart": {
+      "id": "charts-barchart",
+      "name": "BarChart",
+      "docgen": {
+        "$ref": "../services/core/docgen/charts-barchart.json#/components/charts-barchart"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/charts-barchart.json#/components/charts-barchart"
+      }
+    },
+    "charts-funnelchart": {
+      "id": "charts-funnelchart",
+      "name": "FunnelChart",
+      "docgen": {
+        "$ref": "../services/core/docgen/charts-funnelchart.json#/components/charts-funnelchart"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/charts-funnelchart.json#/components/charts-funnelchart"
+      }
+    },
+    "charts-kpichart": {
+      "id": "charts-kpichart",
+      "name": "KpiChart",
+      "docgen": {
+        "$ref": "../services/core/docgen/charts-kpichart.json#/components/charts-kpichart"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/charts-kpichart.json#/components/charts-kpichart"
+      }
+    },
+    "charts-linechart": {
+      "id": "charts-linechart",
+      "name": "LineChart",
+      "docgen": {
+        "$ref": "../services/core/docgen/charts-linechart.json#/components/charts-linechart"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/charts-linechart.json#/components/charts-linechart"
+      }
+    },
+    "charts-donutchart": {
+      "id": "charts-donutchart",
+      "name": "DonutChart",
+      "docgen": {
+        "$ref": "../services/core/docgen/charts-donutchart.json#/components/charts-donutchart"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/charts-donutchart.json#/components/charts-donutchart"
+      }
+    },
+    "charts-piechart": {
+      "id": "charts-piechart",
+      "name": "PieChart",
+      "docgen": {
+        "$ref": "../services/core/docgen/charts-piechart.json#/components/charts-piechart"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/charts-piechart.json#/components/charts-piechart"
+      }
+    },
+    "charts-bubblechart": {
+      "id": "charts-bubblechart",
+      "name": "BubbleChart",
+      "docgen": {
+        "$ref": "../services/core/docgen/charts-bubblechart.json#/components/charts-bubblechart"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/charts-bubblechart.json#/components/charts-bubblechart"
+      }
+    },
+    "charts-scatterchart": {
+      "id": "charts-scatterchart",
+      "name": "ScatterChart",
+      "docgen": {
+        "$ref": "../services/core/docgen/charts-scatterchart.json#/components/charts-scatterchart"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/charts-scatterchart.json#/components/charts-scatterchart"
+      }
+    },
+    "charts-shared-charttabs": {
+      "id": "charts-shared-charttabs",
+      "name": "ChartTabs",
+      "docgen": {
+        "$ref": "../services/core/docgen/charts-shared-charttabs.json#/components/charts-shared-charttabs"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/charts-shared-charttabs.json#/components/charts-shared-charttabs"
+      }
+    },
+    "charts-heatmap": {
+      "id": "charts-heatmap",
+      "name": "HeatMap",
+      "docgen": {
+        "$ref": "../services/core/docgen/charts-heatmap.json#/components/charts-heatmap"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/charts-heatmap.json#/components/charts-heatmap"
+      }
+    },
+    "charts-pivottable": {
+      "id": "charts-pivottable",
+      "name": "PivotTable",
+      "docgen": {
+        "$ref": "../services/core/docgen/charts-pivottable.json#/components/charts-pivottable"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/charts-pivottable.json#/components/charts-pivottable"
+      }
+    },
+    "charts-table": {
+      "id": "charts-table",
+      "name": "TablePaginatedChart",
+      "docgen": {
+        "$ref": "../services/core/docgen/charts-table.json#/components/charts-table"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/charts-table.json#/components/charts-table"
+      }
+    },
+    "charts-tablescrollable": {
+      "id": "charts-tablescrollable",
+      "name": "TableScrollableChart",
+      "docgen": {
+        "$ref": "../services/core/docgen/charts-tablescrollable.json#/components/charts-tablescrollable"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/charts-tablescrollable.json#/components/charts-tablescrollable"
+      }
+    },
+    "charts-table-tablepagination": {
+      "id": "charts-table-tablepagination",
+      "name": "TablePagination",
+      "docgen": {
+        "$ref": "../services/core/docgen/charts-table-tablepagination.json#/components/charts-table-tablepagination"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/charts-table-tablepagination.json#/components/charts-table-tablepagination"
+      }
+    },
+    "editors-switch": {
+      "id": "editors-switch",
+      "name": "Switch",
+      "docgen": {
+        "$ref": "../services/core/docgen/editors-switch.json#/components/editors-switch"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/editors-switch.json#/components/editors-switch"
+      }
+    },
+    "editors-daterangepicker": {
+      "id": "editors-daterangepicker",
+      "name": "DateRangePicker",
+      "docgen": {
+        "$ref": "../services/core/docgen/editors-daterangepicker.json#/components/editors-daterangepicker"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/editors-daterangepicker.json#/components/editors-daterangepicker"
+      }
+    },
+    "editors-daterangepickerfield": {
+      "id": "editors-daterangepickerfield",
+      "name": "DateRangePickerField",
+      "docgen": {
+        "$ref": "../services/core/docgen/editors-daterangepickerfield.json#/components/editors-daterangepickerfield"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/editors-daterangepickerfield.json#/components/editors-daterangepickerfield"
+      }
+    },
+    "editors-numberfield": {
+      "id": "editors-numberfield",
+      "name": "NumberField",
+      "docgen": {
+        "$ref": "../services/core/docgen/editors-numberfield.json#/components/editors-numberfield"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/editors-numberfield.json#/components/editors-numberfield"
+      }
+    },
+    "editors-textfield": {
+      "id": "editors-textfield",
+      "name": "TextField",
+      "docgen": {
+        "$ref": "../services/core/docgen/editors-textfield.json#/components/editors-textfield"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/editors-textfield.json#/components/editors-textfield"
+      }
+    },
+    "editors-multiselectfield": {
+      "id": "editors-multiselectfield",
+      "name": "MultiSelectField",
+      "docgen": {
+        "$ref": "../services/core/docgen/editors-multiselectfield.json#/components/editors-multiselectfield"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/editors-multiselectfield.json#/components/editors-multiselectfield"
+      }
+    },
+    "editors-singleselectfield": {
+      "id": "editors-singleselectfield",
+      "name": "SingleSelectField",
+      "docgen": {
+        "$ref": "../services/core/docgen/editors-singleselectfield.json#/components/editors-singleselectfield"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/editors-singleselectfield.json#/components/editors-singleselectfield"
+      }
+    },
+    "shared-actionicon": {
+      "id": "shared-actionicon",
+      "name": "ActionIcon",
+      "docgen": {
+        "$ref": "../services/core/docgen/shared-actionicon.json#/components/shared-actionicon"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/shared-actionicon.json#/components/shared-actionicon"
+      }
+    },
+    "shared-button": {
+      "id": "shared-button",
+      "name": "Button",
+      "docgen": {
+        "$ref": "../services/core/docgen/shared-button.json#/components/shared-button"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/shared-button.json#/components/shared-button"
+      }
+    },
+    "shared-buttonicon": {
+      "id": "shared-buttonicon",
+      "name": "ButtonIcon",
+      "docgen": {
+        "$ref": "../services/core/docgen/shared-buttonicon.json#/components/shared-buttonicon"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/shared-buttonicon.json#/components/shared-buttonicon"
+      }
+    },
+    "shared-card": {
+      "id": "shared-card",
+      "name": "Card",
+      "docgen": {
+        "$ref": "../services/core/docgen/shared-card.json#/components/shared-card"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/shared-card.json#/components/shared-card"
+      }
+    },
+    "shared-dialog": {
+      "id": "shared-dialog",
+      "name": "Dialog",
+      "description": "A modal surface rendered in the browser's top layer via dialog.showModal().\nUnlike a fixed-position overlay, the top layer escapes transformed or\ncontained ancestors and shadow roots visually, while the node stays in its\ntree so scoped styles and CSS variables keep applying.",
+      "docgen": {
+        "$ref": "../services/core/docgen/shared-dialog.json#/components/shared-dialog"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/shared-dialog.json#/components/shared-dialog"
+      }
+    },
+    "shared-divider": {
+      "id": "shared-divider",
+      "name": "Divider",
+      "docgen": {
+        "$ref": "../services/core/docgen/shared-divider.json#/components/shared-divider"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/shared-divider.json#/components/shared-divider"
+      }
+    },
+    "foundations-borderradius": {
+      "id": "foundations-borderradius",
+      "name": "BorderRadius",
+      "docgen": {
+        "$ref": "../services/core/docgen/foundations-borderradius.json#/components/foundations-borderradius"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/foundations-borderradius.json#/components/foundations-borderradius"
+      }
+    },
+    "foundations-colors": {
+      "id": "foundations-colors",
+      "name": "Colors",
+      "docgen": {
+        "$ref": "../services/core/docgen/foundations-colors.json#/components/foundations-colors"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/foundations-colors.json#/components/foundations-colors"
+      }
+    },
+    "foundations-size": {
+      "id": "foundations-size",
+      "name": "Size",
+      "docgen": {
+        "$ref": "../services/core/docgen/foundations-size.json#/components/foundations-size"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/foundations-size.json#/components/foundations-size"
+      }
+    },
+    "foundations-spacing": {
+      "id": "foundations-spacing",
+      "name": "Spacing",
+      "docgen": {
+        "$ref": "../services/core/docgen/foundations-spacing.json#/components/foundations-spacing"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/foundations-spacing.json#/components/foundations-spacing"
+      }
+    },
+    "shared-ghostbutton": {
+      "id": "shared-ghostbutton",
+      "name": "GhostButton",
+      "docgen": {
+        "$ref": "../services/core/docgen/shared-ghostbutton.json#/components/shared-ghostbutton"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/shared-ghostbutton.json#/components/shared-ghostbutton"
+      }
+    },
+    "shared-ghostbuttonicon": {
+      "id": "shared-ghostbuttonicon",
+      "name": "GhostButtonIcon",
+      "docgen": {
+        "$ref": "../services/core/docgen/shared-ghostbuttonicon.json#/components/shared-ghostbuttonicon"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/shared-ghostbuttonicon.json#/components/shared-ghostbuttonicon"
+      }
+    },
+    "charts-shared-kpitrend": {
+      "id": "charts-shared-kpitrend",
+      "name": "KpiTrend",
+      "docgen": {
+        "$ref": "../services/core/docgen/charts-shared-kpitrend.json#/components/charts-shared-kpitrend"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/charts-shared-kpitrend.json#/components/charts-shared-kpitrend"
+      }
+    },
+    "shared-markdown": {
+      "id": "shared-markdown",
+      "name": "Markdown",
+      "docgen": {
+        "$ref": "../services/core/docgen/shared-markdown.json#/components/shared-markdown"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/shared-markdown.json#/components/shared-markdown"
+      }
+    },
+    "shared-markdowneditor": {
+      "id": "shared-markdowneditor",
+      "name": "MarkdownEditor",
+      "docgen": {
+        "$ref": "../services/core/docgen/shared-markdowneditor.json#/components/shared-markdowneditor"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/shared-markdowneditor.json#/components/shared-markdowneditor"
+      }
+    },
+    "shared-overlay": {
+      "id": "shared-overlay",
+      "name": "Overlay",
+      "docgen": {
+        "$ref": "../services/core/docgen/shared-overlay.json#/components/shared-overlay"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/shared-overlay.json#/components/shared-overlay"
+      }
+    },
+    "shared-skeleton": {
+      "id": "shared-skeleton",
+      "name": "Skeleton",
+      "docgen": {
+        "$ref": "../services/core/docgen/shared-skeleton.json#/components/shared-skeleton"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/shared-skeleton.json#/components/shared-skeleton"
+      }
+    },
+    "shared-tooltip": {
+      "id": "shared-tooltip",
+      "name": "Tooltip",
+      "docgen": {
+        "$ref": "../services/core/docgen/shared-tooltip.json#/components/shared-tooltip"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/shared-tooltip.json#/components/shared-tooltip"
+      }
+    },
+    "shared-typography": {
+      "id": "shared-typography",
+      "name": "Typography",
+      "docgen": {
+        "$ref": "../services/core/docgen/shared-typography.json#/components/shared-typography"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/shared-typography.json#/components/shared-typography"
+      }
+    }
+  },
+  "meta": {
+    "docgen": "react-component-meta",
+    "durationMs": 0
+  }
+}

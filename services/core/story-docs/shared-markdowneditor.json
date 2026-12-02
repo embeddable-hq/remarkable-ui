@@ -1,0 +1,40 @@
+{
+  "components": {
+    "shared-markdowneditor": {
+      "id": "shared-markdowneditor",
+      "name": "MarkdownEditor",
+      "path": "./src/components/shared/MarkdownEditor/MarkdownEditor.stories.tsx",
+      "import": "import { MarkdownEditor } from '@embeddable.com/remarkable-ui';",
+      "stories": {
+        "shared-markdowneditor--default": {
+          "id": "shared-markdowneditor--default",
+          "name": "Default",
+          "snippet": "const Default = () => {\n  const [{ value }, updateArgs] = useArgs();\n  return <MarkdownEditor\n    placeholder=\"Enter markdown...\"\n    value={value}\n    onChange={(v) => updateArgs({ value: v })}\n  />;\n};",
+          "template": [
+            "const Default = () => {\n  const [{ value }, updateArgs] = useArgs();\n  return <MarkdownEditor",
+            {
+              "kind": "attr",
+              "arg": "placeholder",
+              "text": "\n    placeholder=\"Enter markdown...\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "value",
+                "onChange",
+                "placeholder"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n    value={value}\n    onChange={(v) => updateArgs({ value: v })}\n  />;\n};"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

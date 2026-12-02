@@ -1,0 +1,151 @@
+{
+  "components": {
+    "charts-table": {
+      "id": "charts-table",
+      "name": "TablePaginatedChart",
+      "path": "./src/components/charts/tables/Table/TablePaginated/TablePaginated.stories.tsx",
+      "import": "import { TablePaginated as TablePaginatedChart } from '@embeddable.com/remarkable-ui';\nimport { mockTableHeaders } from '../tables.test.utils';",
+      "stories": {
+        "charts-table--table-paginated": {
+          "id": "charts-table--table-paginated",
+          "name": "Table Paginated",
+          "snippet": "const TablePaginated = (args) => {\n  const [, updateArgs] = useArgs();\n\n  const sortedClients = sortClients(allClients, args.sort);\n\n  const start = (args.page ?? 0) * (args.pageSize ?? 0);\n  const end = start + (args.pageSize ?? 0);\n  const rows = sortedClients.slice(start, end);\n\n  const handleSortChange = (newSort: TableSort<MockEmployee> | undefined) => {\n    updateArgs({ sort: newSort, page: 0 });\n    args.onSortChange?.(newSort);\n  };\n\n  return (\n    <TablePaginatedChart\n      showIndex\n      headers={mockTableHeaders}\n      page={0}\n      pageSize={3}\n      total={100}\n      rows={rows}\n      onPageChange={(value) => updateArgs({ page: value })}\n      onSortChange={handleSortChange}\n      sort={undefined}\n    />\n  );\n};",
+          "template": [
+            "const TablePaginated = (args) => {\n  const [, updateArgs] = useArgs();\n\n  const sortedClients = sortClients(allClients, args.sort);\n\n  const start = (args.page ?? 0) * (args.pageSize ?? 0);\n  const end = start + (args.pageSize ?? 0);\n  const rows = sortedClients.slice(start, end);\n\n  const handleSortChange = (newSort: TableSort<MockEmployee> | undefined) => {\n    updateArgs({ sort: newSort, page: 0 });\n    args.onSortChange?.(newSort);\n  };\n\n  return (\n    <TablePaginatedChart",
+            {
+              "kind": "attr",
+              "arg": "showIndex",
+              "text": "\n      showIndex",
+              "space": "\n      "
+            },
+            {
+              "kind": "attr",
+              "arg": "headers",
+              "text": "\n      headers={mockTableHeaders}",
+              "space": "\n      "
+            },
+            {
+              "kind": "attr",
+              "arg": "page",
+              "text": "\n      page={0}",
+              "space": "\n      "
+            },
+            {
+              "kind": "attr",
+              "arg": "pageSize",
+              "text": "\n      pageSize={3}",
+              "space": "\n      "
+            },
+            {
+              "kind": "attr",
+              "arg": "total",
+              "text": "\n      total={100}",
+              "space": "\n      "
+            },
+            "\n      rows={rows}\n      onPageChange={(value) => updateArgs({ page: value })}\n      onSortChange={handleSortChange}",
+            {
+              "kind": "attr",
+              "arg": "sort",
+              "text": "\n      sort={undefined}",
+              "space": "\n      "
+            },
+            "\n    />\n  );\n};"
+          ]
+        },
+        "charts-table--resize": {
+          "id": "charts-table--resize",
+          "name": "Resize",
+          "snippet": "const Resize = (args) => {\n  const [, updateArgs] = useArgs();\n\n  const sortedClients = sortClients(allClients, args.sort);\n\n  const start = (args.page ?? 0) * (args.pageSize ?? 0);\n  const end = start + (args.pageSize ?? 0);\n  const rows = sortedClients.slice(start, end);\n\n  const handleSortChange = (newSort: TableSort<MockEmployee> | undefined) => {\n    updateArgs({ sort: newSort, page: 0 });\n    args.onSortChange?.(newSort);\n  };\n\n  return (\n    <TablePaginatedChart\n      showIndex\n      headers={mockTableHeaders}\n      page={0}\n      pageSize={3}\n      total={100}\n      rows={rows}\n      onPageChange={(value) => updateArgs({ page: value })}\n      onSortChange={handleSortChange}\n      sort={undefined}\n    />\n  );\n};",
+          "template": [
+            "const Resize = (args) => {\n  const [, updateArgs] = useArgs();\n\n  const sortedClients = sortClients(allClients, args.sort);\n\n  const start = (args.page ?? 0) * (args.pageSize ?? 0);\n  const end = start + (args.pageSize ?? 0);\n  const rows = sortedClients.slice(start, end);\n\n  const handleSortChange = (newSort: TableSort<MockEmployee> | undefined) => {\n    updateArgs({ sort: newSort, page: 0 });\n    args.onSortChange?.(newSort);\n  };\n\n  return (\n    <TablePaginatedChart",
+            {
+              "kind": "attr",
+              "arg": "showIndex",
+              "text": "\n      showIndex",
+              "space": "\n      "
+            },
+            {
+              "kind": "attr",
+              "arg": "headers",
+              "text": "\n      headers={mockTableHeaders}",
+              "space": "\n      "
+            },
+            {
+              "kind": "attr",
+              "arg": "page",
+              "text": "\n      page={0}",
+              "space": "\n      "
+            },
+            {
+              "kind": "attr",
+              "arg": "pageSize",
+              "text": "\n      pageSize={3}",
+              "space": "\n      "
+            },
+            {
+              "kind": "attr",
+              "arg": "total",
+              "text": "\n      total={100}",
+              "space": "\n      "
+            },
+            "\n      rows={rows}\n      onPageChange={(value) => updateArgs({ page: value })}\n      onSortChange={handleSortChange}",
+            {
+              "kind": "attr",
+              "arg": "sort",
+              "text": "\n      sort={undefined}",
+              "space": "\n      "
+            },
+            "\n    />\n  );\n};"
+          ]
+        },
+        "charts-table--header-align": {
+          "id": "charts-table--header-align",
+          "name": "Header Align",
+          "snippet": "const HeaderAlign = (args) => {\n  const [, updateArgs] = useArgs();\n\n  const sortedClients = sortClients(allClients, args.sort);\n\n  const start = (args.page ?? 0) * (args.pageSize ?? 0);\n  const end = start + (args.pageSize ?? 0);\n  const rows = sortedClients.slice(start, end);\n\n  const handleSortChange = (newSort: TableSort<MockEmployee> | undefined) => {\n    updateArgs({ sort: newSort, page: 0 });\n    args.onSortChange?.(newSort);\n  };\n\n  return (\n    <TablePaginatedChart\n      showIndex\n      headers={[\n        { id: 'name', title: 'Default' },\n        { id: 'team', title: 'Header center', headerAlign: 'center' },\n        { id: 'location', title: 'Header right', headerAlign: 'right' },\n        { id: 'title', title: 'Header center, data left', headerAlign: 'center', align: 'left' },\n        { id: 'salary', title: 'Data right', align: 'right' },\n      ]}\n      page={0}\n      pageSize={3}\n      total={100}\n      rows={rows}\n      onPageChange={(value) => updateArgs({ page: value })}\n      onSortChange={handleSortChange}\n      sort={undefined}\n    />\n  );\n};",
+          "template": [
+            "const HeaderAlign = (args) => {\n  const [, updateArgs] = useArgs();\n\n  const sortedClients = sortClients(allClients, args.sort);\n\n  const start = (args.page ?? 0) * (args.pageSize ?? 0);\n  const end = start + (args.pageSize ?? 0);\n  const rows = sortedClients.slice(start, end);\n\n  const handleSortChange = (newSort: TableSort<MockEmployee> | undefined) => {\n    updateArgs({ sort: newSort, page: 0 });\n    args.onSortChange?.(newSort);\n  };\n\n  return (\n    <TablePaginatedChart",
+            {
+              "kind": "attr",
+              "arg": "showIndex",
+              "text": "\n      showIndex",
+              "space": "\n      "
+            },
+            {
+              "kind": "attr",
+              "arg": "headers",
+              "text": "\n      headers={[\n        { id: 'name', title: 'Default' },\n        { id: 'team', title: 'Header center', headerAlign: 'center' },\n        { id: 'location', title: 'Header right', headerAlign: 'right' },\n        { id: 'title', title: 'Header center, data left', headerAlign: 'center', align: 'left' },\n        { id: 'salary', title: 'Data right', align: 'right' },\n      ]}",
+              "space": "\n      "
+            },
+            {
+              "kind": "attr",
+              "arg": "page",
+              "text": "\n      page={0}",
+              "space": "\n      "
+            },
+            {
+              "kind": "attr",
+              "arg": "pageSize",
+              "text": "\n      pageSize={3}",
+              "space": "\n      "
+            },
+            {
+              "kind": "attr",
+              "arg": "total",
+              "text": "\n      total={100}",
+              "space": "\n      "
+            },
+            "\n      rows={rows}\n      onPageChange={(value) => updateArgs({ page: value })}\n      onSortChange={handleSortChange}",
+            {
+              "kind": "attr",
+              "arg": "sort",
+              "text": "\n      sort={undefined}",
+              "space": "\n      "
+            },
+            "\n    />\n  );\n};"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

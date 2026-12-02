@@ -1,0 +1,522 @@
+{
+  "components": {
+    "editors-textfield": {
+      "id": "editors-textfield",
+      "name": "TextField",
+      "path": "./src/components/editors/inputs/TextField/TextField.stories.tsx",
+      "import": "import { TextField } from '@embeddable.com/remarkable-ui';\nimport { IconBoltFilled } from '@tabler/icons-react';",
+      "stories": {
+        "editors-textfield--playground": {
+          "id": "editors-textfield--playground",
+          "name": "Playground",
+          "snippet": "const Playground = (args) => {\n  const [, updateArgs] = useArgs();\n\n  return (\n    <TextField\n      label=\"Label\" required value=\"\" disabled={false} clearable={false}\n      onChange={(val) => {\n        updateArgs({ value: val });\n        args.onChange?.(val);\n      }}\n    />\n  );\n};",
+          "template": [
+            "const Playground = (args) => {\n  const [, updateArgs] = useArgs();\n\n  return (\n    <TextField",
+            {
+              "kind": "attr",
+              "arg": "label",
+              "text": "\n      label=\"Label\"",
+              "space": "\n      "
+            },
+            {
+              "kind": "attr",
+              "arg": "required",
+              "text": " required",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "value",
+              "text": " value=\"\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "disabled",
+              "text": " disabled={false}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "clearable",
+              "text": " clearable={false}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "onChange",
+                "label",
+                "required",
+                "value",
+                "disabled",
+                "clearable"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            "\n      onChange={(val) => {\n        updateArgs({ value: val });\n        args.onChange?.(val);\n      }}\n    />\n  );\n};"
+          ]
+        },
+        "editors-textfield--basic": {
+          "id": "editors-textfield--basic",
+          "name": "Basic",
+          "snippet": "const Basic = () => (\n  <TextField\n    label={undefined}\n    required={false}\n    value=\"\"\n    disabled={false}\n    clearable={false}\n    onChange={(value: string) => value}\n  />\n);",
+          "template": [
+            "const Basic = () => (\n  <TextField",
+            {
+              "kind": "attr",
+              "arg": "label",
+              "text": "\n    label={undefined}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "required",
+              "text": "\n    required={false}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "value",
+              "text": "\n    value=\"\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "disabled",
+              "text": "\n    disabled={false}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "clearable",
+              "text": "\n    clearable={false}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onChange",
+              "text": "\n    onChange={(value: string) => value}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "label",
+                "required",
+                "value",
+                "disabled",
+                "clearable",
+                "onChange"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "editors-textfield--with-icons": {
+          "id": "editors-textfield--with-icons",
+          "name": "With Icons",
+          "snippet": "const WithIcons = () => (\n  <TextField\n    label={undefined}\n    required={false}\n    value=\"\"\n    disabled={false}\n    clearable={false}\n    onChange={(value: string) => value}\n    startIcon={IconBoltFilled}\n    endIcon={IconBoltFilled}\n  />\n);",
+          "template": [
+            "const WithIcons = () => (\n  <TextField",
+            {
+              "kind": "attr",
+              "arg": "label",
+              "text": "\n    label={undefined}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "required",
+              "text": "\n    required={false}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "value",
+              "text": "\n    value=\"\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "disabled",
+              "text": "\n    disabled={false}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "clearable",
+              "text": "\n    clearable={false}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onChange",
+              "text": "\n    onChange={(value: string) => value}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "startIcon",
+              "text": "\n    startIcon={IconBoltFilled}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "endIcon",
+              "text": "\n    endIcon={IconBoltFilled}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "label",
+                "required",
+                "value",
+                "disabled",
+                "clearable",
+                "onChange",
+                "startIcon",
+                "endIcon"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "editors-textfield--disabled": {
+          "id": "editors-textfield--disabled",
+          "name": "Disabled",
+          "snippet": "const Disabled = () => (\n  <TextField\n    label={undefined}\n    required={false}\n    value=\"Disabled\"\n    disabled\n    clearable={false}\n    onChange={(value: string) => value}\n  />\n);",
+          "template": [
+            "const Disabled = () => (\n  <TextField",
+            {
+              "kind": "attr",
+              "arg": "label",
+              "text": "\n    label={undefined}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "required",
+              "text": "\n    required={false}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "value",
+              "text": "\n    value=\"Disabled\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "disabled",
+              "text": "\n    disabled",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "clearable",
+              "text": "\n    clearable={false}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onChange",
+              "text": "\n    onChange={(value: string) => value}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "label",
+                "required",
+                "value",
+                "disabled",
+                "clearable",
+                "onChange"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "editors-textfield--clearable": {
+          "id": "editors-textfield--clearable",
+          "name": "Clearable",
+          "snippet": "const Clearable = () => (\n  <TextField\n    label={undefined}\n    required={false}\n    value=\"This is your value\"\n    disabled={false}\n    clearable\n    onChange={(value: string) => value}\n  />\n);",
+          "template": [
+            "const Clearable = () => (\n  <TextField",
+            {
+              "kind": "attr",
+              "arg": "label",
+              "text": "\n    label={undefined}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "required",
+              "text": "\n    required={false}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "value",
+              "text": "\n    value=\"This is your value\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "disabled",
+              "text": "\n    disabled={false}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "clearable",
+              "text": "\n    clearable",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onChange",
+              "text": "\n    onChange={(value: string) => value}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "label",
+                "required",
+                "value",
+                "disabled",
+                "clearable",
+                "onChange"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "editors-textfield--with-char-counter": {
+          "id": "editors-textfield--with-char-counter",
+          "name": "With Char Counter",
+          "snippet": "const WithCharCounter = () => (\n  <TextField\n    label={undefined}\n    required={false}\n    value=\"\"\n    disabled={false}\n    clearable={false}\n    onChange={(value: string) => value}\n    maxLength={20}\n  />\n);",
+          "template": [
+            "const WithCharCounter = () => (\n  <TextField",
+            {
+              "kind": "attr",
+              "arg": "label",
+              "text": "\n    label={undefined}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "required",
+              "text": "\n    required={false}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "value",
+              "text": "\n    value=\"\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "disabled",
+              "text": "\n    disabled={false}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "clearable",
+              "text": "\n    clearable={false}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onChange",
+              "text": "\n    onChange={(value: string) => value}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "maxLength",
+              "text": "\n    maxLength={20}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "label",
+                "required",
+                "value",
+                "disabled",
+                "clearable",
+                "onChange",
+                "maxLength"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "editors-textfield--with-error": {
+          "id": "editors-textfield--with-error",
+          "name": "With Error",
+          "snippet": "const WithError = () => (\n  <TextField\n    label={undefined}\n    required={false}\n    value=\"\"\n    disabled={false}\n    clearable={false}\n    onChange={(value: string) => value}\n    error\n  />\n);",
+          "template": [
+            "const WithError = () => (\n  <TextField",
+            {
+              "kind": "attr",
+              "arg": "label",
+              "text": "\n    label={undefined}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "required",
+              "text": "\n    required={false}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "value",
+              "text": "\n    value=\"\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "disabled",
+              "text": "\n    disabled={false}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "clearable",
+              "text": "\n    clearable={false}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onChange",
+              "text": "\n    onChange={(value: string) => value}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "error",
+              "text": "\n    error",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "label",
+                "required",
+                "value",
+                "disabled",
+                "clearable",
+                "onChange",
+                "error"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "editors-textfield--with-error-message": {
+          "id": "editors-textfield--with-error-message",
+          "name": "With Error Message",
+          "snippet": "const WithErrorMessage = () => (\n  <TextField\n    label={undefined}\n    required={false}\n    value=\"\"\n    disabled={false}\n    clearable={false}\n    onChange={(value: string) => value}\n    errorMessage=\"Value is invalid\"\n  />\n);",
+          "template": [
+            "const WithErrorMessage = () => (\n  <TextField",
+            {
+              "kind": "attr",
+              "arg": "label",
+              "text": "\n    label={undefined}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "required",
+              "text": "\n    required={false}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "value",
+              "text": "\n    value=\"\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "disabled",
+              "text": "\n    disabled={false}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "clearable",
+              "text": "\n    clearable={false}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onChange",
+              "text": "\n    onChange={(value: string) => value}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "errorMessage",
+              "text": "\n    errorMessage=\"Value is invalid\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "label",
+                "required",
+                "value",
+                "disabled",
+                "clearable",
+                "onChange",
+                "errorMessage"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

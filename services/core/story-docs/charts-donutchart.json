@@ -1,0 +1,134 @@
+{
+  "components": {
+    "charts-donutchart": {
+      "id": "charts-donutchart",
+      "name": "DonutChart",
+      "path": "./src/components/charts/pies/DonutChart/DonutChart.stories.tsx",
+      "import": "import { DonutChart } from '@embeddable.com/remarkable-ui';\nimport { pieDataMock } from '../pies.mock';",
+      "stories": {
+        "charts-donutchart--default": {
+          "id": "charts-donutchart--default",
+          "name": "Default",
+          "snippet": "const Default = () => <DonutChart data={pieDataMock} />;",
+          "template": [
+            "const Default = () => <DonutChart",
+            {
+              "kind": "attr",
+              "arg": "data",
+              "text": " data={pieDataMock}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "data"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "charts-donutchart--with-total": {
+          "id": "charts-donutchart--with-total",
+          "name": "With Total",
+          "snippet": "const WithTotal = () => <DonutChart data={pieDataMock} label=\"Total\" />;",
+          "template": [
+            "const WithTotal = () => <DonutChart",
+            {
+              "kind": "attr",
+              "arg": "data",
+              "text": " data={pieDataMock}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "label",
+              "text": " label=\"Total\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "data",
+                "label"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "charts-donutchart--with-total-and-label": {
+          "id": "charts-donutchart--with-total-and-label",
+          "name": "With Total And Label",
+          "snippet": "const WithTotalAndLabel = () => (\n  <DonutChart\n    data={pieDataMock}\n    label=\"Total\"\n    subLabel={(pieDataMock.datasets[0]?.data ?? []).reduce((a, b) => a + b, 0).toString()}\n  />\n);",
+          "template": [
+            "const WithTotalAndLabel = () => (\n  <DonutChart",
+            {
+              "kind": "attr",
+              "arg": "data",
+              "text": "\n    data={pieDataMock}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "label",
+              "text": "\n    label=\"Total\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "subLabel",
+              "text": "\n    subLabel={(pieDataMock.datasets[0]?.data ?? []).reduce((a, b) => a + b, 0).toString()}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "data",
+                "label",
+                "subLabel"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "charts-donutchart--resize": {
+          "id": "charts-donutchart--resize",
+          "name": "Resize",
+          "snippet": "const Resize = () => <DonutChart data={pieDataMock} />;",
+          "template": [
+            "const Resize = () => <DonutChart",
+            {
+              "kind": "attr",
+              "arg": "data",
+              "text": " data={pieDataMock}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "data"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

@@ -1,0 +1,84 @@
+{
+  "components": {
+    "shared-overlay": {
+      "id": "shared-overlay",
+      "path": "./src/components/shared/Overlay/Overlay.stories.tsx",
+      "name": "Overlay",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "Overlay",
+        "exportName": "Overlay",
+        "filePath": "src/components/shared/Overlay/Overlay.tsx",
+        "props": {
+          "className": {
+            "name": "className",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "OverlayProps",
+              "fileName": "src/components/shared/Overlay/Overlay.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/shared/Overlay/Overlay.tsx"
+              }
+            ]
+          },
+          "children": {
+            "name": "children",
+            "required": false,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "OverlayProps",
+              "fileName": "src/components/shared/Overlay/Overlay.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/shared/Overlay/Overlay.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "className": {
+          "name": "className",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "children": {
+          "name": "children",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,109 @@
+{
+  "components": {
+    "shared-ghostbuttonicon": {
+      "id": "shared-ghostbuttonicon",
+      "name": "GhostButtonIcon",
+      "path": "./src/components/shared/GhostButtonIcon/GhostButtonIcon.stories.tsx",
+      "import": "import { GhostButtonIcon } from '@embeddable.com/remarkable-ui';\nimport { IconBoltFilled } from '@tabler/icons-react';",
+      "stories": {
+        "shared-ghostbuttonicon--playground": {
+          "id": "shared-ghostbuttonicon--playground",
+          "name": "Playground",
+          "snippet": "const Playground = () => (\n  <GhostButtonIcon icon={IconBoltFilled} disabled={false} />\n);",
+          "template": [
+            "const Playground = () => (\n  <GhostButtonIcon",
+            {
+              "kind": "attr",
+              "arg": "icon",
+              "text": " icon={IconBoltFilled}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "disabled",
+              "text": " disabled={false}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "icon",
+                "disabled"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />\n);"
+          ]
+        },
+        "shared-ghostbuttonicon--default": {
+          "id": "shared-ghostbuttonicon--default",
+          "name": "Default",
+          "snippet": "const Default = () => (\n  <GhostButtonIcon icon={IconBoltFilled} disabled={false} />\n);",
+          "template": [
+            "const Default = () => (\n  <GhostButtonIcon",
+            {
+              "kind": "attr",
+              "arg": "icon",
+              "text": " icon={IconBoltFilled}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "disabled",
+              "text": " disabled={false}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "icon",
+                "disabled"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />\n);"
+          ]
+        },
+        "shared-ghostbuttonicon--disabled": {
+          "id": "shared-ghostbuttonicon--disabled",
+          "name": "Disabled",
+          "snippet": "const Disabled = () => <GhostButtonIcon icon={IconBoltFilled} disabled />;",
+          "template": [
+            "const Disabled = () => <GhostButtonIcon",
+            {
+              "kind": "attr",
+              "arg": "icon",
+              "text": " icon={IconBoltFilled}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "disabled",
+              "text": " disabled",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "icon",
+                "disabled"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

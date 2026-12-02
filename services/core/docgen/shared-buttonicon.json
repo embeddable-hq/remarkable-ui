@@ -1,0 +1,154 @@
+{
+  "components": {
+    "shared-buttonicon": {
+      "id": "shared-buttonicon",
+      "path": "./src/components/shared/ButtonIcon/ButtonIcon.stories.tsx",
+      "name": "ButtonIcon",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "ButtonIcon",
+        "exportName": "ButtonIcon",
+        "filePath": "src/components/shared/ButtonIcon/ButtonIcon.tsx",
+        "props": {
+          "variant": {
+            "name": "variant",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"primary\" | \"secondary\"",
+              "value": [
+                {
+                  "value": "\"primary\""
+                },
+                {
+                  "value": "\"secondary\""
+                }
+              ]
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "'primary'"
+            },
+            "parent": {
+              "name": "ButtonIconProps",
+              "fileName": "src/components/shared/ButtonIcon/ButtonIcon.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/shared/ButtonIcon/ButtonIcon.tsx"
+              }
+            ]
+          },
+          "size": {
+            "name": "size",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"small\" | \"medium\"",
+              "value": [
+                {
+                  "value": "\"small\""
+                },
+                {
+                  "value": "\"medium\""
+                }
+              ]
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "'medium'"
+            },
+            "parent": {
+              "name": "ButtonIconProps",
+              "fileName": "src/components/shared/ButtonIcon/ButtonIcon.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/shared/ButtonIcon/ButtonIcon.tsx"
+              }
+            ]
+          },
+          "icon": {
+            "name": "icon",
+            "required": true,
+            "type": {
+              "name": "ComponentType<IconProps>"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "ButtonIconProps",
+              "fileName": "src/components/shared/ButtonIcon/ButtonIcon.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/shared/ButtonIcon/ButtonIcon.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "variant": {
+          "name": "variant",
+          "description": "",
+          "type": {
+            "required": false,
+            "raw": "\"primary\" | \"secondary\"",
+            "name": "enum",
+            "value": [
+              "primary",
+              "secondary"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"primary\" | \"secondary\""
+            },
+            "defaultValue": {
+              "summary": "'primary'"
+            }
+          }
+        },
+        "size": {
+          "name": "size",
+          "description": "",
+          "type": {
+            "required": false,
+            "raw": "\"small\" | \"medium\"",
+            "name": "enum",
+            "value": [
+              "small",
+              "medium"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"small\" | \"medium\""
+            },
+            "defaultValue": {
+              "summary": "'medium'"
+            }
+          }
+        },
+        "icon": {
+          "name": "icon",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "other",
+            "value": "ComponentType<IconProps>"
+          },
+          "table": {
+            "type": {
+              "summary": "ComponentType<IconProps>"
+            }
+          }
+        }
+      }
+    }
+  }
+}

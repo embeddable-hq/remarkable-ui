@@ -1,0 +1,159 @@
+{
+  "components": {
+    "editors-daterangepicker": {
+      "id": "editors-daterangepicker",
+      "path": "./src/components/editors/dates/DateRangePicker/DateRangePicker.stories.tsx",
+      "name": "DateRangePicker",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "DateRangePicker",
+        "exportName": "DateRangePicker",
+        "filePath": "src/components/editors/dates/DateRangePicker/DateRangePicker.tsx",
+        "props": {
+          "numberOfMonths": {
+            "name": "numberOfMonths",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "1"
+            },
+            "parent": {
+              "name": "DateRangePickerProps",
+              "fileName": "src/components/editors/dates/DateRangePicker/DateRangePicker.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/editors/dates/DateRangePicker/DateRangePicker.tsx"
+              }
+            ]
+          },
+          "locale": {
+            "name": "locale",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "'en'"
+            },
+            "parent": {
+              "name": "DateRangePickerProps",
+              "fileName": "src/components/editors/dates/DateRangePicker/DateRangePicker.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/editors/dates/DateRangePicker/DateRangePicker.tsx"
+              }
+            ]
+          },
+          "value": {
+            "name": "value",
+            "required": false,
+            "type": {
+              "name": "DateRange"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "DateRangePickerProps",
+              "fileName": "src/components/editors/dates/DateRangePicker/DateRangePicker.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/editors/dates/DateRangePicker/DateRangePicker.tsx"
+              }
+            ]
+          },
+          "onChange": {
+            "name": "onChange",
+            "required": true,
+            "type": {
+              "name": "(dateRange: DateRange | undefined) => void"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "DateRangePickerProps",
+              "fileName": "src/components/editors/dates/DateRangePicker/DateRangePicker.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/editors/dates/DateRangePicker/DateRangePicker.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "numberOfMonths": {
+          "name": "numberOfMonths",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            },
+            "defaultValue": {
+              "summary": "1"
+            }
+          }
+        },
+        "locale": {
+          "name": "locale",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {
+              "summary": "'en'"
+            }
+          }
+        },
+        "value": {
+          "name": "value",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "DateRange"
+          },
+          "table": {
+            "type": {
+              "summary": "DateRange"
+            }
+          }
+        },
+        "onChange": {
+          "name": "onChange",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "function",
+            "value": "(dateRange: DateRange | undefined) => void"
+          },
+          "table": {
+            "type": {
+              "summary": "(dateRange: DateRange | undefined) => void"
+            }
+          }
+        }
+      }
+    }
+  }
+}

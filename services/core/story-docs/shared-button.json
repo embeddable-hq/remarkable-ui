@@ -1,0 +1,379 @@
+{
+  "components": {
+    "shared-button": {
+      "id": "shared-button",
+      "name": "Button",
+      "path": "./src/components/shared/Button/Button.stories.tsx",
+      "import": "import { Button } from '@embeddable.com/remarkable-ui';\nimport { IconBoltFilled } from '@tabler/icons-react';",
+      "stories": {
+        "shared-button--playground": {
+          "id": "shared-button--playground",
+          "name": "Playground",
+          "snippet": "const Playground = () => (\n  <Button\n    size=\"medium\"\n    variant=\"primary\"\n    startIcon={IconBoltFilled}\n    endIcon={IconBoltFilled}\n    disabled={false}\n  >\n    Button\n  </Button>\n);",
+          "template": [
+            "const Playground = () => (\n  <Button",
+            {
+              "kind": "attr",
+              "arg": "size",
+              "text": "\n    size=\"medium\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "variant",
+              "text": "\n    variant=\"primary\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "startIcon",
+              "text": "\n    startIcon={IconBoltFilled}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "endIcon",
+              "text": "\n    endIcon={IconBoltFilled}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "disabled",
+              "text": "\n    disabled={false}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "size",
+                "variant",
+                "startIcon",
+                "endIcon",
+                "disabled",
+                "children"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  >",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "\n    Button",
+              "space": "\n    "
+            },
+            "\n  </Button>\n);"
+          ]
+        },
+        "shared-button--primary": {
+          "id": "shared-button--primary",
+          "name": "Primary",
+          "snippet": "const Primary = () => (\n  <Button\n    size=\"medium\"\n    variant=\"primary\"\n    startIcon={IconBoltFilled}\n    endIcon={IconBoltFilled}\n    disabled={false}\n  >\n    Button\n  </Button>\n);",
+          "template": [
+            "const Primary = () => (\n  <Button",
+            {
+              "kind": "attr",
+              "arg": "size",
+              "text": "\n    size=\"medium\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "variant",
+              "text": "\n    variant=\"primary\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "startIcon",
+              "text": "\n    startIcon={IconBoltFilled}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "endIcon",
+              "text": "\n    endIcon={IconBoltFilled}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "disabled",
+              "text": "\n    disabled={false}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "size",
+                "variant",
+                "startIcon",
+                "endIcon",
+                "disabled",
+                "children"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  >",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "\n    Button",
+              "space": "\n    "
+            },
+            "\n  </Button>\n);"
+          ]
+        },
+        "shared-button--secondary": {
+          "id": "shared-button--secondary",
+          "name": "Secondary",
+          "snippet": "const Secondary = () => (\n  <Button\n    size=\"medium\"\n    variant=\"secondary\"\n    startIcon={IconBoltFilled}\n    endIcon={IconBoltFilled}\n    disabled={false}\n  >\n    Button\n  </Button>\n);",
+          "template": [
+            "const Secondary = () => (\n  <Button",
+            {
+              "kind": "attr",
+              "arg": "size",
+              "text": "\n    size=\"medium\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "variant",
+              "text": "\n    variant=\"secondary\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "startIcon",
+              "text": "\n    startIcon={IconBoltFilled}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "endIcon",
+              "text": "\n    endIcon={IconBoltFilled}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "disabled",
+              "text": "\n    disabled={false}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "size",
+                "variant",
+                "startIcon",
+                "endIcon",
+                "disabled",
+                "children"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  >",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "\n    Button",
+              "space": "\n    "
+            },
+            "\n  </Button>\n);"
+          ]
+        },
+        "shared-button--small": {
+          "id": "shared-button--small",
+          "name": "Small",
+          "snippet": "const Small = () => (\n  <Button\n    size=\"small\"\n    variant=\"primary\"\n    startIcon={IconBoltFilled}\n    endIcon={IconBoltFilled}\n    disabled={false}\n  >\n    Button\n  </Button>\n);",
+          "template": [
+            "const Small = () => (\n  <Button",
+            {
+              "kind": "attr",
+              "arg": "size",
+              "text": "\n    size=\"small\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "variant",
+              "text": "\n    variant=\"primary\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "startIcon",
+              "text": "\n    startIcon={IconBoltFilled}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "endIcon",
+              "text": "\n    endIcon={IconBoltFilled}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "disabled",
+              "text": "\n    disabled={false}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "size",
+                "variant",
+                "startIcon",
+                "endIcon",
+                "disabled",
+                "children"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  >",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "\n    Button",
+              "space": "\n    "
+            },
+            "\n  </Button>\n);"
+          ]
+        },
+        "shared-button--medium": {
+          "id": "shared-button--medium",
+          "name": "Medium",
+          "snippet": "const Medium = () => (\n  <Button\n    size=\"medium\"\n    variant=\"primary\"\n    startIcon={IconBoltFilled}\n    endIcon={IconBoltFilled}\n    disabled={false}\n  >\n    Button\n  </Button>\n);",
+          "template": [
+            "const Medium = () => (\n  <Button",
+            {
+              "kind": "attr",
+              "arg": "size",
+              "text": "\n    size=\"medium\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "variant",
+              "text": "\n    variant=\"primary\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "startIcon",
+              "text": "\n    startIcon={IconBoltFilled}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "endIcon",
+              "text": "\n    endIcon={IconBoltFilled}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "disabled",
+              "text": "\n    disabled={false}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "size",
+                "variant",
+                "startIcon",
+                "endIcon",
+                "disabled",
+                "children"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  >",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "\n    Button",
+              "space": "\n    "
+            },
+            "\n  </Button>\n);"
+          ]
+        },
+        "shared-button--disabled": {
+          "id": "shared-button--disabled",
+          "name": "Disabled",
+          "snippet": "const Disabled = () => (\n  <Button\n    size=\"medium\"\n    variant=\"primary\"\n    startIcon={IconBoltFilled}\n    endIcon={IconBoltFilled}\n    disabled\n  >\n    Button\n  </Button>\n);",
+          "template": [
+            "const Disabled = () => (\n  <Button",
+            {
+              "kind": "attr",
+              "arg": "size",
+              "text": "\n    size=\"medium\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "variant",
+              "text": "\n    variant=\"primary\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "startIcon",
+              "text": "\n    startIcon={IconBoltFilled}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "endIcon",
+              "text": "\n    endIcon={IconBoltFilled}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "disabled",
+              "text": "\n    disabled",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "size",
+                "variant",
+                "startIcon",
+                "endIcon",
+                "disabled",
+                "children"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  >",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "\n    Button",
+              "space": "\n    "
+            },
+            "\n  </Button>\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

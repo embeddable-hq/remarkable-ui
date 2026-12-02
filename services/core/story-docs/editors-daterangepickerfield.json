@@ -1,0 +1,154 @@
+{
+  "components": {
+    "editors-daterangepickerfield": {
+      "id": "editors-daterangepickerfield",
+      "name": "DateRangePickerField",
+      "path": "./src/components/editors/dates/DateRangePickerField/DateRangePickerField.stories.tsx",
+      "import": "import { DateRangePickerField } from '@embeddable.com/remarkable-ui';",
+      "stories": {
+        "editors-daterangepickerfield--playground": {
+          "id": "editors-daterangepickerfield--playground",
+          "name": "Playground",
+          "snippet": "const Playground = (args) => {\n  const [{ value }, updateArgs] = useArgs();\n\n  return (\n    <DateRangePickerField\n      value={value}\n      onChange={(nextValue) => {\n        console.log('value', nextValue);\n        updateArgs({ value: nextValue });\n        args.onChange?.(nextValue);\n      }}\n    />\n  );\n};",
+          "template": [
+            "const Playground = (args) => {\n  const [{ value }, updateArgs] = useArgs();\n\n  return (\n    <DateRangePickerField",
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "value",
+                "onChange"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            "\n      value={value}\n      onChange={(nextValue) => {\n        console.log('value', nextValue);\n        updateArgs({ value: nextValue });\n        args.onChange?.(nextValue);\n      }}\n    />\n  );\n};"
+          ]
+        },
+        "editors-daterangepickerfield--default": {
+          "id": "editors-daterangepickerfield--default",
+          "name": "Default",
+          "snippet": "const Default = () => <DateRangePickerField onChange={() => {}} />;",
+          "template": [
+            "const Default = () => <DateRangePickerField",
+            {
+              "kind": "attr",
+              "arg": "onChange",
+              "text": " onChange={() => {}}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "onChange"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "editors-daterangepickerfield--with-error": {
+          "id": "editors-daterangepickerfield--with-error",
+          "name": "With Error",
+          "snippet": "const WithError = () => <DateRangePickerField onChange={() => {}} error />;",
+          "template": [
+            "const WithError = () => <DateRangePickerField",
+            {
+              "kind": "attr",
+              "arg": "onChange",
+              "text": " onChange={() => {}}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "error",
+              "text": " error",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "onChange",
+                "error"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "editors-daterangepickerfield--with-error-message": {
+          "id": "editors-daterangepickerfield--with-error-message",
+          "name": "With Error Message",
+          "snippet": "const WithErrorMessage = () => (\n  <DateRangePickerField\n    onChange={() => {}}\n    error\n    errorMessage=\"Value is invalid\"\n  />\n);",
+          "template": [
+            "const WithErrorMessage = () => (\n  <DateRangePickerField",
+            {
+              "kind": "attr",
+              "arg": "onChange",
+              "text": "\n    onChange={() => {}}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "error",
+              "text": "\n    error",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "errorMessage",
+              "text": "\n    errorMessage=\"Value is invalid\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "onChange",
+                "error",
+                "errorMessage"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "editors-daterangepickerfield--resize": {
+          "id": "editors-daterangepickerfield--resize",
+          "name": "Resize",
+          "snippet": "const Resize = () => <DateRangePickerField onChange={() => {}} />;",
+          "template": [
+            "const Resize = () => <DateRangePickerField",
+            {
+              "kind": "attr",
+              "arg": "onChange",
+              "text": " onChange={() => {}}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "onChange"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

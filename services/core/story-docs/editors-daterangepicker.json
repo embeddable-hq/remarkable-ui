@@ -1,0 +1,58 @@
+{
+  "components": {
+    "editors-daterangepicker": {
+      "id": "editors-daterangepicker",
+      "name": "DateRangePicker",
+      "path": "./src/components/editors/dates/DateRangePicker/DateRangePicker.stories.tsx",
+      "import": "import { DateRangePicker } from '@embeddable.com/remarkable-ui';",
+      "stories": {
+        "editors-daterangepicker--default": {
+          "id": "editors-daterangepicker--default",
+          "name": "Default",
+          "snippet": "const Default = () => <DateRangePicker onChange={() => {}} />;",
+          "template": [
+            "const Default = () => <DateRangePicker",
+            {
+              "kind": "attr",
+              "arg": "onChange",
+              "text": " onChange={() => {}}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "onChange"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "editors-daterangepicker--playground": {
+          "id": "editors-daterangepicker--playground",
+          "name": "Playground",
+          "snippet": "const Playground = (args) => {\n  const [{ dateRange }, updateArgs] = useArgs();\n\n  return (\n    <DateRangePicker\n      value={dateRange}\n      onChange={(nextRange) => {\n        console.log('nextRange', nextRange);\n        updateArgs({ dateRange: nextRange });\n        args.onChange?.(nextRange);\n      }}\n    />\n  );\n};",
+          "template": [
+            "const Playground = (args) => {\n  const [{ dateRange }, updateArgs] = useArgs();\n\n  return (\n    <DateRangePicker",
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "value",
+                "onChange"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            "\n      value={dateRange}\n      onChange={(nextRange) => {\n        console.log('nextRange', nextRange);\n        updateArgs({ dateRange: nextRange });\n        args.onChange?.(nextRange);\n      }}\n    />\n  );\n};"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

@@ -1,0 +1,248 @@
+{
+  "components": {
+    "shared-ghostbutton": {
+      "id": "shared-ghostbutton",
+      "name": "GhostButton",
+      "path": "./src/components/shared/GhostButton/GhostButton.stories.tsx",
+      "import": "import { GhostButton } from '@embeddable.com/remarkable-ui';\nimport { IconBoltFilled } from '@tabler/icons-react';",
+      "stories": {
+        "shared-ghostbutton--playground": {
+          "id": "shared-ghostbutton--playground",
+          "name": "Playground",
+          "snippet": "const Playground = () => (\n  <GhostButton disabled={false} startIcon={undefined} endIcon={undefined}>\n    Ghost Button\n  </GhostButton>\n);",
+          "template": [
+            "const Playground = () => (\n  <GhostButton",
+            {
+              "kind": "attr",
+              "arg": "disabled",
+              "text": " disabled={false}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "startIcon",
+              "text": " startIcon={undefined}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "endIcon",
+              "text": " endIcon={undefined}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "disabled",
+                "startIcon",
+                "endIcon",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "\n    Ghost Button",
+              "space": "\n    "
+            },
+            "\n  </GhostButton>\n);"
+          ]
+        },
+        "shared-ghostbutton--with-start-icon": {
+          "id": "shared-ghostbutton--with-start-icon",
+          "name": "With Start Icon",
+          "snippet": "const WithStartIcon = () => (\n  <GhostButton disabled={false} startIcon={IconBoltFilled} endIcon={undefined}>\n    Ghost Button Start Icon\n  </GhostButton>\n);",
+          "template": [
+            "const WithStartIcon = () => (\n  <GhostButton",
+            {
+              "kind": "attr",
+              "arg": "disabled",
+              "text": " disabled={false}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "startIcon",
+              "text": " startIcon={IconBoltFilled}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "endIcon",
+              "text": " endIcon={undefined}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "disabled",
+                "startIcon",
+                "endIcon",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "\n    Ghost Button Start Icon",
+              "space": "\n    "
+            },
+            "\n  </GhostButton>\n);"
+          ]
+        },
+        "shared-ghostbutton--with-end-icon": {
+          "id": "shared-ghostbutton--with-end-icon",
+          "name": "With End Icon",
+          "snippet": "const WithEndIcon = () => (\n  <GhostButton disabled={false} startIcon={undefined} endIcon={IconBoltFilled}>\n    Ghost Button End Icon\n  </GhostButton>\n);",
+          "template": [
+            "const WithEndIcon = () => (\n  <GhostButton",
+            {
+              "kind": "attr",
+              "arg": "disabled",
+              "text": " disabled={false}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "startIcon",
+              "text": " startIcon={undefined}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "endIcon",
+              "text": " endIcon={IconBoltFilled}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "disabled",
+                "startIcon",
+                "endIcon",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "\n    Ghost Button End Icon",
+              "space": "\n    "
+            },
+            "\n  </GhostButton>\n);"
+          ]
+        },
+        "shared-ghostbutton--with-start-end-icon": {
+          "id": "shared-ghostbutton--with-start-end-icon",
+          "name": "With Start End Icon",
+          "snippet": "const WithStartEndIcon = () => (\n  <GhostButton\n    disabled={false}\n    startIcon={IconBoltFilled}\n    endIcon={IconBoltFilled}\n  >\n    Ghost Button Start End Icon\n  </GhostButton>\n);",
+          "template": [
+            "const WithStartEndIcon = () => (\n  <GhostButton",
+            {
+              "kind": "attr",
+              "arg": "disabled",
+              "text": "\n    disabled={false}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "startIcon",
+              "text": "\n    startIcon={IconBoltFilled}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "endIcon",
+              "text": "\n    endIcon={IconBoltFilled}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "disabled",
+                "startIcon",
+                "endIcon",
+                "children"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  >",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "\n    Ghost Button Start End Icon",
+              "space": "\n    "
+            },
+            "\n  </GhostButton>\n);"
+          ]
+        },
+        "shared-ghostbutton--disabled": {
+          "id": "shared-ghostbutton--disabled",
+          "name": "Disabled",
+          "snippet": "const Disabled = () => (\n  <GhostButton disabled startIcon={undefined} endIcon={undefined}>\n    Ghost Button Disabled\n  </GhostButton>\n);",
+          "template": [
+            "const Disabled = () => (\n  <GhostButton",
+            {
+              "kind": "attr",
+              "arg": "disabled",
+              "text": " disabled",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "startIcon",
+              "text": " startIcon={undefined}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "endIcon",
+              "text": " endIcon={undefined}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "disabled",
+                "startIcon",
+                "endIcon",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "\n    Ghost Button Disabled",
+              "space": "\n    "
+            },
+            "\n  </GhostButton>\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

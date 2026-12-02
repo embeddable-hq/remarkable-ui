@@ -1,0 +1,372 @@
+{
+  "components": {
+    "charts-scatterchart": {
+      "id": "charts-scatterchart",
+      "name": "ScatterChart",
+      "path": "./src/components/charts/scatter/ScatterChart/ScatterChart.stories.tsx",
+      "import": "import { ScatterChart } from '@embeddable.com/remarkable-ui';",
+      "stories": {
+        "charts-scatterchart--default": {
+          "id": "charts-scatterchart--default",
+          "name": "Default",
+          "snippet": "const Default = () => (\n  <ScatterChart\n    data={{\n      datasets: [\n        {\n          label: 'North America',\n          data: [\n            { x: 42, y: 18, label: 'Toronto' },\n            { x: 55, y: 24, label: 'Chicago' },\n            { x: 38, y: 31, label: 'Seattle' },\n            { x: 62, y: 14, label: 'Miami' },\n          ],\n        },\n        {\n          label: 'Europe',\n          data: [\n            { x: 35, y: 22, label: 'Berlin' },\n            { x: 48, y: 28, label: 'Paris' },\n            { x: 44, y: 19, label: 'Madrid' },\n          ],\n        },\n      ],\n    }}\n    showValueLabels={false}\n    showPointLabels={false}\n    showLegend\n    showTooltips\n    xAxisLabel=\"Average order value ($)\"\n    yAxisLabel=\"Orders (thousands)\"\n    reverseXAxis={false}\n    showLogarithmicScale={false}\n  />\n);",
+          "template": [
+            "const Default = () => (\n  <ScatterChart",
+            {
+              "kind": "attr",
+              "arg": "data",
+              "text": "\n    data={{\n      datasets: [\n        {\n          label: 'North America',\n          data: [\n            { x: 42, y: 18, label: 'Toronto' },\n            { x: 55, y: 24, label: 'Chicago' },\n            { x: 38, y: 31, label: 'Seattle' },\n            { x: 62, y: 14, label: 'Miami' },\n          ],\n        },\n        {\n          label: 'Europe',\n          data: [\n            { x: 35, y: 22, label: 'Berlin' },\n            { x: 48, y: 28, label: 'Paris' },\n            { x: 44, y: 19, label: 'Madrid' },\n          ],\n        },\n      ],\n    }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "showValueLabels",
+              "text": "\n    showValueLabels={false}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "showPointLabels",
+              "text": "\n    showPointLabels={false}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "showLegend",
+              "text": "\n    showLegend",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "showTooltips",
+              "text": "\n    showTooltips",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "xAxisLabel",
+              "text": "\n    xAxisLabel=\"Average order value ($)\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "yAxisLabel",
+              "text": "\n    yAxisLabel=\"Orders (thousands)\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "reverseXAxis",
+              "text": "\n    reverseXAxis={false}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "showLogarithmicScale",
+              "text": "\n    showLogarithmicScale={false}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "data",
+                "showValueLabels",
+                "showPointLabels",
+                "showLegend",
+                "showTooltips",
+                "xAxisLabel",
+                "yAxisLabel",
+                "reverseXAxis",
+                "showLogarithmicScale"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "charts-scatterchart--width-range": {
+          "id": "charts-scatterchart--width-range",
+          "name": "Width Range",
+          "snippet": "const WidthRange = () => (\n  <ScatterChart\n    data={{\n      datasets: [\n        {\n          label: 'North America',\n          data: [\n            { x: 42, y: 18, label: 'Toronto' },\n            { x: 55, y: 24, label: 'Chicago' },\n            { x: 38, y: 31, label: 'Seattle' },\n            { x: 62, y: 14, label: 'Miami' },\n          ],\n        },\n        {\n          label: 'Europe',\n          data: [\n            { x: 35, y: 22, label: 'Berlin' },\n            { x: 48, y: 28, label: 'Paris' },\n            { x: 44, y: 19, label: 'Madrid' },\n          ],\n        },\n      ],\n    }}\n    showValueLabels\n    showPointLabels\n    showLegend\n    showTooltips\n    xAxisLabel=\"Average order value ($)\"\n    yAxisLabel=\"Orders (thousands)\"\n    reverseXAxis={false}\n    showLogarithmicScale={false}\n    xAxisRangeMin={30}\n    xAxisRangeMax={70}\n    yAxisRangeMin={10}\n    yAxisRangeMax={35}\n  />\n);",
+          "template": [
+            "const WidthRange = () => (\n  <ScatterChart",
+            {
+              "kind": "attr",
+              "arg": "data",
+              "text": "\n    data={{\n      datasets: [\n        {\n          label: 'North America',\n          data: [\n            { x: 42, y: 18, label: 'Toronto' },\n            { x: 55, y: 24, label: 'Chicago' },\n            { x: 38, y: 31, label: 'Seattle' },\n            { x: 62, y: 14, label: 'Miami' },\n          ],\n        },\n        {\n          label: 'Europe',\n          data: [\n            { x: 35, y: 22, label: 'Berlin' },\n            { x: 48, y: 28, label: 'Paris' },\n            { x: 44, y: 19, label: 'Madrid' },\n          ],\n        },\n      ],\n    }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "showValueLabels",
+              "text": "\n    showValueLabels",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "showPointLabels",
+              "text": "\n    showPointLabels",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "showLegend",
+              "text": "\n    showLegend",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "showTooltips",
+              "text": "\n    showTooltips",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "xAxisLabel",
+              "text": "\n    xAxisLabel=\"Average order value ($)\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "yAxisLabel",
+              "text": "\n    yAxisLabel=\"Orders (thousands)\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "reverseXAxis",
+              "text": "\n    reverseXAxis={false}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "showLogarithmicScale",
+              "text": "\n    showLogarithmicScale={false}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "xAxisRangeMin",
+              "text": "\n    xAxisRangeMin={30}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "xAxisRangeMax",
+              "text": "\n    xAxisRangeMax={70}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "yAxisRangeMin",
+              "text": "\n    yAxisRangeMin={10}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "yAxisRangeMax",
+              "text": "\n    yAxisRangeMax={35}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "data",
+                "showValueLabels",
+                "showPointLabels",
+                "showLegend",
+                "showTooltips",
+                "xAxisLabel",
+                "yAxisLabel",
+                "reverseXAxis",
+                "showLogarithmicScale",
+                "xAxisRangeMin",
+                "xAxisRangeMax",
+                "yAxisRangeMin",
+                "yAxisRangeMax"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "charts-scatterchart--resize": {
+          "id": "charts-scatterchart--resize",
+          "name": "Resize",
+          "snippet": "const Resize = () => (\n  <ScatterChart\n    data={{\n      datasets: [\n        {\n          label: 'North America',\n          data: [\n            { x: 42, y: 18, label: 'Toronto' },\n            { x: 55, y: 24, label: 'Chicago' },\n            { x: 38, y: 31, label: 'Seattle' },\n            { x: 62, y: 14, label: 'Miami' },\n          ],\n        },\n        {\n          label: 'Europe',\n          data: [\n            { x: 35, y: 22, label: 'Berlin' },\n            { x: 48, y: 28, label: 'Paris' },\n            { x: 44, y: 19, label: 'Madrid' },\n          ],\n        },\n      ],\n    }}\n    showValueLabels={false}\n    showPointLabels={false}\n    showLegend\n    showTooltips\n    xAxisLabel=\"Average order value ($)\"\n    yAxisLabel=\"Orders (thousands)\"\n    reverseXAxis={false}\n    showLogarithmicScale={false}\n  />\n);",
+          "template": [
+            "const Resize = () => (\n  <ScatterChart",
+            {
+              "kind": "attr",
+              "arg": "data",
+              "text": "\n    data={{\n      datasets: [\n        {\n          label: 'North America',\n          data: [\n            { x: 42, y: 18, label: 'Toronto' },\n            { x: 55, y: 24, label: 'Chicago' },\n            { x: 38, y: 31, label: 'Seattle' },\n            { x: 62, y: 14, label: 'Miami' },\n          ],\n        },\n        {\n          label: 'Europe',\n          data: [\n            { x: 35, y: 22, label: 'Berlin' },\n            { x: 48, y: 28, label: 'Paris' },\n            { x: 44, y: 19, label: 'Madrid' },\n          ],\n        },\n      ],\n    }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "showValueLabels",
+              "text": "\n    showValueLabels={false}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "showPointLabels",
+              "text": "\n    showPointLabels={false}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "showLegend",
+              "text": "\n    showLegend",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "showTooltips",
+              "text": "\n    showTooltips",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "xAxisLabel",
+              "text": "\n    xAxisLabel=\"Average order value ($)\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "yAxisLabel",
+              "text": "\n    yAxisLabel=\"Orders (thousands)\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "reverseXAxis",
+              "text": "\n    reverseXAxis={false}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "showLogarithmicScale",
+              "text": "\n    showLogarithmicScale={false}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "data",
+                "showValueLabels",
+                "showPointLabels",
+                "showLegend",
+                "showTooltips",
+                "xAxisLabel",
+                "yAxisLabel",
+                "reverseXAxis",
+                "showLogarithmicScale"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "charts-scatterchart--null-measures": {
+          "id": "charts-scatterchart--null-measures",
+          "name": "Null Measures",
+          "snippet": "const NullMeasures = () => (\n  <ScatterChart\n    data={{\n      datasets: [\n        {\n          label: 'Series A',\n          data: [\n            { x: 40, y: 25, label: 'Full' },\n            { x: null, y: 18, label: 'Null X' },\n            { x: 52, y: null, label: 'Null Y' },\n            { x: null, y: null, label: 'Both null' },\n            { x: 35, y: 30, label: 'Full 2' },\n          ],\n        },\n      ],\n    }}\n    showValueLabels={false}\n    showPointLabels={false}\n    showLegend\n    showTooltips\n    xAxisLabel=\"Measure A\"\n    yAxisLabel=\"Measure B\"\n    reverseXAxis={false}\n    showLogarithmicScale={false}\n    nullBandLabel=\"No value\"\n  />\n);",
+          "template": [
+            "const NullMeasures = () => (\n  <ScatterChart",
+            {
+              "kind": "attr",
+              "arg": "data",
+              "text": "\n    data={{\n      datasets: [\n        {\n          label: 'Series A',\n          data: [\n            { x: 40, y: 25, label: 'Full' },\n            { x: null, y: 18, label: 'Null X' },\n            { x: 52, y: null, label: 'Null Y' },\n            { x: null, y: null, label: 'Both null' },\n            { x: 35, y: 30, label: 'Full 2' },\n          ],\n        },\n      ],\n    }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "showValueLabels",
+              "text": "\n    showValueLabels={false}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "showPointLabels",
+              "text": "\n    showPointLabels={false}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "showLegend",
+              "text": "\n    showLegend",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "showTooltips",
+              "text": "\n    showTooltips",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "xAxisLabel",
+              "text": "\n    xAxisLabel=\"Measure A\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "yAxisLabel",
+              "text": "\n    yAxisLabel=\"Measure B\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "reverseXAxis",
+              "text": "\n    reverseXAxis={false}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "showLogarithmicScale",
+              "text": "\n    showLogarithmicScale={false}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "nullBandLabel",
+              "text": "\n    nullBandLabel=\"No value\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "data",
+                "showValueLabels",
+                "showPointLabels",
+                "showLegend",
+                "showTooltips",
+                "xAxisLabel",
+                "yAxisLabel",
+                "reverseXAxis",
+                "showLogarithmicScale",
+                "nullBandLabel"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

@@ -1,0 +1,131 @@
+{
+  "components": {
+    "charts-tablescrollable": {
+      "id": "charts-tablescrollable",
+      "name": "TableScrollableChart",
+      "path": "./src/components/charts/tables/Table/TableScrollable/TableScrollable.stories.tsx",
+      "import": "import { TableScrollable as TableScrollableChart } from '@embeddable.com/remarkable-ui';\nimport { mockTableHeaders } from '../tables.test.utils';",
+      "stories": {
+        "charts-tablescrollable--basic": {
+          "id": "charts-tablescrollable--basic",
+          "name": "Basic",
+          "snippet": "const Basic = (args) => {\n  const [, updateArgs] = useArgs();\n\n  const handleNext = async () => {\n    if (args.isLoading) return;\n\n    updateArgs({ isLoading: true });\n\n    const delay = 300 + Math.floor(Math.random() * 900);\n    await new Promise((r) => setTimeout(r, delay));\n\n    const nextPage = args.page ?? 0;\n    const nextRows = pages[nextPage] ?? [];\n\n    const currentRows = args.rows ?? mockMakeEmployees(1000).slice(0, 10);\n    const rows = currentRows.concat(nextRows);\n\n    const hasMoreData = nextPage + 1 < pages.length;\n\n    updateArgs({\n      rows,\n      page: nextPage + 1,\n      isLoading: false,\n      hasMoreData,\n    });\n  };\n\n  const handleSortChange = (newSort: TableSort<MockEmployee> | undefined) => {\n    updateArgs({ sort: newSort });\n    args.onSortChange?.(newSort);\n  };\n\n  return (\n    <TableScrollableChart\n      showIndex pageSize={3} page={0} total={100}\n      onNextPage={handleNext}\n      headers={mockTableHeaders}\n      rows={args.rows ?? mockMakeEmployees(1000).slice(0, 10)}\n      onSortChange={handleSortChange}\n      hasMoreData={args.hasMoreData ?? true}\n      isLoading={args.isLoading ?? false}\n    />\n  );\n};",
+          "template": [
+            "const Basic = (args) => {\n  const [, updateArgs] = useArgs();\n\n  const handleNext = async () => {\n    if (args.isLoading) return;\n\n    updateArgs({ isLoading: true });\n\n    const delay = 300 + Math.floor(Math.random() * 900);\n    await new Promise((r) => setTimeout(r, delay));\n\n    const nextPage = args.page ?? 0;\n    const nextRows = pages[nextPage] ?? [];\n\n    const currentRows = args.rows ?? mockMakeEmployees(1000).slice(0, 10);\n    const rows = currentRows.concat(nextRows);\n\n    const hasMoreData = nextPage + 1 < pages.length;\n\n    updateArgs({\n      rows,\n      page: nextPage + 1,\n      isLoading: false,\n      hasMoreData,\n    });\n  };\n\n  const handleSortChange = (newSort: TableSort<MockEmployee> | undefined) => {\n    updateArgs({ sort: newSort });\n    args.onSortChange?.(newSort);\n  };\n\n  return (\n    <TableScrollableChart",
+            {
+              "kind": "attr",
+              "arg": "showIndex",
+              "text": "\n      showIndex",
+              "space": "\n      "
+            },
+            {
+              "kind": "attr",
+              "arg": "pageSize",
+              "text": " pageSize={3}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "page",
+              "text": " page={0}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "total",
+              "text": " total={100}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "onNextPage",
+                "headers",
+                "rows",
+                "onSortChange",
+                "hasMoreData",
+                "isLoading",
+                "showIndex",
+                "pageSize",
+                "page",
+                "total"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            "\n      onNextPage={handleNext}",
+            {
+              "kind": "attr",
+              "arg": "headers",
+              "text": "\n      headers={mockTableHeaders}",
+              "space": "\n      "
+            },
+            "\n      rows={args.rows ?? mockMakeEmployees(1000).slice(0, 10)}\n      onSortChange={handleSortChange}\n      hasMoreData={args.hasMoreData ?? true}\n      isLoading={args.isLoading ?? false}\n    />\n  );\n};"
+          ]
+        },
+        "charts-tablescrollable--resize": {
+          "id": "charts-tablescrollable--resize",
+          "name": "Resize",
+          "snippet": "const Resize = (args) => {\n  const [, updateArgs] = useArgs();\n\n  const handleNext = async () => {\n    if (args.isLoading) return;\n\n    updateArgs({ isLoading: true });\n\n    const delay = 300 + Math.floor(Math.random() * 900);\n    await new Promise((r) => setTimeout(r, delay));\n\n    const nextPage = args.page ?? 0;\n    const nextRows = pages[nextPage] ?? [];\n\n    const currentRows = args.rows ?? mockMakeEmployees(1000).slice(0, 10);\n    const rows = currentRows.concat(nextRows);\n\n    const hasMoreData = nextPage + 1 < pages.length;\n\n    updateArgs({\n      rows,\n      page: nextPage + 1,\n      isLoading: false,\n      hasMoreData,\n    });\n  };\n\n  const handleSortChange = (newSort: TableSort<MockEmployee> | undefined) => {\n    updateArgs({ sort: newSort });\n    args.onSortChange?.(newSort);\n  };\n\n  return (\n    <TableScrollableChart\n      showIndex pageSize={3} page={0} total={100}\n      onNextPage={handleNext}\n      headers={mockTableHeaders}\n      rows={args.rows ?? mockMakeEmployees(1000).slice(0, 10)}\n      onSortChange={handleSortChange}\n      hasMoreData={args.hasMoreData ?? true}\n      isLoading={args.isLoading ?? false}\n    />\n  );\n};",
+          "template": [
+            "const Resize = (args) => {\n  const [, updateArgs] = useArgs();\n\n  const handleNext = async () => {\n    if (args.isLoading) return;\n\n    updateArgs({ isLoading: true });\n\n    const delay = 300 + Math.floor(Math.random() * 900);\n    await new Promise((r) => setTimeout(r, delay));\n\n    const nextPage = args.page ?? 0;\n    const nextRows = pages[nextPage] ?? [];\n\n    const currentRows = args.rows ?? mockMakeEmployees(1000).slice(0, 10);\n    const rows = currentRows.concat(nextRows);\n\n    const hasMoreData = nextPage + 1 < pages.length;\n\n    updateArgs({\n      rows,\n      page: nextPage + 1,\n      isLoading: false,\n      hasMoreData,\n    });\n  };\n\n  const handleSortChange = (newSort: TableSort<MockEmployee> | undefined) => {\n    updateArgs({ sort: newSort });\n    args.onSortChange?.(newSort);\n  };\n\n  return (\n    <TableScrollableChart",
+            {
+              "kind": "attr",
+              "arg": "showIndex",
+              "text": "\n      showIndex",
+              "space": "\n      "
+            },
+            {
+              "kind": "attr",
+              "arg": "pageSize",
+              "text": " pageSize={3}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "page",
+              "text": " page={0}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "total",
+              "text": " total={100}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "onNextPage",
+                "headers",
+                "rows",
+                "onSortChange",
+                "hasMoreData",
+                "isLoading",
+                "showIndex",
+                "pageSize",
+                "page",
+                "total"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            "\n      onNextPage={handleNext}",
+            {
+              "kind": "attr",
+              "arg": "headers",
+              "text": "\n      headers={mockTableHeaders}",
+              "space": "\n      "
+            },
+            "\n      rows={args.rows ?? mockMakeEmployees(1000).slice(0, 10)}\n      onSortChange={handleSortChange}\n      hasMoreData={args.hasMoreData ?? true}\n      isLoading={args.isLoading ?? false}\n    />\n  );\n};"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

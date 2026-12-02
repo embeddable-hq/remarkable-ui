@@ -1,0 +1,476 @@
+{
+  "components": {
+    "charts-tablescrollable": {
+      "id": "charts-tablescrollable",
+      "path": "./src/components/charts/tables/Table/TableScrollable/TableScrollable.stories.tsx",
+      "name": "TableScrollableChart",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "TableScrollable",
+        "exportName": "TableScrollable",
+        "filePath": "src/components/charts/tables/Table/TableScrollable/TableScrollable.tsx",
+        "props": {
+          "bottomDistanceToPrefetch": {
+            "name": "bottomDistanceToPrefetch",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "TableScrollableProps",
+              "fileName": "src/components/charts/tables/Table/TableScrollable/TableScrollable.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/charts/tables/Table/TableScrollable/TableScrollable.tsx"
+              }
+            ]
+          },
+          "className": {
+            "name": "className",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "TableScrollableProps",
+              "fileName": "src/components/charts/tables/Table/TableScrollable/TableScrollable.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/charts/tables/Table/TableScrollable/TableScrollable.tsx"
+              }
+            ]
+          },
+          "hasMoreData": {
+            "name": "hasMoreData",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "true"
+            },
+            "parent": {
+              "name": "TableScrollableProps",
+              "fileName": "src/components/charts/tables/Table/TableScrollable/TableScrollable.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/charts/tables/Table/TableScrollable/TableScrollable.tsx"
+              }
+            ]
+          },
+          "headers": {
+            "name": "headers",
+            "required": true,
+            "type": {
+              "name": "TableHeaderItem<any>[]",
+              "element": {
+                "name": "TableHeaderItem<any>"
+              }
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "TableScrollableProps",
+              "fileName": "src/components/charts/tables/Table/TableScrollable/TableScrollable.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/charts/tables/Table/TableScrollable/TableScrollable.tsx"
+              }
+            ]
+          },
+          "isLoading": {
+            "name": "isLoading",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "false"
+            },
+            "parent": {
+              "name": "TableScrollableProps",
+              "fileName": "src/components/charts/tables/Table/TableScrollable/TableScrollable.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/charts/tables/Table/TableScrollable/TableScrollable.tsx"
+              }
+            ]
+          },
+          "loadingLabel": {
+            "name": "loadingLabel",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "'Loading...'"
+            },
+            "parent": {
+              "name": "TableScrollableProps",
+              "fileName": "src/components/charts/tables/Table/TableScrollable/TableScrollable.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/charts/tables/Table/TableScrollable/TableScrollable.tsx"
+              }
+            ]
+          },
+          "rows": {
+            "name": "rows",
+            "required": true,
+            "type": {
+              "name": "any[]",
+              "element": {
+                "name": "any"
+              }
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "TableScrollableProps",
+              "fileName": "src/components/charts/tables/Table/TableScrollable/TableScrollable.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/charts/tables/Table/TableScrollable/TableScrollable.tsx"
+              }
+            ]
+          },
+          "showIndex": {
+            "name": "showIndex",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "TableScrollableProps",
+              "fileName": "src/components/charts/tables/Table/TableScrollable/TableScrollable.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/charts/tables/Table/TableScrollable/TableScrollable.tsx"
+              }
+            ]
+          },
+          "sort": {
+            "name": "sort",
+            "required": false,
+            "type": {
+              "name": "TableSort<any>"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "TableScrollableProps",
+              "fileName": "src/components/charts/tables/Table/TableScrollable/TableScrollable.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/charts/tables/Table/TableScrollable/TableScrollable.tsx"
+              }
+            ]
+          },
+          "onNextPage": {
+            "name": "onNextPage",
+            "required": true,
+            "type": {
+              "name": "() => void"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "TableScrollableProps",
+              "fileName": "src/components/charts/tables/Table/TableScrollable/TableScrollable.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/charts/tables/Table/TableScrollable/TableScrollable.tsx"
+              }
+            ]
+          },
+          "onRowIndexClick": {
+            "name": "onRowIndexClick",
+            "required": false,
+            "type": {
+              "name": "(rowIndex: number) => void"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "TableScrollableProps",
+              "fileName": "src/components/charts/tables/Table/TableScrollable/TableScrollable.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/charts/tables/Table/TableScrollable/TableScrollable.tsx"
+              }
+            ]
+          },
+          "onSortChange": {
+            "name": "onSortChange",
+            "required": false,
+            "type": {
+              "name": "(value: TableSort<any> | undefined) => void"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "TableScrollableProps",
+              "fileName": "src/components/charts/tables/Table/TableScrollable/TableScrollable.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/charts/tables/Table/TableScrollable/TableScrollable.tsx"
+              }
+            ]
+          },
+          "ref": {
+            "name": "ref",
+            "required": false,
+            "type": {
+              "name": "Ref<TableScrollableHandle> | undefined"
+            },
+            "description": "Allows getting a ref to the component instance.\nOnce the component unmounts, React will set `ref.current` to `null`\n(or call the ref with `null` if you passed a callback ref).",
+            "defaultValue": null,
+            "parent": {
+              "name": "RefAttributes",
+              "fileName": "node_modules/@types/react/index.d.ts"
+            },
+            "declarations": [
+              {
+                "name": "RefAttributes",
+                "fileName": "node_modules/@types/react/index.d.ts"
+              }
+            ]
+          },
+          "key": {
+            "name": "key",
+            "required": false,
+            "type": {
+              "name": "Key | null | undefined"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "Attributes",
+              "fileName": "node_modules/@types/react/index.d.ts"
+            },
+            "declarations": [
+              {
+                "name": "Attributes",
+                "fileName": "node_modules/@types/react/index.d.ts"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "bottomDistanceToPrefetch": {
+          "name": "bottomDistanceToPrefetch",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            }
+          }
+        },
+        "className": {
+          "name": "className",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "hasMoreData": {
+          "name": "hasMoreData",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "true"
+            }
+          }
+        },
+        "headers": {
+          "name": "headers",
+          "description": "",
+          "type": {
+            "required": true,
+            "raw": "TableHeaderItem<any>[]",
+            "name": "array",
+            "value": {
+              "name": "other",
+              "value": "TableHeaderItem<any>"
+            }
+          },
+          "table": {
+            "type": {
+              "summary": "TableHeaderItem<any>[]"
+            }
+          }
+        },
+        "isLoading": {
+          "name": "isLoading",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "false"
+            }
+          }
+        },
+        "loadingLabel": {
+          "name": "loadingLabel",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {
+              "summary": "'Loading...'"
+            }
+          }
+        },
+        "rows": {
+          "name": "rows",
+          "description": "",
+          "type": {
+            "required": true,
+            "raw": "any[]",
+            "name": "array",
+            "value": {
+              "name": "other",
+              "value": "any"
+            }
+          },
+          "table": {
+            "type": {
+              "summary": "any[]"
+            }
+          }
+        },
+        "showIndex": {
+          "name": "showIndex",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "sort": {
+          "name": "sort",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "TableSort<any>"
+          },
+          "table": {
+            "type": {
+              "summary": "TableSort<any>"
+            }
+          }
+        },
+        "onNextPage": {
+          "name": "onNextPage",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "function",
+            "value": "() => void"
+          },
+          "table": {
+            "type": {
+              "summary": "() => void"
+            }
+          }
+        },
+        "onRowIndexClick": {
+          "name": "onRowIndexClick",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "(rowIndex: number) => void"
+          },
+          "table": {
+            "type": {
+              "summary": "(rowIndex: number) => void"
+            }
+          }
+        },
+        "onSortChange": {
+          "name": "onSortChange",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "(value: TableSort<any> | undefined) => void"
+          },
+          "table": {
+            "type": {
+              "summary": "(value: TableSort<any> | undefined) => void"
+            }
+          }
+        }
+      }
+    }
+  }
+}

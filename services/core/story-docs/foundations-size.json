@@ -1,0 +1,20 @@
+{
+  "components": {
+    "foundations-size": {
+      "id": "foundations-size",
+      "name": "Size",
+      "path": "./src/components/shared/Foundations/Size.stories.tsx",
+      "stories": {
+        "foundations-size--default": {
+          "id": "foundations-size--default",
+          "name": "Default",
+          "snippet": "const Default = () => {\n  return (\n    <table className=\"storybook-table\">\n      <thead>\n        <tr>\n          <th>Variable Name</th>\n          <th>Value</th>\n          <th>Preview</th>\n        </tr>\n      </thead>\n      <tbody>\n        {Object.entries(stylesSize).map(([key, value]) => (\n          <tr key={key}>\n            <td>{key}</td>\n            <td>{value}</td>\n            <td>\n              <div style={{ ...style, width: value }} />\n            </td>\n          </tr>\n        ))}\n      </tbody>\n    </table>\n  );\n};",
+          "template": [
+            "const Default = () => {\n  return (\n    <table className=\"storybook-table\">\n      <thead>\n        <tr>\n          <th>Variable Name</th>\n          <th>Value</th>\n          <th>Preview</th>\n        </tr>\n      </thead>\n      <tbody>\n        {Object.entries(stylesSize).map(([key, value]) => (\n          <tr key={key}>\n            <td>{key}</td>\n            <td>{value}</td>\n            <td>\n              <div style={{ ...style, width: value }} />\n            </td>\n          </tr>\n        ))}\n      </tbody>\n    </table>\n  );\n};"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

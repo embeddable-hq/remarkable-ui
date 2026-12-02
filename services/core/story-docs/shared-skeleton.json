@@ -1,0 +1,29 @@
+{
+  "components": {
+    "shared-skeleton": {
+      "id": "shared-skeleton",
+      "name": "Skeleton",
+      "path": "./src/components/shared/Skeleton/Skeleton.stories.tsx",
+      "import": "import { Skeleton } from '@embeddable.com/remarkable-ui';",
+      "stories": {
+        "shared-skeleton--default": {
+          "id": "shared-skeleton--default",
+          "name": "Default",
+          "snippet": "const Default = () => {\n  return (\n    <div style={{ width: '200px', height: '100px' }}>\n      <Skeleton />\n    </div>\n  );\n};",
+          "template": [
+            "const Default = () => {\n  return (\n    <div style={{ width: '200px', height: '100px' }}>\n      <Skeleton />\n    </div>\n  );\n};"
+          ]
+        },
+        "shared-skeleton--resize": {
+          "id": "shared-skeleton--resize",
+          "name": "Resize",
+          "snippet": "const Resize = () => {\n  return (\n    <div style={{ width: '200px', height: '100px', resize: 'both', overflow: 'auto' }}>\n      <Skeleton />\n    </div>\n  );\n};",
+          "template": [
+            "const Resize = () => {\n  return (\n    <div style={{ width: '200px', height: '100px', resize: 'both', overflow: 'auto' }}>\n      <Skeleton />\n    </div>\n  );\n};"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

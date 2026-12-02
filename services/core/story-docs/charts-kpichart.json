@@ -1,0 +1,307 @@
+{
+  "components": {
+    "charts-kpichart": {
+      "id": "charts-kpichart",
+      "name": "KpiChart",
+      "path": "./src/components/charts/kpis/KpiChart.stories.tsx",
+      "import": "import { KpiChart } from '@embeddable.com/remarkable-ui';",
+      "stories": {
+        "charts-kpichart--default": {
+          "id": "charts-kpichart--default",
+          "name": "Default",
+          "snippet": "const Default = () => <KpiChart value={100} />;",
+          "template": [
+            "const Default = () => <KpiChart",
+            {
+              "kind": "attr",
+              "arg": "value",
+              "text": " value={100}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "value"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "charts-kpichart--positive-comparison": {
+          "id": "charts-kpichart--positive-comparison",
+          "name": "Positive Comparison",
+          "snippet": "const PositiveComparison = () => (\n  <KpiChart\n    value={100}\n    comparisonValue={50}\n    comparisonLabel=\"vs previous period.\"\n    equalComparisonLabel=\"No change\"\n  />\n);",
+          "template": [
+            "const PositiveComparison = () => (\n  <KpiChart",
+            {
+              "kind": "attr",
+              "arg": "value",
+              "text": "\n    value={100}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "comparisonValue",
+              "text": "\n    comparisonValue={50}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "comparisonLabel",
+              "text": "\n    comparisonLabel=\"vs previous period.\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "equalComparisonLabel",
+              "text": "\n    equalComparisonLabel=\"No change\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "value",
+                "comparisonValue",
+                "comparisonLabel",
+                "equalComparisonLabel"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "charts-kpichart--negative-comparison": {
+          "id": "charts-kpichart--negative-comparison",
+          "name": "Negative Comparison",
+          "snippet": "const NegativeComparison = () => (\n  <KpiChart\n    value={100}\n    comparisonValue={150}\n    comparisonLabel=\"vs previous period.\"\n    equalComparisonLabel=\"No change\"\n  />\n);",
+          "template": [
+            "const NegativeComparison = () => (\n  <KpiChart",
+            {
+              "kind": "attr",
+              "arg": "value",
+              "text": "\n    value={100}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "comparisonValue",
+              "text": "\n    comparisonValue={150}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "comparisonLabel",
+              "text": "\n    comparisonLabel=\"vs previous period.\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "equalComparisonLabel",
+              "text": "\n    equalComparisonLabel=\"No change\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "value",
+                "comparisonValue",
+                "comparisonLabel",
+                "equalComparisonLabel"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "charts-kpichart--equal": {
+          "id": "charts-kpichart--equal",
+          "name": "Equal",
+          "snippet": "const Equal = () => (\n  <KpiChart\n    value={100}\n    comparisonValue={100}\n    comparisonLabel=\"vs previous period.\"\n    equalComparisonLabel=\"No change\"\n  />\n);",
+          "template": [
+            "const Equal = () => (\n  <KpiChart",
+            {
+              "kind": "attr",
+              "arg": "value",
+              "text": "\n    value={100}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "comparisonValue",
+              "text": "\n    comparisonValue={100}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "comparisonLabel",
+              "text": "\n    comparisonLabel=\"vs previous period.\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "equalComparisonLabel",
+              "text": "\n    equalComparisonLabel=\"No change\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "value",
+                "comparisonValue",
+                "comparisonLabel",
+                "equalComparisonLabel"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "charts-kpichart--percentage": {
+          "id": "charts-kpichart--percentage",
+          "name": "Percentage",
+          "snippet": "const Percentage = () => (\n  <KpiChart\n    value={100}\n    comparisonValue={75}\n    comparisonLabel=\"vs previous period.\"\n    equalComparisonLabel=\"No change\"\n    showChangeAsPercentage\n  />\n);",
+          "template": [
+            "const Percentage = () => (\n  <KpiChart",
+            {
+              "kind": "attr",
+              "arg": "value",
+              "text": "\n    value={100}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "comparisonValue",
+              "text": "\n    comparisonValue={75}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "comparisonLabel",
+              "text": "\n    comparisonLabel=\"vs previous period.\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "equalComparisonLabel",
+              "text": "\n    equalComparisonLabel=\"No change\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "showChangeAsPercentage",
+              "text": "\n    showChangeAsPercentage",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "value",
+                "comparisonValue",
+                "comparisonLabel",
+                "equalComparisonLabel",
+                "showChangeAsPercentage"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "charts-kpichart--resize-default": {
+          "id": "charts-kpichart--resize-default",
+          "name": "Resize Default",
+          "snippet": "const ResizeDefault = () => <KpiChart value={100} />;",
+          "template": [
+            "const ResizeDefault = () => <KpiChart",
+            {
+              "kind": "attr",
+              "arg": "value",
+              "text": " value={100}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "value"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "charts-kpichart--resize-comparison": {
+          "id": "charts-kpichart--resize-comparison",
+          "name": "Resize Comparison",
+          "snippet": "const ResizeComparison = () => (\n  <KpiChart\n    value={100}\n    comparisonValue={75}\n    comparisonLabel=\"vs previous period.\"\n    equalComparisonLabel=\"No change\"\n    showChangeAsPercentage\n  />\n);",
+          "template": [
+            "const ResizeComparison = () => (\n  <KpiChart",
+            {
+              "kind": "attr",
+              "arg": "value",
+              "text": "\n    value={100}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "comparisonValue",
+              "text": "\n    comparisonValue={75}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "comparisonLabel",
+              "text": "\n    comparisonLabel=\"vs previous period.\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "equalComparisonLabel",
+              "text": "\n    equalComparisonLabel=\"No change\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "showChangeAsPercentage",
+              "text": "\n    showChangeAsPercentage",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "value",
+                "comparisonValue",
+                "comparisonLabel",
+                "equalComparisonLabel",
+                "showChangeAsPercentage"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}
