@@ -1,5 +1,5 @@
 import { useState } from 'react';
-import { ChartData } from 'chart.js';
+import { ChartData, ChartOptions } from 'chart.js';
 import { ChartClickArgs } from '../charts.types';
 import {
   getFunnelChartVisibleData,
@@ -7,10 +7,16 @@ import {
   getOriginalFunnelItems,
 } from './funnel.sections.utils';
 
+type UseFunnelHiddenSectionsResult = {
+  visibleData: ChartData<'funnel', number[], unknown>;
+  legendOptions: Partial<ChartOptions<'funnel'>>;
+  handleClick: ((args: ChartClickArgs) => void) | undefined;
+};
+
 export const useFunnelHiddenSections = (
   data: ChartData<'funnel', number[], unknown>,
   onClick?: (args: ChartClickArgs) => void,
-) => {
+): UseFunnelHiddenSectionsResult => {
   const [hiddenLabels, setHiddenLabels] = useState<Set<string>>(new Set());
 
   const sectionLabels = (data.labels ?? []).map((label) => String(label ?? ''));

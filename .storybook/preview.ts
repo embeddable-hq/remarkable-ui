@@ -1,11 +1,10 @@
-import type { Preview } from '@storybook/react';
+import type { Preview } from '@storybook/react-webpack5';
 import '../src/styles/global.css';
 
 export const globalTypes = {
   locale: {
     name: 'Locale',
     description: 'Internationalization locale',
-    defaultValue: 'en',
     toolbar: {
       icon: 'globe',
       items: [
@@ -17,6 +16,7 @@ export const globalTypes = {
 };
 
 const preview: Preview = {
+  initialGlobals: { locale: 'en' },
   parameters: {
     controls: {
       matchers: {
