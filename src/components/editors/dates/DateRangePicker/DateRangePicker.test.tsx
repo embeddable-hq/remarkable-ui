@@ -121,9 +121,22 @@ describe('DateRangePicker', () => {
     expect(endCell).toHaveAttribute('aria-selected', 'true');
   });
 
-  it('shows the calendar in the given locale once it has loaded', async () => {
-    render(<DateRangePicker value={JUNE_VALUE} locale="de" onChange={vi.fn()} />);
+  it('shows a spinner, then the calendar in the given locale', async () => {
+    const { container } = render(
+      <DateRangePicker value={JUNE_VALUE} locale="de" onChange={vi.fn()} />,
+    );
+
+    // DayPicker has a status region of its own, so find the spinner by aria-busy.
+    expect(container.querySelector('[aria-busy="true"]')).toBeInTheDocument();
+    expect(screen.queryByRole('grid')).not.toBeInTheDocument();
 
     expect(await screen.findByRole('grid', { name: /juni 2024/i })).toBeInTheDocument();
+    expect(container.querySelector('[aria-busy="true"]')).not.toBeInTheDocument();
+  });
+
+  it('shows a locale that has already loaded without a spinner', () => {
+    render(<DateRangePicker value={JUNE_VALUE} locale="fr" onChange={vi.fn()} />);
+
+    expect(screen.getByRole('grid', { name: /juin 2024/i })).toBeInTheDocument();
   });
 });

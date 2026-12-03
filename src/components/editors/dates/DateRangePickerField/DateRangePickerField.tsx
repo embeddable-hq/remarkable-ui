@@ -5,7 +5,11 @@ import { SelectFieldTrigger } from '../../selects/shared/SelectFieldTrigger/Sele
 import { IconProps } from '@tabler/icons-react';
 import { SelectFieldContent } from '../../selects/shared/SelectFieldContent/SelectFieldContent';
 import { FieldFeedback } from '../../../shared/Field/FieldFeedback';
-import { DateRangePicker, DateRangePickerProps } from '../DateRangePicker/DateRangePicker';
+import {
+  DateRangePicker,
+  DateRangePickerProps,
+  useDateRangePickerLocales,
+} from '../DateRangePicker/DateRangePicker';
 import { DateRange } from 'react-day-picker';
 import { Button } from '../../../shared/Button/Button';
 import styles from './DateRangePickerField.module.css';
@@ -66,6 +70,8 @@ export const DateRangePickerField: FC<DateRangePickerFieldProps> = ({
   const triggerId = `${baseId}-trigger`;
   const errorId = `${baseId}-error`;
   const [isOpen, setIsOpen] = useState(false);
+  // Starts the locale download now, so the calendar rarely opens on a spinner.
+  useDateRangePickerLocales(locale);
   const [currentDateRange, setCurrentDateRange] = useState<DateRange | undefined>(value);
 
   useEffect(() => {

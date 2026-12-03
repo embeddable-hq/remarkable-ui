@@ -486,3 +486,22 @@
 .rdp-caption_before_exit {
   animation: rdp-fade_out var(--rdp-animation_duration) var(--rdp-animation_timing) forwards;
 }
+
+/* Shown while a calendar locale downloads; about the size of one month. */
+.rdp-loading {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: calc(var(--em-daterangepicker-day-size, 2rem) * 8.5);
+  color: var(--em-daterangepicker-accent-color, #212129);
+}
+
+.rdp-loading svg {
+  animation: rdp-loading-spin 1s linear infinite;
+}
+
+@keyframes rdp-loading-spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
