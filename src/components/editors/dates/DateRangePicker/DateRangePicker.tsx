@@ -34,13 +34,13 @@ export const useDateRangePickerLocales = (locale = 'en'): Locales | undefined =>
     if (!needed) return;
     let current = true;
     import('react-day-picker/locale')
-      .then(
-        (all) => (cachedLocales = all as unknown as Locales),
-        // The default calendar is better than a spinner that never ends.
-        () => ({}),
-      )
-      .then((loaded) => {
-        if (current) setLocales(loaded);
+      .then((all) => {
+        cachedLocales = all as unknown as Locales;
+        if (current) setLocales(cachedLocales);
+      })
+      // The default calendar is better than a spinner that never ends.
+      .catch(() => {
+        if (current) setLocales({});
       });
     return () => {
       current = false;
@@ -69,14 +69,13 @@ export const DateRangePicker: React.FC<DateRangePickerProps> = ({
 
   if (!locales) {
     return (
-      <div
+      <output
         className="rdp-loading"
-        role="status"
         aria-busy="true"
         style={{ minWidth: `${numberOfMonths * 14 + (numberOfMonths - 1) * 2}rem` }}
       >
         <IconLoader2 aria-hidden="true" />
-      </div>
+      </output>
     );
   }
 
