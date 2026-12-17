@@ -184,13 +184,14 @@ describe('getBarChartOptions', () => {
 });
 
 describe('fitTickLabelsToWidth', () => {
-  const makeScale = (
-    labels: unknown[],
-    maxWidth: number,
-    titleDisplay = false,
-    fontSizes: number[] = [],
-    titleText: string | string[] = 'Title',
-  ) =>
+  type ScaleOptions = {
+    title?: string | string[];
+    fontSizes?: number[];
+    padding?: number;
+    tickLength?: number;
+  };
+
+  const makeScale = (labels: unknown[], maxWidth: number, options: ScaleOptions = {}) =>
     ({
       maxWidth,
       ticks: labels.map((label) => ({ label })),
@@ -198,16 +199,18 @@ describe('fitTickLabelsToWidth', () => {
       getContext: (index: number) => ({ index }),
       options: {
         ticks: {
-          padding: 0,
-          setContext: ({ index }: { index: number }) => ({ font: { size: fontSizes[index] } }),
+          padding: options.padding ?? 0,
+          setContext: ({ index }: { index: number }) => ({
+            font: { size: options.fontSizes?.[index] },
+          }),
         },
         title: {
-          display: titleDisplay,
-          text: titleText,
+          display: options.title !== undefined,
+          text: options.title,
           font: { lineHeight: 1, size: 20 },
           padding: 0,
         },
-        grid: { drawTicks: false, tickLength: 8 },
+        grid: { drawTicks: options.tickLength !== undefined, tickLength: options.tickLength },
       },
       ctx: {
         save: () => {},
@@ -219,52 +222,59 @@ describe('fitTickLabelsToWidth', () => {
       },
     }) as unknown as Parameters<typeof fitTickLabelsToWidth>[0];
 
-  it('keeps labels that fit', () => {
-    const scale = makeScale(['Short'], 100);
+  const fit = (labels: unknown[], maxWidth: number, options?: ScaleOptions) => {
+    const scale = makeScale(labels, maxWidth, options);
     fitTickLabelsToWidth(scale);
-    expect(scale.ticks[0]!.label).toBe('Short');
-  });
-
-  it('truncates labels wider than the axis with an ellipsis', () => {
-    const scale = makeScale(['Automate parts of my workflow'], 100);
-    fitTickLabelsToWidth(scale);
-    expect(scale.ticks[0]!.label).toBe('Automate…');
-  });
-
-  it('leaves room for the axis title', () => {
-    const scale = makeScale(['Automate parts'], 100, true);
-    fitTickLabelsToWidth(scale);
-    expect(scale.ticks[0]!.label).toBe('Automat…');
-  });
-
-  it('leaves multi-line labels unchanged', () => {
-    const scale = makeScale([['Automate parts', 'of my workflow']], 50);
-    fitTickLabelsToWidth(scale);
-    expect(scale.ticks[0]!.label).toEqual(['Automate parts', 'of my workflow']);
-  });
+    return scale.ticks.map((tick) => tick.label);
+  };
 
   it('is set on the y axis of horizontal bar charts', () => {
     const options = getBarChartOptions({ horizontal: true });
     expect(options.scales?.y?.afterTickToLabelConversion).toBe(fitTickLabelsToWidth);
   });
 
-  it('measures each label with its own tick font', () => {
-    const scale = makeScale(['Automate parts', 'Automate parts'], 100, false, [20, 5]);
-    fitTickLabelsToWidth(scale);
-    expect(scale.ticks[0]!.label).toBe('Automate…');
-    expect(scale.ticks[1]!.label).toBe('Automate parts');
+  it('keeps labels that fit', () => {
+    expect(fit(['Short'], 100)).toEqual(['Short']);
   });
 
-  it('does not split emoji or other astral characters', () => {
-    const scale = makeScale(['Hi 😀😀😀😀😀'], 90);
-    fitTickLabelsToWidth(scale);
-    expect(scale.ticks[0]!.label).toBe('Hi 😀😀…');
+  it('truncates labels wider than the axis with an ellipsis', () => {
+    expect(fit(['Automate parts of my workflow'], 100)).toEqual(['Automate…']);
+  });
+
+  it('removes trailing spaces before the ellipsis', () => {
+    expect(fit(['Hello world'], 70)).toEqual(['Hello…']);
+  });
+
+  it('returns only an ellipsis when no character fits', () => {
+    expect(fit(['Automate'], 5)).toEqual(['…']);
+  });
+
+  it('leaves room for the tick padding and tick marks', () => {
+    expect(fit(['Automate parts'], 100, { padding: 5, tickLength: 10 })).toEqual(['Automat…']);
+  });
+
+  it('leaves room for the axis title', () => {
+    expect(fit(['Automate parts'], 100, { title: 'Title' })).toEqual(['Automat…']);
   });
 
   it('leaves room for every line of a multi-line axis title', () => {
-    const scale = makeScale(['Automate parts'], 100, true, [], ['Track', 'and album']);
-    fitTickLabelsToWidth(scale);
-    expect(scale.ticks[0]!.label).toBe('Autom…');
+    expect(fit(['Automate parts'], 100, { title: ['Track', 'and album'] })).toEqual(['Autom…']);
+  });
+
+  it('leaves multi-line labels unchanged', () => {
+    const label = ['Automate parts', 'of my workflow'];
+    expect(fit([label], 50)).toEqual([label]);
+  });
+
+  it('measures each label with its own tick font', () => {
+    expect(fit(['Automate parts', 'Automate parts'], 100, { fontSizes: [20, 5] })).toEqual([
+      'Automate…',
+      'Automate parts',
+    ]);
+  });
+
+  it('does not split emoji or other astral characters', () => {
+    expect(fit(['Hi 😀😀😀😀😀'], 90)).toEqual(['Hi 😀😀…']);
   });
 
   it('finds the cut point with a logarithmic number of measurements', () => {
