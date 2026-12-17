@@ -1,4 +1,5 @@
-import { ChartData, ChartOptions } from 'chart.js';
+import { ChartData, ChartOptions, FontSpec, Scale, TRBL } from 'chart.js';
+import { toFont, toPadding } from 'chart.js/helpers';
 import { getChartColors } from '../charts.constants';
 import { getStyleNumber } from '../../../styles/styles.utils';
 import { mergician } from 'mergician';
@@ -107,6 +108,33 @@ const getBarVerticalChartOptions = (
   };
 };
 
+export const fitTickLabelsToWidth = (scale: Scale): void => {
+  const { ticks, title, grid } = scale.options as unknown as {
+    ticks: { padding: number; font: Partial<FontSpec> };
+    title: { display: boolean; font: Partial<FontSpec>; padding: number | TRBL };
+    grid: { drawTicks: boolean; tickLength: number };
+  };
+  const tickMarkLength = grid.drawTicks ? grid.tickLength : 0;
+  const titleWidth = title.display
+    ? toFont(title.font, scale.chart.options.font).lineHeight + toPadding(title.padding).height
+    : 0;
+  const maxLabelWidth = scale.maxWidth - tickMarkLength - titleWidth - ticks.padding * 2;
+  const ctx = scale.ctx;
+  ctx.save();
+  ctx.font = toFont(ticks.font, scale.chart.options.font).string;
+  for (const tick of scale.ticks) {
+    if (typeof tick.label !== 'string' || ctx.measureText(tick.label).width <= maxLabelWidth) {
+      continue;
+    }
+    let label = tick.label;
+    while (label && ctx.measureText(`${label}…`).width > maxLabelWidth) {
+      label = label.slice(0, -1);
+    }
+    tick.label = `${label.trimEnd()}…`;
+  }
+  ctx.restore();
+};
+
 const getBarHorizontalChartOptions = (
   config: BarChartHorizontalConfigurationProps,
 ): Partial<ChartOptions<'bar'>> => {
@@ -155,6 +183,7 @@ const getBarHorizontalChartOptions = (
         },
         ticks: getChartjsAxisOptionsScalesTicksDefault(),
         reverse: config.reverseYAxis,
+        afterTickToLabelConversion: fitTickLabelsToWidth,
       },
     },
   };
