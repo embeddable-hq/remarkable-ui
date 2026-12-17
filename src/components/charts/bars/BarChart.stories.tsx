@@ -91,3 +91,24 @@ export const Horizontal: Story = {
 export const Resize: Story = {
   decorators: decoratorsResizeCard,
 };
+
+export const HorizontalLongLabels: Story = {
+  args: {
+    horizontal: true,
+    showLegend: false,
+    xAxisLabel: undefined,
+    yAxisLabel: undefined,
+    data: {
+      labels: [
+        'Something else',
+        'Automate repetitive parts of my workflow',
+        'Start designing AI tools myself',
+        'Understand AI limits, risks, and ethics',
+        'Know when to use AI, and when to trust it',
+        'Use AI for analysis and decision-making',
+      ],
+      datasets: [{ label: 'Share', data: [50, 50, 0, 0, 0, 0] }],
+    },
+  },
+  decorators: decoratorsResizeCard,
+};
