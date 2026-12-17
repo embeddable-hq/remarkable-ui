@@ -114,12 +114,19 @@ export const fitTickLabelsToWidth = (scale: Scale): void => {
       padding: number;
       setContext: (context: object) => { font: Partial<FontSpec> };
     };
-    title: { display: boolean; font: Partial<FontSpec>; padding: number | TRBL };
+    title: {
+      display: boolean;
+      text: string | string[];
+      font: Partial<FontSpec>;
+      padding: number | TRBL;
+    };
     grid: { drawTicks: boolean; tickLength: number };
   };
   const tickMarkLength = grid.drawTicks ? grid.tickLength : 0;
   const titleWidth = title.display
-    ? toFont(title.font, scale.chart.options.font).lineHeight + toPadding(title.padding).height
+    ? (Array.isArray(title.text) ? title.text.length : 1) *
+        toFont(title.font, scale.chart.options.font).lineHeight +
+      toPadding(title.padding).height
     : 0;
   const maxLabelWidth = scale.maxWidth - tickMarkLength - titleWidth - ticks.padding * 2;
   const scaleWithContext = scale as unknown as { getContext: (index: number) => object };
@@ -134,10 +141,17 @@ export const fitTickLabelsToWidth = (scale: Scale): void => {
       return;
     }
     const chars = Array.from(tick.label);
-    while (chars.length && ctx.measureText(`${chars.join('')}…`).width > maxLabelWidth) {
-      chars.pop();
+    let low = 0;
+    let high = chars.length - 1;
+    while (low < high) {
+      const mid = Math.ceil((low + high) / 2);
+      if (ctx.measureText(`${chars.slice(0, mid).join('')}…`).width <= maxLabelWidth) {
+        low = mid;
+      } else {
+        high = mid - 1;
+      }
     }
-    tick.label = `${chars.join('').trimEnd()}…`;
+    tick.label = `${chars.slice(0, low).join('').trimEnd()}…`;
   });
   ctx.restore();
 };

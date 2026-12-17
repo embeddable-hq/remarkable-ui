@@ -189,6 +189,7 @@ describe('fitTickLabelsToWidth', () => {
     maxWidth: number,
     titleDisplay = false,
     fontSizes: number[] = [],
+    titleText: string | string[] = 'Title',
   ) =>
     ({
       maxWidth,
@@ -200,7 +201,12 @@ describe('fitTickLabelsToWidth', () => {
           padding: 0,
           setContext: ({ index }: { index: number }) => ({ font: { size: fontSizes[index] } }),
         },
-        title: { display: titleDisplay, font: { lineHeight: 1, size: 20 }, padding: 0 },
+        title: {
+          display: titleDisplay,
+          text: titleText,
+          font: { lineHeight: 1, size: 20 },
+          padding: 0,
+        },
         grid: { drawTicks: false, tickLength: 8 },
       },
       ctx: {
@@ -253,5 +259,25 @@ describe('fitTickLabelsToWidth', () => {
     const scale = makeScale(['Hi 😀😀😀😀😀'], 90);
     fitTickLabelsToWidth(scale);
     expect(scale.ticks[0]!.label).toBe('Hi 😀😀…');
+  });
+
+  it('leaves room for every line of a multi-line axis title', () => {
+    const scale = makeScale(['Automate parts'], 100, true, [], ['Track', 'and album']);
+    fitTickLabelsToWidth(scale);
+    expect(scale.ticks[0]!.label).toBe('Autom…');
+  });
+
+  it('finds the cut point with a logarithmic number of measurements', () => {
+    const scale = makeScale(['a'.repeat(10000)], 100);
+    const ctx = scale.ctx as unknown as { measureText: (text: string) => { width: number } };
+    const measureText = ctx.measureText.bind(ctx);
+    let calls = 0;
+    ctx.measureText = (text) => {
+      calls += 1;
+      return measureText(text);
+    };
+    fitTickLabelsToWidth(scale);
+    expect(scale.ticks[0]!.label).toBe(`${'a'.repeat(9)}…`);
+    expect(calls).toBeLessThan(20);
   });
 });
