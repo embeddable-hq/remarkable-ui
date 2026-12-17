@@ -184,13 +184,22 @@ describe('getBarChartOptions', () => {
 });
 
 describe('fitTickLabelsToWidth', () => {
-  const makeScale = (labels: unknown[], maxWidth: number, titleDisplay = false) =>
+  const makeScale = (
+    labels: unknown[],
+    maxWidth: number,
+    titleDisplay = false,
+    fontSizes: number[] = [],
+  ) =>
     ({
       maxWidth,
       ticks: labels.map((label) => ({ label })),
-      chart: { options: { font: {} } },
+      chart: { options: { font: { family: 'sans-serif', size: 12 } } },
+      getContext: (index: number) => ({ index }),
       options: {
-        ticks: { padding: 0, font: {} },
+        ticks: {
+          padding: 0,
+          setContext: ({ index }: { index: number }) => ({ font: { size: fontSizes[index] } }),
+        },
         title: { display: titleDisplay, font: { lineHeight: 1, size: 20 }, padding: 0 },
         grid: { drawTicks: false, tickLength: 8 },
       },
@@ -198,7 +207,9 @@ describe('fitTickLabelsToWidth', () => {
         save: () => {},
         restore: () => {},
         font: '',
-        measureText: (text: string) => ({ width: text.length * 10 }),
+        measureText(this: { font: string }, text: string) {
+          return { width: text.length * (/\b5px/.test(this.font) ? 5 : 10) };
+        },
       },
     }) as unknown as Parameters<typeof fitTickLabelsToWidth>[0];
 
@@ -229,5 +240,18 @@ describe('fitTickLabelsToWidth', () => {
   it('is set on the y axis of horizontal bar charts', () => {
     const options = getBarChartOptions({ horizontal: true });
     expect(options.scales?.y?.afterTickToLabelConversion).toBe(fitTickLabelsToWidth);
+  });
+
+  it('measures each label with its own tick font', () => {
+    const scale = makeScale(['Automate parts', 'Automate parts'], 100, false, [20, 5]);
+    fitTickLabelsToWidth(scale);
+    expect(scale.ticks[0]!.label).toBe('Automate…');
+    expect(scale.ticks[1]!.label).toBe('Automate parts');
+  });
+
+  it('does not split emoji or other astral characters', () => {
+    const scale = makeScale(['Hi 😀😀😀😀😀'], 90);
+    fitTickLabelsToWidth(scale);
+    expect(scale.ticks[0]!.label).toBe('Hi 😀😀…');
   });
 });

@@ -110,7 +110,10 @@ const getBarVerticalChartOptions = (
 
 export const fitTickLabelsToWidth = (scale: Scale): void => {
   const { ticks, title, grid } = scale.options as unknown as {
-    ticks: { padding: number; font: Partial<FontSpec> };
+    ticks: {
+      padding: number;
+      setContext: (context: object) => { font: Partial<FontSpec> };
+    };
     title: { display: boolean; font: Partial<FontSpec>; padding: number | TRBL };
     grid: { drawTicks: boolean; tickLength: number };
   };
@@ -119,19 +122,23 @@ export const fitTickLabelsToWidth = (scale: Scale): void => {
     ? toFont(title.font, scale.chart.options.font).lineHeight + toPadding(title.padding).height
     : 0;
   const maxLabelWidth = scale.maxWidth - tickMarkLength - titleWidth - ticks.padding * 2;
+  const scaleWithContext = scale as unknown as { getContext: (index: number) => object };
   const ctx = scale.ctx;
   ctx.save();
-  ctx.font = toFont(ticks.font, scale.chart.options.font).string;
-  for (const tick of scale.ticks) {
+  scale.ticks.forEach((tick, index) => {
+    ctx.font = toFont(
+      ticks.setContext(scaleWithContext.getContext(index)).font,
+      scale.chart.options.font,
+    ).string;
     if (typeof tick.label !== 'string' || ctx.measureText(tick.label).width <= maxLabelWidth) {
-      continue;
+      return;
     }
-    let label = tick.label;
-    while (label && ctx.measureText(`${label}…`).width > maxLabelWidth) {
-      label = label.slice(0, -1);
+    const chars = Array.from(tick.label);
+    while (chars.length && ctx.measureText(`${chars.join('')}…`).width > maxLabelWidth) {
+      chars.pop();
     }
-    tick.label = `${label.trimEnd()}…`;
-  }
+    tick.label = `${chars.join('').trimEnd()}…`;
+  });
   ctx.restore();
 };
 
