@@ -108,6 +108,22 @@ const getBarVerticalChartOptions = (
   };
 };
 
+const truncateToWidth = (ctx: CanvasRenderingContext2D, text: string, maxWidth: number) => {
+  if (ctx.measureText(text).width <= maxWidth) return text;
+  const chars = Array.from(text);
+  let low = 0;
+  let high = chars.length - 1;
+  while (low < high) {
+    const mid = Math.ceil((low + high) / 2);
+    if (ctx.measureText(`${chars.slice(0, mid).join('')}…`).width <= maxWidth) {
+      low = mid;
+    } else {
+      high = mid - 1;
+    }
+  }
+  return `${chars.slice(0, low).join('').trimEnd()}…`;
+};
+
 export const fitTickLabelsToWidth = (scale: Scale): void => {
   const { ticks, title, grid } = scale.options as unknown as {
     ticks: {
@@ -122,36 +138,23 @@ export const fitTickLabelsToWidth = (scale: Scale): void => {
     };
     grid: { drawTicks: boolean; tickLength: number };
   };
+  const scaleWithContext = scale as unknown as { getContext: (index: number) => object };
+  const fallbackFont = scale.chart.options.font;
   const tickMarkLength = grid.drawTicks ? grid.tickLength : 0;
+  const titleLines = Array.isArray(title.text) ? title.text.length : 1;
   const titleWidth = title.display
-    ? (Array.isArray(title.text) ? title.text.length : 1) *
-        toFont(title.font, scale.chart.options.font).lineHeight +
-      toPadding(title.padding).height
+    ? titleLines * toFont(title.font, fallbackFont).lineHeight + toPadding(title.padding).height
     : 0;
   const maxLabelWidth = scale.maxWidth - tickMarkLength - titleWidth - ticks.padding * 2;
-  const scaleWithContext = scale as unknown as { getContext: (index: number) => object };
   const ctx = scale.ctx;
   ctx.save();
   scale.ticks.forEach((tick, index) => {
+    if (typeof tick.label !== 'string') return;
     ctx.font = toFont(
       ticks.setContext(scaleWithContext.getContext(index)).font,
-      scale.chart.options.font,
+      fallbackFont,
     ).string;
-    if (typeof tick.label !== 'string' || ctx.measureText(tick.label).width <= maxLabelWidth) {
-      return;
-    }
-    const chars = Array.from(tick.label);
-    let low = 0;
-    let high = chars.length - 1;
-    while (low < high) {
-      const mid = Math.ceil((low + high) / 2);
-      if (ctx.measureText(`${chars.slice(0, mid).join('')}…`).width <= maxLabelWidth) {
-        low = mid;
-      } else {
-        high = mid - 1;
-      }
-    }
-    tick.label = `${chars.slice(0, low).join('').trimEnd()}…`;
+    tick.label = truncateToWidth(ctx, tick.label, maxLabelWidth);
   });
   ctx.restore();
 };
