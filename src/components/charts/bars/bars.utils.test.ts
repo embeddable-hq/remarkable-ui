@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { getBarChartData, getBarChartOptions } from './bars.utils';
+import { fitTickLabelsToWidth, getBarChartData, getBarChartOptions } from './bars.utils';
 
 describe('getBarChartData', () => {
   it('preserves labels and dataset data', () => {
@@ -180,5 +180,54 @@ describe('getBarChartOptions', () => {
 
       expect(options.maintainAspectRatio).toBe(false);
     });
+  });
+});
+
+describe('fitTickLabelsToWidth', () => {
+  const makeScale = (labels: unknown[], maxWidth: number, titleDisplay = false) =>
+    ({
+      maxWidth,
+      ticks: labels.map((label) => ({ label })),
+      chart: { options: { font: {} } },
+      options: {
+        ticks: { padding: 0, font: {} },
+        title: { display: titleDisplay, font: { lineHeight: 1, size: 20 }, padding: 0 },
+        grid: { drawTicks: false, tickLength: 8 },
+      },
+      ctx: {
+        save: () => {},
+        restore: () => {},
+        font: '',
+        measureText: (text: string) => ({ width: text.length * 10 }),
+      },
+    }) as unknown as Parameters<typeof fitTickLabelsToWidth>[0];
+
+  it('keeps labels that fit', () => {
+    const scale = makeScale(['Short'], 100);
+    fitTickLabelsToWidth(scale);
+    expect(scale.ticks[0]!.label).toBe('Short');
+  });
+
+  it('truncates labels wider than the axis with an ellipsis', () => {
+    const scale = makeScale(['Automate parts of my workflow'], 100);
+    fitTickLabelsToWidth(scale);
+    expect(scale.ticks[0]!.label).toBe('Automate…');
+  });
+
+  it('leaves room for the axis title', () => {
+    const scale = makeScale(['Automate parts'], 100, true);
+    fitTickLabelsToWidth(scale);
+    expect(scale.ticks[0]!.label).toBe('Automat…');
+  });
+
+  it('leaves multi-line labels unchanged', () => {
+    const scale = makeScale([['Automate parts', 'of my workflow']], 50);
+    fitTickLabelsToWidth(scale);
+    expect(scale.ticks[0]!.label).toEqual(['Automate parts', 'of my workflow']);
+  });
+
+  it('is set on the y axis of horizontal bar charts', () => {
+    const options = getBarChartOptions({ horizontal: true });
+    expect(options.scales?.y?.afterTickToLabelConversion).toBe(fitTickLabelsToWidth);
   });
 });
