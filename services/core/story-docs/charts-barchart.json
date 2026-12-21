@@ -602,6 +602,101 @@
             "\n  />\n);"
           ],
           "warning": "Incomplete snippet: `labels` could not be resolved statically."
+        },
+        "charts-barchart--horizontal-long-labels": {
+          "id": "charts-barchart--horizontal-long-labels",
+          "name": "Horizontal Long Labels",
+          "snippet": "const HorizontalLongLabels = () => (\n  <BarChart\n    data={{\n      labels: [\n        'Something else',\n        'Automate repetitive parts of my workflow',\n        'Start designing AI tools myself',\n        'Understand AI limits, risks, and ethics',\n        'Know when to use AI, and when to trust it',\n        'Use AI for analysis and decision-making',\n      ],\n      datasets: [{ label: 'Share', data: [50, 50, 0, 0, 0, 0] }],\n    }}\n    showValueLabels\n    showLegend={false}\n    showTooltips\n    horizontal\n    showLogarithmicScale={false}\n    xAxisLabel={undefined}\n    yAxisLabel={undefined}\n    reverseXAxis={false}\n    reverseYAxis={false}\n    stacked={false}\n  />\n);",
+          "template": [
+            "const HorizontalLongLabels = () => (\n  <BarChart",
+            {
+              "kind": "attr",
+              "arg": "data",
+              "text": "\n    data={{\n      labels: [\n        'Something else',\n        'Automate repetitive parts of my workflow',\n        'Start designing AI tools myself',\n        'Understand AI limits, risks, and ethics',\n        'Know when to use AI, and when to trust it',\n        'Use AI for analysis and decision-making',\n      ],\n      datasets: [{ label: 'Share', data: [50, 50, 0, 0, 0, 0] }],\n    }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "showValueLabels",
+              "text": "\n    showValueLabels",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "showLegend",
+              "text": "\n    showLegend={false}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "showTooltips",
+              "text": "\n    showTooltips",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "horizontal",
+              "text": "\n    horizontal",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "showLogarithmicScale",
+              "text": "\n    showLogarithmicScale={false}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "xAxisLabel",
+              "text": "\n    xAxisLabel={undefined}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "yAxisLabel",
+              "text": "\n    yAxisLabel={undefined}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "reverseXAxis",
+              "text": "\n    reverseXAxis={false}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "reverseYAxis",
+              "text": "\n    reverseYAxis={false}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "stacked",
+              "text": "\n    stacked={false}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "data",
+                "showValueLabels",
+                "showLegend",
+                "showTooltips",
+                "horizontal",
+                "showLogarithmicScale",
+                "xAxisLabel",
+                "yAxisLabel",
+                "reverseXAxis",
+                "reverseYAxis",
+                "stacked"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
         }
       }
     }

@@ -620,7 +620,7 @@
 <header>
   <div class="wrap">
     <h1>Manifest Debugger</h1>
-    <div class="summary"><a class="filter-pill all" data-k="all" href="#filter-all">All</a><a class="filter-pill err" data-k="errors" href="#filter-errors">4/40 API errors</a><a class="filter-pill info" data-k="infos" href="#filter-infos">39/40 infos</a><a class="filter-pill" data-k="no-api" href="#filter-no-api">1/40 without API description</a><span class="filter-pill ok" aria-disabled="true">159 stories ok</span><a class="filter-pill info" data-k="story-warnings" href="#filter-story-warnings">8/159 incomplete snippets</a></div>
+    <div class="summary"><a class="filter-pill all" data-k="all" href="#filter-all">All</a><a class="filter-pill err" data-k="errors" href="#filter-errors">4/40 API errors</a><a class="filter-pill info" data-k="infos" href="#filter-infos">39/40 infos</a><a class="filter-pill" data-k="no-api" href="#filter-no-api">1/40 without API description</a><span class="filter-pill ok" aria-disabled="true">160 stories ok</span><a class="filter-pill info" data-k="story-warnings" href="#filter-story-warnings">8/160 incomplete snippets</a></div>
   </div>
 </header>
 <main>
@@ -747,7 +747,7 @@ import { IconBoltFilled } from '@tabler/icons-react';</code></pre>
       <div class="badges">
         <label for="c-1-charts-barchart-props" class="badge ok as-toggle">18 prop types</label>
         <label for="c-1-charts-barchart-info" class="badge info as-toggle">1 info</label>
-        <label for="c-1-charts-barchart-stories" class="badge ok as-toggle">6 stories · 6 incomplete</label>
+        <label for="c-1-charts-barchart-stories" class="badge ok as-toggle">7 stories · 6 incomplete</label>
         
         
       </div>
@@ -1053,6 +1053,40 @@ yAxisRangeMin?: number</code></pre>
   /&gt;
 );</code></pre>
               <div class="snippet-warning">Incomplete snippet: `labels` could not be resolved statically.</div>
+            </div>
+            <div class="note ok">
+              <div class="row">
+                <span class="ex-name">Horizontal Long Labels</span>
+                <span class="badge ok">story ok</span>
+              </div>
+              
+              
+              <pre><code>const HorizontalLongLabels = () =&gt; (
+  &lt;BarChart
+    data={{
+      labels: [
+        &#39;Something else&#39;,
+        &#39;Automate repetitive parts of my workflow&#39;,
+        &#39;Start designing AI tools myself&#39;,
+        &#39;Understand AI limits, risks, and ethics&#39;,
+        &#39;Know when to use AI, and when to trust it&#39;,
+        &#39;Use AI for analysis and decision-making&#39;,
+      ],
+      datasets: [{ label: &#39;Share&#39;, data: [50, 50, 0, 0, 0, 0] }],
+    }}
+    showValueLabels
+    showLegend={false}
+    showTooltips
+    horizontal
+    showLogarithmicScale={false}
+    xAxisLabel={undefined}
+    yAxisLabel={undefined}
+    reverseXAxis={false}
+    reverseYAxis={false}
+    stacked={false}
+  /&gt;
+);</code></pre>
+              
             </div>
         </div>
     
