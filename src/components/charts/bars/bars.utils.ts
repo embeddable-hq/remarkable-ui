@@ -12,6 +12,7 @@ import {
   getChartjsAxisOptionsScalesTicksDefault,
   getChartjsAxisOptionsScalesTicksMuted,
 } from '../chartjs.cartesian.constants';
+import { fitTickLabelsToWidth } from '../chartjs.cartesian.utils';
 
 export const getBarChartData = (data: ChartData<'bar'>): ChartData<'bar'> => {
   const chartColors = getChartColors();
@@ -155,6 +156,7 @@ const getBarHorizontalChartOptions = (
         },
         ticks: getChartjsAxisOptionsScalesTicksDefault(),
         reverse: config.reverseYAxis,
+        afterTickToLabelConversion: fitTickLabelsToWidth,
       },
     },
   };

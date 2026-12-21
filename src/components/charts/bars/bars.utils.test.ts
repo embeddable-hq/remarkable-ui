@@ -1,5 +1,6 @@
 import { describe, expect, it } from 'vitest';
 import { getBarChartData, getBarChartOptions } from './bars.utils';
+import { fitTickLabelsToWidth } from '../chartjs.cartesian.utils';
 
 describe('getBarChartData', () => {
   it('preserves labels and dataset data', () => {
@@ -180,5 +181,10 @@ describe('getBarChartOptions', () => {
 
       expect(options.maintainAspectRatio).toBe(false);
     });
+  });
+
+  it('fits the y axis labels of horizontal bar charts to the axis width', () => {
+    const options = getBarChartOptions({ horizontal: true });
+    expect(options.scales?.y?.afterTickToLabelConversion).toBe(fitTickLabelsToWidth);
   });
 });
