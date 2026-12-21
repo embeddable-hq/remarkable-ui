@@ -6,7 +6,11 @@ import { mergician } from 'mergician';
 import ChartDataLabels from 'chartjs-plugin-datalabels';
 import { buildChartjsOnClick } from '../chartjs.utils';
 import { useChartFontsReady } from '../../../hooks/useChartFontsReady.hook';
-import { getSankeyChartData, getSankeyChartOptions } from './sankey.utils';
+import {
+  getSankeyChartData,
+  getSankeyChartOptions,
+  withSankeyDatalabelLayout,
+} from './sankey.utils';
 import { BaseSankeyChartProps } from './sankey.types';
 import styles from '../charts.module.css';
 
@@ -30,7 +34,9 @@ export const SankeyChart: FC<SankeyChartProps> = ({
         ref={chartRef}
         type="sankey"
         data={getSankeyChartData(data)}
-        options={mergician(getSankeyChartOptions({ showTooltips, showValueLabels }), options)}
+        options={withSankeyDatalabelLayout(
+          mergician(getSankeyChartOptions({ showTooltips, showValueLabels }), options),
+        )}
         onClick={buildChartjsOnClick(chartRef, onClick)}
       />
     </div>

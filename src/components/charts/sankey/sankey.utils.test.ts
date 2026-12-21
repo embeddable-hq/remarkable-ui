@@ -1,15 +1,14 @@
-import { describe, expect, it } from 'vitest';
+import { describe, expect, it, vi } from 'vitest';
 import type { SankeyScriptableContext } from 'chartjs-chart-sankey';
-import type { TooltipItem } from 'chart.js';
+import type { ChartOptions, TooltipItem } from 'chart.js';
 import type { Context } from 'chartjs-plugin-datalabels';
 import {
   getSankeyChartData,
   getSankeyChartOptions,
-  getSankeyDatalabelAlign,
-  getSankeyDatalabelDisplay,
-  getSankeyDatalabelOffset,
+  getSankeyDatalabelVector,
   getSankeyNodeColors,
   getSankeyTooltipLabelColor,
+  withSankeyDatalabelLayout,
 } from './sankey.utils';
 import { sankeyDataMock } from './sankey.mock';
 
@@ -56,6 +55,20 @@ describe('getSankeyChartData', () => {
     expect(dataset.colorTo).toBe('blue');
   });
 
+  it('colors nodes of a dataset with custom parsing keys', () => {
+    const parsing = { from: 'source', to: 'target', flow: 'value' };
+    const data = { datasets: [{ data: [{ source: 'A', target: 'B', value: 1 }], parsing }] };
+    const colors = getSankeyNodeColors(data.datasets[0]!.data as never, parsing);
+    const dataset = getSankeyChartData(data as never).datasets[0]!;
+    const ctx = { raw: data.datasets[0]!.data[0] } as unknown as SankeyScriptableContext;
+
+    expect([...colors.keys()]).toEqual(['A', 'B']);
+    expect((dataset.colorFrom as (c: SankeyScriptableContext) => string)(ctx)).toBe(
+      colors.get('A'),
+    );
+    expect((dataset.colorTo as (c: SankeyScriptableContext) => string)(ctx)).toBe(colors.get('B'));
+  });
+
   it('returns no datasets when none are given', () => {
     expect(getSankeyChartData({ datasets: [] }).datasets).toEqual([]);
   });
@@ -67,65 +80,121 @@ describe('getSankeyChartOptions', () => {
 
     expect(options.plugins?.tooltip?.enabled).toBe(false);
     expect(options.plugins?.legend?.display).toBe(false);
-    expect(options.plugins?.datalabels?.display).toBeTypeOf('function');
+    expect(options.plugins?.datalabels?.display).toBe('auto');
   });
 
   it('hides the value labels by default', () => {
     expect(getSankeyChartOptions({}).plugins?.datalabels?.display).toBe(false);
   });
 
-  it('formats the flow value of a label', () => {
+  it('formats the parsed flow value of a label', () => {
     const formatter = getSankeyChartOptions({}).plugins?.datalabels?.formatter as (
       value: unknown,
+      context: Context,
     ) => string;
+    const context = {
+      datasetIndex: 0,
+      dataIndex: 0,
+      chart: { getDatasetMeta: () => ({ data: [{ flow: 1234 }] }) },
+    } as unknown as Context;
 
-    expect(formatter({ from: 'A', to: 'B', flow: 1234 })).toBe((1234).toLocaleString());
+    expect(formatter({ source: 'A', target: 'B', value: 1234 }, context)).toBe(
+      (1234).toLocaleString(),
+    );
   });
 });
 
-describe('sankey datalabel position', () => {
-  const context = {
-    datasetIndex: 0,
-    dataIndex: 0,
-    chart: {
-      getDatasetMeta: () => ({
-        data: [
-          {
-            options: { orientation: 'horizontal' },
-            getProps: () => ({ x: 10, y: 20, width: 100, height: 16 }),
-            getCenterPoint: () => ({ x: 40, y: 60 }),
-          },
-        ],
-      }),
+describe('getSankeyDatalabelVector', () => {
+  const placeLabelCenter = (
+    { vx, vy, offset }: { vx: number; vy: number; offset: number },
+    halfWidth: number,
+    halfHeight: number,
+  ) => {
+    const scale = 1 / Math.max(Math.abs(vx), Math.abs(vy));
+    return [halfWidth * vx * scale + offset * vx, halfHeight * vy * scale + offset * vy];
+  };
+
+  it.each([
+    [90, 30, 20, 8],
+    [90, -120, 20, 8],
+    [-40, 5, 30, 10],
+    [5, 200, 25, 9],
+    [0, 0, 20, 8],
+    [10, 0, 10, 10],
+  ])(
+    'puts the label centre at (%d, %d) for a %d x %d half size',
+    (dx, dy, halfWidth, halfHeight) => {
+      const vector = getSankeyDatalabelVector(dx, dy, halfWidth, halfHeight);
+      const [x, y] = placeLabelCenter(vector, halfWidth, halfHeight);
+
+      expect(Math.hypot(vector.vx, vector.vy)).toBeCloseTo(1);
+      expect(x).toBeCloseTo(dx);
+      expect(y).toBeCloseTo(dy);
     },
-  } as unknown as Context;
+  );
+});
 
-  it('shows the label only when the flow is as thick as the label', () => {
-    expect(getSankeyDatalabelDisplay(16)(context)).toBe('auto');
-    expect(getSankeyDatalabelDisplay(17)(context)).toBe(false);
-  });
-
-  it('uses the flow width as the thickness of a vertical sankey', () => {
-    const vertical = {
-      ...context,
+describe('withSankeyDatalabelLayout', () => {
+  const getContext = (height: number, orientation = 'horizontal') =>
+    ({
+      datasetIndex: 0,
+      dataIndex: 0,
+      dataset: { data: [{ from: 'A', to: 'B', flow: 5 }] },
       chart: {
+        ctx: { save: vi.fn(), restore: vi.fn(), measureText: () => ({ width: 30 }) },
         getDatasetMeta: () => ({
           data: [
             {
-              options: { orientation: 'vertical' },
-              getProps: () => ({ width: 10, height: 100 }),
+              options: { orientation },
+              getProps: (props: string[]) =>
+                props.includes('x') ? { x: 0, y: 0 } : { width: 0, height },
+              getCenterPoint: () => ({ x: 100, y: 40 }),
             },
           ],
         }),
       },
-    } as unknown as Context;
+    }) as unknown as Context;
 
-    expect(getSankeyDatalabelDisplay(16)(vertical)).toBe(false);
+  const options: Partial<ChartOptions<'sankey'>> = {
+    plugins: {
+      datalabels: {
+        display: 'auto',
+        padding: 4,
+        font: { size: 10, lineHeight: 1 },
+        formatter: () => '5',
+      },
+    },
+  };
+  const datalabels = withSankeyDatalabelLayout(options).plugins!.datalabels!;
+  const resolveOption = <T>(option: unknown, context: Context) =>
+    (option as (context: Context) => T)(context);
+
+  it('keeps hidden labels hidden', () => {
+    const options = { plugins: { datalabels: { display: false } } };
+
+    expect(withSankeyDatalabelLayout(options)).toBe(options);
   });
 
-  it('moves the label from the flow start to the flow center', () => {
-    expect(getSankeyDatalabelOffset(context)).toBe(50);
-    expect(getSankeyDatalabelAlign(context)).toBeCloseTo((Math.atan2(40, 30) * 180) / Math.PI);
+  it('shows the label only when the flow is as thick as the label', () => {
+    expect(resolveOption(datalabels.display, getContext(18))).toBe('auto');
+    expect(resolveOption(datalabels.display, getContext(17))).toBe(false);
+  });
+
+  it('centres the label on the flow', () => {
+    const context = getContext(18);
+    const align = resolveOption<number>(datalabels.align, context);
+    const offset = resolveOption<number>(datalabels.offset, context);
+    const vx = Math.cos((align * Math.PI) / 180);
+    const vy = Math.sin((align * Math.PI) / 180);
+    const scale = 1 / Math.max(Math.abs(vx), Math.abs(vy));
+
+    expect(datalabels.anchor).toBe('start');
+    expect(19 * vx * scale + offset * vx).toBeCloseTo(100);
+    expect(9 * vy * scale + offset * vy).toBeCloseTo(40);
+  });
+
+  it('uses the flow width as the thickness of a vertical sankey', () => {
+    expect(resolveOption(datalabels.display, getContext(100, 'vertical'))).toBe(false);
   });
 });
 
