@@ -6,15 +6,13 @@ import { mergician } from 'mergician';
 import ChartDataLabels from 'chartjs-plugin-datalabels';
 import { buildChartjsOnClick } from '../chartjs.utils';
 import { useChartFontsReady } from '../../../hooks/useChartFontsReady.hook';
-import {
-  getSankeyChartData,
-  getSankeyChartOptions,
-  getSankeyDatalabelLayoutOptions,
-} from './SankeyChart.utils';
-import { SankeyChartProps } from './SankeyChart.types';
+import { getSankeyChartData, getSankeyChartOptions } from './sankey.utils';
+import { BaseSankeyChartProps } from './sankey.types';
 import styles from '../charts.module.css';
 
 ChartJS.register(SankeyController, Flow, NodeElement, LinearScale, Tooltip, ChartDataLabels);
+
+export type SankeyChartProps = BaseSankeyChartProps;
 
 export const SankeyChart: FC<SankeyChartProps> = ({
   data,
@@ -25,14 +23,12 @@ export const SankeyChart: FC<SankeyChartProps> = ({
 }) => {
   const chartRef = useRef(null);
   useChartFontsReady(chartRef);
-  const sankeyOptions = getSankeyDatalabelLayoutOptions(
-    mergician(
-      getSankeyChartOptions({
-        showTooltips,
-        showValueLabels,
-      }),
-      options,
-    ),
+  const sankeyOptions = mergician(
+    getSankeyChartOptions({
+      showTooltips,
+      showValueLabels,
+    }),
+    options,
   );
 
   return (
