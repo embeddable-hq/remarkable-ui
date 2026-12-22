@@ -10,7 +10,7 @@ export default defineConfig({
   },
   format: ['esm'], // ESM-only
   dts: {
-    banner: "import 'chartjs-chart-funnel';",
+    banner: "import 'chartjs-chart-funnel';\nimport 'chartjs-chart-sankey';",
   },
   sourcemap: true,
   clean: true,
@@ -25,6 +25,7 @@ export default defineConfig({
     '@tabler/icons-react',
     'chart.js',
     'chartjs-chart-funnel',
+    'chartjs-chart-sankey',
     'chartjs-plugin-annotation',
     'chartjs-plugin-datalabels',
     'clsx',
