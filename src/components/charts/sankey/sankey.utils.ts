@@ -1,10 +1,14 @@
-import { ChartData, ChartDataset, ChartOptions, TooltipItem } from 'chart.js';
+import { ChartData, ChartDataset, ChartOptions, FontSpec, Plugin, TooltipItem } from 'chart.js';
 import { Flow, NodeElement } from 'chartjs-chart-sankey';
-import type { SankeyParsingOptions, SankeyScriptableContext } from 'chartjs-chart-sankey';
+import type {
+  SankeyNode,
+  SankeyParsingOptions,
+  SankeyScriptableContext,
+} from 'chartjs-chart-sankey';
 import { mergician } from 'mergician';
 import { getChartColors } from '../charts.constants';
 import { getChartjsOptions } from '../chartjs.constants';
-import { getStyle, getStyleNumber } from '../../../styles/styles.utils';
+import { getChartjsAxisOptionsScalesTicksDefault } from '../chartjs.cartesian.constants';
 import { SankeyChartConfigurationProps } from './sankey.types';
 import {
   getSankeyDatalabelAlign,
@@ -12,6 +16,7 @@ import {
   getSankeyDatalabelFormatter,
   getSankeyDatalabelOffset,
 } from './sankey.datalabels.utils';
+import { sankeyFlowStylePlugin } from './sankey.flows.utils';
 
 const getSankeyParsingKeys = (...scopes: (Partial<SankeyParsingOptions> | undefined)[]) => ({
   from: scopes.find((parsing) => parsing?.from)?.from ?? 'from',
@@ -62,6 +67,12 @@ export const getSankeyChartData = (data: ChartData<'sankey'>): ChartData<'sankey
     }) ?? [],
 });
 
+const getSankeyNodeLabelPosition = (node: SankeyNode) => {
+  if (node.from.length === 0) return 'left';
+  if (node.to.length === 0) return 'right';
+  return 'auto';
+};
+
 const getSankeyFlowColor = ({ options }: Flow) =>
   options.flowColor ?? (options.colorMode === 'to' ? options.colorTo : options.colorFrom);
 
@@ -75,20 +86,21 @@ const getSankeyTooltipLabelColor = ({ element }: TooltipItem<'sankey'>) => {
   return color === undefined ? undefined : { backgroundColor: color, borderColor: color };
 };
 
+export const getSankeyChartPlugins = (): Plugin<'sankey'>[] => [sankeyFlowStylePlugin];
+
 export const getSankeyChartOptions = (
   config: SankeyChartConfigurationProps,
 ): Partial<ChartOptions<'sankey'>> => {
+  const ticks = getChartjsAxisOptionsScalesTicksDefault();
   const sankeyChartOptions: Partial<ChartOptions<'sankey'>> = {
     datasets: {
       sankey: {
         borderWidth: 0,
+        alpha: 0.6,
         nodeLabels: {
-          color: getStyle('--em-chart-label-color', '#212129'),
-          font: {
-            family: getStyle('--em-chart-label-font-family', 'sans-serif'),
-            size: getStyleNumber('--em-chart-label-font-size', '0.75rem'),
-            weight: getStyleNumber('--em-chart-label-font-weight', '500'),
-          },
+          color: ticks.color as string,
+          font: ticks.font as Partial<FontSpec>,
+          position: getSankeyNodeLabelPosition,
         },
       },
     },

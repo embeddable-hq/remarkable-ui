@@ -41,12 +41,15 @@ describe('getSankeyDatalabelFormatter', () => {
 
 describe('getSankeyDatalabelVector', () => {
   const placeLabelCenter = (
-    { vx, vy, offset }: { vx: number; vy: number; offset: number },
+    { directionX, directionY, offset }: { directionX: number; directionY: number; offset: number },
     halfWidth: number,
     halfHeight: number,
   ) => {
-    const scale = 1 / Math.max(Math.abs(vx), Math.abs(vy));
-    return [halfWidth * vx * scale + offset * vx, halfHeight * vy * scale + offset * vy];
+    const scale = 1 / Math.max(Math.abs(directionX), Math.abs(directionY));
+    return [
+      halfWidth * directionX * scale + offset * directionX,
+      halfHeight * directionY * scale + offset * directionY,
+    ];
   };
 
   it.each([
@@ -58,13 +61,13 @@ describe('getSankeyDatalabelVector', () => {
     [10, 0, 10, 10],
   ])(
     'puts the label centre at (%d, %d) for a %d x %d half size',
-    (dx, dy, halfWidth, halfHeight) => {
-      const vector = getSankeyDatalabelVector(dx, dy, halfWidth, halfHeight);
+    (distanceX, distanceY, halfWidth, halfHeight) => {
+      const vector = getSankeyDatalabelVector(distanceX, distanceY, halfWidth, halfHeight);
       const [x, y] = placeLabelCenter(vector, halfWidth, halfHeight);
 
-      expect(Math.hypot(vector.vx, vector.vy)).toBeCloseTo(1);
-      expect(x).toBeCloseTo(dx);
-      expect(y).toBeCloseTo(dy);
+      expect(Math.hypot(vector.directionX, vector.directionY)).toBeCloseTo(1);
+      expect(x).toBeCloseTo(distanceX);
+      expect(y).toBeCloseTo(distanceY);
     },
   );
 });
@@ -136,16 +139,16 @@ describe('sankey datalabel position and display', () => {
     const { ctx, context } = getContext(options);
     const align = getSankeyDatalabelAlign(context);
     const offset = getSankeyDatalabelOffset(context);
-    const vx = Math.cos((align * Math.PI) / 180);
-    const vy = Math.sin((align * Math.PI) / 180);
-    const scale = 1 / Math.max(Math.abs(vx), Math.abs(vy));
+    const directionX = Math.cos((align * Math.PI) / 180);
+    const directionY = Math.sin((align * Math.PI) / 180);
+    const scale = 1 / Math.max(Math.abs(directionX), Math.abs(directionY));
     const halfWidth = (30 + 12) / 2;
     const halfHeight = (10 + 12) / 2;
 
     expect(ctx.measureText).toHaveBeenCalledWith('ABC');
     expect(ctx.font).toContain('10px Consumer');
-    expect(halfWidth * vx * scale + offset * vx).toBeCloseTo(100);
-    expect(halfHeight * vy * scale + offset * vy).toBeCloseTo(40);
+    expect(halfWidth * directionX * scale + offset * directionX).toBeCloseTo(100);
+    expect(halfHeight * directionY * scale + offset * directionY).toBeCloseTo(40);
   });
 
   it('measures array and multiline formatters line by line', () => {
@@ -238,14 +241,16 @@ describe('sankey datalabel position and display', () => {
     const offset = getSankeyDatalabelOffset(context);
     const radians = (rotation * Math.PI) / 180;
     const [w, h] = [30 + 12, 10 + 12];
-    const vx = Math.cos(align);
-    const vy = Math.sin(align);
-    const scale = 1 / Math.max(Math.abs(vx), Math.abs(vy));
-    const dx = Math.abs((w / 2) * Math.cos(radians)) + Math.abs((h / 2) * Math.sin(radians));
-    const dy = Math.abs((w / 2) * Math.sin(radians)) + Math.abs((h / 2) * Math.cos(radians));
+    const directionX = Math.cos(align);
+    const directionY = Math.sin(align);
+    const scale = 1 / Math.max(Math.abs(directionX), Math.abs(directionY));
+    const rotatedHalfWidth =
+      Math.abs((w / 2) * Math.cos(radians)) + Math.abs((h / 2) * Math.sin(radians));
+    const rotatedHalfHeight =
+      Math.abs((w / 2) * Math.sin(radians)) + Math.abs((h / 2) * Math.cos(radians));
 
-    expect(dx * vx * scale + offset * vx).toBeCloseTo(100);
-    expect(dy * vy * scale + offset * vy).toBeCloseTo(40);
+    expect(rotatedHalfWidth * directionX * scale + offset * directionX).toBeCloseTo(100);
+    expect(rotatedHalfHeight * directionY * scale + offset * directionY).toBeCloseTo(40);
   });
 
   it('fits the largest named label', () => {

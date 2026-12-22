@@ -1,7 +1,8 @@
 import { describe, expect, it } from 'vitest';
-import type { SankeyScriptableContext } from 'chartjs-chart-sankey';
+import type { SankeyNode, SankeyScriptableContext } from 'chartjs-chart-sankey';
 import type { ChartData, ChartOptions, TooltipItem, TooltipModel } from 'chart.js';
 import { getChartColors } from '../charts.constants';
+import { getChartjsAxisOptionsScalesTicksDefault } from '../chartjs.cartesian.constants';
 import { Flow, NodeElement } from 'chartjs-chart-sankey';
 import { mergician } from 'mergician';
 import { getSankeyChartData, getSankeyChartOptions } from './sankey.utils';
@@ -126,6 +127,25 @@ describe('getSankeyChartOptions', () => {
     expect(options.plugins?.tooltip?.enabled).toBe(false);
     expect(options.plugins?.legend?.display).toBe(false);
     expect(options.plugins?.datalabels?.display).toBe(getSankeyDatalabelDisplay);
+  });
+
+  it('styles flows and node labels like the other charts', () => {
+    const sankey = getSankeyChartOptions({}).datasets!.sankey!;
+    const position = sankey.nodeLabels!.position as (node: SankeyNode) => string;
+    const node = (from: number, to: number) =>
+      ({ from: Array(from).fill({}), to: Array(to).fill({}) }) as unknown as SankeyNode;
+
+    expect(sankey).toMatchObject({ alpha: 0.6 });
+    expect(sankey.colorMode).toBeUndefined();
+    expect(sankey.nodeLabels).toMatchObject({
+      color: getChartjsAxisOptionsScalesTicksDefault().color,
+      font: getChartjsAxisOptionsScalesTicksDefault().font,
+    });
+    expect([position(node(0, 1)), position(node(1, 1)), position(node(1, 0))]).toEqual([
+      'left',
+      'auto',
+      'right',
+    ]);
   });
 
   it('hides the value labels by default', () => {

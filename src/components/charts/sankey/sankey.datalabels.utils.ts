@@ -70,22 +70,42 @@ const getDatalabelHalfSize = (labels: ResolvedDatalabel[], context: Context) => 
   };
 };
 
+/**
+ * chartjs-plugin-datalabels (coordinates() in v2.2.0) moves a label with anchor 'start' from the
+ * flow start by:
+ *   x = directionX * (halfWidth / scale + offset)
+ *   y = directionY * (halfHeight / scale + offset)
+ * where direction is the unit vector from `align` and scale = max(|directionX|, |directionY|).
+ * The plugin pushes the label box past the offset, so it does not center the label by itself.
+ * This solves those two equations for the direction and offset that put the label center at
+ * (distanceX, distanceY), the flow center. The scale changes with the dominant axis, so there are
+ * two cases: mostly horizontal (|slope| <= 1) and mostly vertical.
+ * Recheck this when chartjs-plugin-datalabels changes coordinates().
+ */
 export const getSankeyDatalabelVector = (
-  dx: number,
-  dy: number,
+  distanceX: number,
+  distanceY: number,
   halfWidth: number,
   halfHeight: number,
 ) => {
-  const sx = dx < 0 ? -1 : 1;
-  const r = dy / (dx + sx * (halfHeight - halfWidth));
-  if (Number.isFinite(r) && Math.abs(r) <= 1) {
-    const vx = sx / Math.hypot(1, r);
-    return { vx, vy: r * vx, offset: (dx - sx * halfWidth) / vx };
+  const signX = distanceX < 0 ? -1 : 1;
+  const slope = distanceY / (distanceX + signX * (halfHeight - halfWidth));
+  if (Number.isFinite(slope) && Math.abs(slope) <= 1) {
+    const directionX = signX / Math.hypot(1, slope);
+    return {
+      directionX,
+      directionY: slope * directionX,
+      offset: (distanceX - signX * halfWidth) / directionX,
+    };
   }
-  const sy = dy < 0 ? -1 : 1;
-  const q = dx / (dy + sy * (halfWidth - halfHeight));
-  const vy = sy / Math.hypot(1, q);
-  return { vx: q * vy, vy, offset: (dy - sy * halfHeight) / vy };
+  const signY = distanceY < 0 ? -1 : 1;
+  const inverseSlope = distanceX / (distanceY + signY * (halfWidth - halfHeight));
+  const directionY = signY / Math.hypot(1, inverseSlope);
+  return {
+    directionX: inverseSlope * directionY,
+    directionY,
+    offset: (distanceY - signY * halfHeight) / directionY,
+  };
 };
 
 const datalabelLayouts = new WeakMap<
@@ -126,8 +146,8 @@ export const getSankeyDatalabelDisplay = (context: Context) =>
   getDatalabelLayout(context)?.fits ? 'auto' : false;
 
 export const getSankeyDatalabelAlign = (context: Context) => {
-  const { vx = 1, vy = 0 } = getDatalabelLayout(context) ?? {};
-  return (Math.atan2(vy, vx) * 180) / Math.PI;
+  const { directionX = 1, directionY = 0 } = getDatalabelLayout(context) ?? {};
+  return (Math.atan2(directionY, directionX) * 180) / Math.PI;
 };
 
 export const getSankeyDatalabelOffset = (context: Context) =>
