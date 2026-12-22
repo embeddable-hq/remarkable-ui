@@ -8,11 +8,27 @@ import {
   getSankeyDatalabelVector,
   getSankeyNodeColors,
   getSankeyTooltipLabelColor,
-  withSankeyDatalabelLayout,
-} from './sankey.utils';
-import { sankeyDataMock } from './sankey.mock';
+  getSankeyDatalabelLayoutOptions,
+} from './SankeyChart.utils';
 
-const rows = sankeyDataMock.datasets[0]!.data;
+const MOCK_DATA = {
+  datasets: [
+    {
+      data: [
+        { from: 'Organic', to: 'Sign up', flow: 40 },
+        { from: 'Paid', to: 'Sign up', flow: 25 },
+        { from: 'Referral', to: 'Sign up', flow: 15 },
+        { from: 'Organic', to: 'Bounce', flow: 30 },
+        { from: 'Paid', to: 'Bounce', flow: 20 },
+        { from: 'Sign up', to: 'Trial', flow: 50 },
+        { from: 'Sign up', to: 'Churn', flow: 30 },
+        { from: 'Trial', to: 'Paid plan', flow: 20 },
+      ],
+    },
+  ],
+};
+
+const rows = MOCK_DATA.datasets[0]!.data;
 
 describe('getSankeyNodeColors', () => {
   it('assigns one color per unique node', () => {
@@ -34,7 +50,7 @@ describe('getSankeyNodeColors', () => {
 describe('getSankeyChartData', () => {
   it('keeps the flows and colors each flow from its nodes', () => {
     const colors = getSankeyNodeColors(rows);
-    const dataset = getSankeyChartData(sankeyDataMock).datasets[0]!;
+    const dataset = getSankeyChartData(MOCK_DATA).datasets[0]!;
     const ctx = { raw: rows[0] } as SankeyScriptableContext;
 
     expect(dataset.data).toEqual(rows);
@@ -134,7 +150,7 @@ describe('getSankeyDatalabelVector', () => {
   );
 });
 
-describe('withSankeyDatalabelLayout', () => {
+describe('getSankeyDatalabelLayoutOptions', () => {
   const getContext = (height: number, orientation = 'horizontal') =>
     ({
       datasetIndex: 0,
@@ -165,14 +181,14 @@ describe('withSankeyDatalabelLayout', () => {
       },
     },
   };
-  const datalabels = withSankeyDatalabelLayout(options).plugins!.datalabels!;
+  const datalabels = getSankeyDatalabelLayoutOptions(options).plugins!.datalabels!;
   const resolveOption = <T>(option: unknown, context: Context) =>
     (option as (context: Context) => T)(context);
 
   it('keeps hidden labels hidden', () => {
     const options = { plugins: { datalabels: { display: false } } };
 
-    expect(withSankeyDatalabelLayout(options)).toBe(options);
+    expect(getSankeyDatalabelLayoutOptions(options)).toBe(options);
   });
 
   it('shows the label only when the flow is as thick as the label', () => {

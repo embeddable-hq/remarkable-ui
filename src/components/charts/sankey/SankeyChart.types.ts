@@ -7,7 +7,7 @@ export type SankeyChartConfigurationProps = {
   showValueLabels?: boolean;
 };
 
-export type BaseSankeyChartProps = {
+export type SankeyChartProps = {
   data: ChartData<'sankey'>;
   options?: Partial<ChartOptions<'sankey'>>;
   onClick?: (args: ChartClickArgs) => void;

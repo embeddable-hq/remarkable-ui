@@ -9,14 +9,12 @@ import { useChartFontsReady } from '../../../hooks/useChartFontsReady.hook';
 import {
   getSankeyChartData,
   getSankeyChartOptions,
-  withSankeyDatalabelLayout,
-} from './sankey.utils';
-import { BaseSankeyChartProps } from './sankey.types';
+  getSankeyDatalabelLayoutOptions,
+} from './SankeyChart.utils';
+import { SankeyChartProps } from './SankeyChart.types';
 import styles from '../charts.module.css';
 
 ChartJS.register(SankeyController, Flow, NodeElement, LinearScale, Tooltip, ChartDataLabels);
-
-export type SankeyChartProps = BaseSankeyChartProps;
 
 export const SankeyChart: FC<SankeyChartProps> = ({
   data,
@@ -27,6 +25,15 @@ export const SankeyChart: FC<SankeyChartProps> = ({
 }) => {
   const chartRef = useRef(null);
   useChartFontsReady(chartRef);
+  const sankeyOptions = getSankeyDatalabelLayoutOptions(
+    mergician(
+      getSankeyChartOptions({
+        showTooltips,
+        showValueLabels,
+      }),
+      options,
+    ),
+  );
 
   return (
     <div className={styles.chartContainer}>
@@ -34,9 +41,7 @@ export const SankeyChart: FC<SankeyChartProps> = ({
         ref={chartRef}
         type="sankey"
         data={getSankeyChartData(data)}
-        options={withSankeyDatalabelLayout(
-          mergician(getSankeyChartOptions({ showTooltips, showValueLabels }), options),
-        )}
+        options={sankeyOptions}
         onClick={buildChartjsOnClick(chartRef, onClick)}
       />
     </div>

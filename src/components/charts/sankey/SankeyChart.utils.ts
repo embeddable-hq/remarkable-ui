@@ -11,7 +11,7 @@ import { mergician } from 'mergician';
 import { getChartColors } from '../charts.constants';
 import { getChartjsOptions } from '../chartjs.constants';
 import { getStyle, getStyleNumber } from '../../../styles/styles.utils';
-import { SankeyChartConfigurationProps } from './sankey.types';
+import { SankeyChartConfigurationProps } from './SankeyChart.types';
 
 type SankeyRawItem = Record<string, unknown>;
 
@@ -117,7 +117,7 @@ const isFlowThickEnough = (labels: SankeyDatalabelOptions, context: Context) => 
   return thickness >= 2 * getDatalabelHalfSize(labels, context).halfHeight;
 };
 
-export const withSankeyDatalabelLayout = (
+export const getSankeyDatalabelLayoutOptions = (
   options: Partial<ChartOptions<'sankey'>>,
 ): Partial<ChartOptions<'sankey'>> => {
   const labels = options.plugins?.datalabels;

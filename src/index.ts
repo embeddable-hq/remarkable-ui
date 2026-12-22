@@ -18,7 +18,7 @@ export * from './components/charts/pies/pies.utils';
 export * from './components/charts/funnel/FunnelChart';
 export * from './components/charts/funnel/funnel.utils';
 export * from './components/charts/sankey/SankeyChart';
-export * from './components/charts/sankey/sankey.utils';
+export * from './components/charts/sankey/SankeyChart.types';
 export * from './components/charts/tables/HeatMap/HeatMap';
 export * from './components/charts/tables/HeatMap/HeatMap.types';
 export * from './components/charts/tables/PivotTable/PivotTable';
