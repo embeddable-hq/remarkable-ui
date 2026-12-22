@@ -1,5 +1,11 @@
 # @embeddable.com/remarkable-ui
 
+## 3.11.0
+
+### Minor Changes
+
+- 2183ef2: Add SankeyChart component
+
 ## 3.10.2
 
 ### Patch Changes
