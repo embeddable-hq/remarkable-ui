@@ -4,27 +4,45 @@ import { Flow } from 'chartjs-chart-sankey';
 
 export const SANKEY_FLOW_END_FADE = 0.15;
 
-const withSolidEnds = (gradient: CanvasGradient) => {
-  const addColorStop = gradient.addColorStop.bind(gradient);
-  gradient.addColorStop = (offset, value) => {
-    const solid = color(value).alpha(1).rgbString() ?? value;
-    if (offset === 0) {
-      addColorStop(0, solid);
-      addColorStop(SANKEY_FLOW_END_FADE, value);
-    } else if (offset === 1) {
-      addColorStop(1 - SANKEY_FLOW_END_FADE, value);
-      addColorStop(1, solid);
-    } else {
-      addColorStop(offset, value);
-    }
+const toAlpha = (value: string, alpha: number) => color(value).alpha(alpha).rgbString() ?? value;
+
+const createFlowGradients = (
+  ctx: CanvasRenderingContext2D,
+  createLinearGradient: CanvasRenderingContext2D['createLinearGradient'],
+  args: Parameters<CanvasRenderingContext2D['createLinearGradient']>,
+) => {
+  const fill = createLinearGradient.apply(ctx, args);
+  const edge = createLinearGradient.apply(ctx, args);
+  const addFillStop = fill.addColorStop.bind(fill);
+  fill.addColorStop = (offset, value) => {
+    const [end, fade] = offset === 0 ? [0, SANKEY_FLOW_END_FADE] : [1, 1 - SANKEY_FLOW_END_FADE];
+    addFillStop(end, toAlpha(value, 1));
+    addFillStop(fade, value);
+    edge.addColorStop(end, toAlpha(value, 1));
+    edge.addColorStop(fade, toAlpha(value, 0));
   };
-  return gradient;
+  return { fill, edge };
 };
 
 export const drawSankeyFlow = (flow: Flow, ctx: CanvasRenderingContext2D) => {
+  if (flow.back) {
+    Flow.prototype.draw.call(flow, ctx);
+    return;
+  }
   const { stroke, createLinearGradient } = ctx;
-  if (!flow.back) ctx.stroke = () => undefined;
-  ctx.createLinearGradient = (...args) => withSolidEnds(createLinearGradient.apply(ctx, args));
+  let edge: CanvasGradient | undefined;
+  ctx.createLinearGradient = (...args) => {
+    const gradients = createFlowGradients(ctx, createLinearGradient, args);
+    edge = gradients.edge;
+    return gradients.fill;
+  };
+  ctx.stroke = () => {
+    if (!edge) return;
+    ctx.closePath();
+    ctx.lineWidth = 1;
+    ctx.strokeStyle = edge;
+    Reflect.apply(stroke, ctx, []);
+  };
   try {
     Flow.prototype.draw.call(flow, ctx);
   } finally {

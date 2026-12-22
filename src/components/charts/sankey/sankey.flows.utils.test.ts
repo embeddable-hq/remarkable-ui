@@ -26,31 +26,76 @@ const createFlow = (props: object): Flow =>
   });
 
 const createContext = () => {
-  const stops: [number, string][] = [];
-  const gradient = {
-    addColorStop: vi.fn((offset: number, value: string) => stops.push([offset, value])),
-  };
-  const stroke = vi.fn();
-  const ctx = new Proxy(
-    { stroke, createLinearGradient: vi.fn(() => gradient) } as Record<string, unknown>,
-    { get: (target, key: string) => (key in target ? target[key] : (target[key] = vi.fn())) },
-  ) as unknown as CanvasRenderingContext2D;
-  return { ctx, stroke, stops };
+  const gradients: [number, string][][] = [];
+  const objects: object[] = [];
+  const calls: string[] = [];
+  const stroke = vi.fn(function (this: CanvasRenderingContext2D) {
+    calls.push(`stroke ${this.lineWidth} ${objects.indexOf(this.strokeStyle as object)}`);
+  });
+  const createLinearGradient = vi.fn(() => {
+    const stops: [number, string][] = [];
+    const gradient = {
+      addColorStop: (offset: number, value: string) => stops.push([offset, value]),
+    };
+    gradients.push(stops);
+    objects.push(gradient);
+    return gradient;
+  });
+  const ctx = new Proxy({ stroke, createLinearGradient } as Record<string, unknown>, {
+    get: (target, key: string) =>
+      key in target ? target[key] : (target[key] = vi.fn(() => calls.push(key))),
+    set: (target, key: string, value) => {
+      target[key] = value;
+      return true;
+    },
+  }) as unknown as CanvasRenderingContext2D;
+  return { ctx, stroke, createLinearGradient, gradients, calls };
 };
 
 describe('drawSankeyFlow', () => {
-  it('fills a forward flow without the plugin border', () => {
-    const { ctx, stroke } = createContext();
+  it('fades the fill from the solid node colors into the flow color', () => {
+    const { ctx, gradients } = createContext();
 
     drawSankeyFlow(createFlow({}), ctx);
 
-    expect(stroke).not.toHaveBeenCalled();
-    expect(ctx.fill).toHaveBeenCalled();
-    expect(ctx.stroke).toBe(stroke);
+    expect(gradients[0]).toEqual([
+      [0, 'rgb(255, 0, 0)'],
+      [SANKEY_FLOW_END_FADE, 'rgba(255, 0, 0, 0.6)'],
+      [1, 'rgb(0, 0, 255)'],
+      [1 - SANKEY_FLOW_END_FADE, 'rgba(0, 0, 255, 0.6)'],
+    ]);
   });
 
-  it('keeps the stroke of a back flow, which is its band', () => {
+  it('strokes the closed band only at its solid ends, to hide the seams next to the nodes', () => {
+    const { ctx, gradients, calls } = createContext();
+
+    drawSankeyFlow(createFlow({}), ctx);
+
+    expect(gradients[1]).toEqual([
+      [0, 'rgb(255, 0, 0)'],
+      [SANKEY_FLOW_END_FADE, 'rgba(255, 0, 0, 0)'],
+      [1, 'rgb(0, 0, 255)'],
+      [1 - SANKEY_FLOW_END_FADE, 'rgba(0, 0, 255, 0)'],
+    ]);
+    expect(calls.slice(calls.indexOf('closePath'))).toEqual(
+      expect.arrayContaining(['closePath', 'stroke 1 1']),
+    );
+    expect(calls.indexOf('closePath')).toBeLessThan(calls.indexOf('stroke 1 1'));
+  });
+
+  it('does not stroke a flow without a gradient', () => {
     const { ctx, stroke } = createContext();
+    const flow = createFlow({});
+    flow.options.colorMode = 'from';
+
+    drawSankeyFlow(flow, ctx);
+
+    expect(stroke).not.toHaveBeenCalled();
+    expect(ctx.fill).toHaveBeenCalled();
+  });
+
+  it('draws a back flow as the plugin does', () => {
+    const { ctx, stroke, createLinearGradient } = createContext();
 
     drawSankeyFlow(
       createFlow({ back: true, route: { points: [{ u: 0, w: 0 }], t: 4, radius: 2 } }),
@@ -58,19 +103,17 @@ describe('drawSankeyFlow', () => {
     );
 
     expect(stroke).toHaveBeenCalled();
+    expect(ctx.stroke).toBe(stroke);
+    expect(ctx.createLinearGradient).toBe(createLinearGradient);
   });
 
-  it('fades the gradient from the solid node colors into the flow color', () => {
-    const { ctx, stops } = createContext();
+  it('restores the canvas methods after drawing', () => {
+    const { ctx, stroke, createLinearGradient } = createContext();
 
     drawSankeyFlow(createFlow({}), ctx);
 
-    expect(stops).toEqual([
-      [0, 'rgb(255, 0, 0)'],
-      [SANKEY_FLOW_END_FADE, 'rgba(255, 0, 0, 0.6)'],
-      [1 - SANKEY_FLOW_END_FADE, 'rgba(0, 0, 255, 0.6)'],
-      [1, 'rgb(0, 0, 255)'],
-    ]);
+    expect(ctx.stroke).toBe(stroke);
+    expect(ctx.createLinearGradient).toBe(createLinearGradient);
   });
 });
 
