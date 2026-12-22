@@ -13,10 +13,13 @@ import {
   getSankeyDatalabelOffset,
 } from './sankey.datalabels.utils';
 
-const getSankeyParsingKeys = (parsing?: Partial<SankeyParsingOptions>) => ({
-  from: parsing?.from ?? 'from',
-  to: parsing?.to ?? 'to',
+const getSankeyParsingKeys = (...scopes: (Partial<SankeyParsingOptions> | undefined)[]) => ({
+  from: scopes.find((parsing) => parsing?.from)?.from ?? 'from',
+  to: scopes.find((parsing) => parsing?.to)?.to ?? 'to',
 });
+
+const getChartSankeyParsing = (ctx: SankeyScriptableContext) =>
+  (ctx.chart.config.options as ChartOptions<'sankey'> | undefined)?.datasets?.sankey?.parsing;
 
 const getSankeyRawValue = (raw: unknown, key: string) => {
   if (typeof raw !== 'object' || raw === null) return undefined;
@@ -24,8 +27,7 @@ const getSankeyRawValue = (raw: unknown, key: string) => {
   return value === undefined || value === null ? undefined : String(value);
 };
 
-const getSankeyNodeColors = (data: readonly unknown[], parsing?: Partial<SankeyParsingOptions>) => {
-  const keys = getSankeyParsingKeys(parsing);
+const getSankeyNodeColors = (data: readonly unknown[], keys: { from: string; to: string }) => {
   const chartColors = getChartColors();
   const colors = new Map<string, string>();
   for (const item of data) {
@@ -42,26 +44,33 @@ export const getSankeyChartData = (data: ChartData<'sankey'>): ChartData<'sankey
   ...data,
   datasets:
     data.datasets?.map((dataset) => {
-      const keys = getSankeyParsingKeys(dataset.parsing);
-      const colors = getSankeyNodeColors(dataset.data, dataset.parsing);
-      const getNodeColor = (ctx: SankeyScriptableContext, key: string) => {
-        const node = getSankeyRawValue(ctx.raw, key);
-        return node === undefined ? undefined : colors.get(node);
+      const colorsByKeys = new Map<string, Map<string, string>>();
+      const getNodeColor = (ctx: SankeyScriptableContext, side: 'from' | 'to') => {
+        const keys = getSankeyParsingKeys(dataset.parsing, getChartSankeyParsing(ctx));
+        const cacheKey = JSON.stringify(keys);
+        if (!colorsByKeys.has(cacheKey)) {
+          colorsByKeys.set(cacheKey, getSankeyNodeColors(dataset.data, keys));
+        }
+        const node = getSankeyRawValue(ctx.raw, keys[side]);
+        return node === undefined ? undefined : colorsByKeys.get(cacheKey)!.get(node);
       };
       const defaultDataset = {
-        colorFrom: (ctx: SankeyScriptableContext) => getNodeColor(ctx, keys.from),
-        colorTo: (ctx: SankeyScriptableContext) => getNodeColor(ctx, keys.to),
+        colorFrom: (ctx: SankeyScriptableContext) => getNodeColor(ctx, 'from'),
+        colorTo: (ctx: SankeyScriptableContext) => getNodeColor(ctx, 'to'),
       };
       return mergician(defaultDataset, dataset) as ChartDataset<'sankey'>;
     }) ?? [],
 });
+
+const getSankeyFlowColor = ({ options }: Flow) =>
+  options.flowColor ?? (options.colorMode === 'to' ? options.colorTo : options.colorFrom);
 
 const getSankeyTooltipLabelColor = ({ element }: TooltipItem<'sankey'>) => {
   const color =
     element instanceof NodeElement
       ? element.node?.color
       : element instanceof Flow
-        ? element.options.colorFrom
+        ? getSankeyFlowColor(element)
         : undefined;
   return color === undefined ? undefined : { backgroundColor: color, borderColor: color };
 };

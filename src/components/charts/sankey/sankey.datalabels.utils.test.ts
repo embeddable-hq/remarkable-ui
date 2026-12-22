@@ -83,7 +83,13 @@ describe('sankey datalabel position and display', () => {
       thickness = 22,
       length = 200,
       orientation = 'horizontal',
-    }: { thickness?: number; length?: number; orientation?: string } = {},
+      datasetLabels,
+    }: {
+      thickness?: number;
+      length?: number;
+      orientation?: string;
+      datasetLabels?: object;
+    } = {},
   ) => {
     const vertical = orientation === 'vertical';
     const props = {
@@ -102,7 +108,7 @@ describe('sankey datalabel position and display', () => {
         active: false,
         datasetIndex: 0,
         dataIndex: 0,
-        dataset: { data: [{ from: 'A', to: 'B', flow: 5 }] },
+        dataset: { data: [{ from: 'A', to: 'B', flow: 5 }], datalabels: datasetLabels },
         chart: {
           ctx,
           config: { options },
@@ -164,30 +170,98 @@ describe('sankey datalabel position and display', () => {
     expect(array.tooThin).toBe(false);
   });
 
-  it('measures the label once per layout pass', () => {
-    const formatter = vi.fn(() => 'ABC');
-    const options = getMergedOptions({ plugins: { datalabels: { ...labels, formatter } } });
+  it('measures the label once while its inputs stay the same', () => {
+    const options = getMergedOptions();
     const { ctx, context } = getContext(options);
 
     getSankeyDatalabelDisplay(context);
     getSankeyDatalabelAlign(context);
     getSankeyDatalabelOffset(context);
-
-    expect(formatter).toHaveBeenCalledTimes(1);
-    expect(ctx.measureText).toHaveBeenCalledTimes(1);
-  });
-
-  it('measures the label again for a new layout pass or a hover change', () => {
-    const formatter = vi.fn(() => 'ABC');
-    const options = getMergedOptions({ plugins: { datalabels: { ...labels, formatter } } });
-    const { context } = getContext(options);
-
-    getSankeyDatalabelDisplay(context);
-    getSankeyDatalabelDisplay({ ...context });
     context.active = true;
     getSankeyDatalabelDisplay(context);
 
-    expect(formatter).toHaveBeenCalledTimes(3);
+    expect(ctx.measureText).toHaveBeenCalledTimes(1);
+  });
+
+  it('measures the label again when the formatted text changes on the same context', () => {
+    const formatter = (_value: unknown, context: Context & { clicked?: boolean }) =>
+      context.clicked ? 'Clicked label' : 'ABC';
+    const options = getMergedOptions({ plugins: { datalabels: { ...labels, formatter } } });
+    const { ctx, context } = getContext(options);
+    ctx.measureText.mockImplementation((text: string) => ({ width: text.length * 6 }));
+    const before = getSankeyDatalabelOffset(context);
+
+    Object.assign(context, { clicked: true });
+
+    expect(getSankeyDatalabelOffset(context)).not.toBeCloseTo(before);
+    expect(ctx.measureText).toHaveBeenLastCalledWith('Clicked label');
+  });
+
+  it('measures the label again when a sizing input changes on the same context', () => {
+    const font = vi.fn(() => ({ size: 10, lineHeight: 1, family: 'Consumer' }));
+    const options = getMergedOptions({ plugins: { datalabels: { ...labels, font } } });
+    const { ctx, context } = getContext(options);
+
+    getSankeyDatalabelDisplay(context);
+    font.mockReturnValue({ size: 30, lineHeight: 1, family: 'Consumer' });
+
+    expect(getSankeyDatalabelDisplay(context)).toBe(false);
+    expect(ctx.measureText).toHaveBeenCalledTimes(2);
+  });
+
+  it('measures the dataset label overrides', () => {
+    const options = getMergedOptions();
+    const datasetLabels = { font: { size: 32 }, formatter: () => 'Dataset' };
+    const { ctx, context } = getContext(options, { datasetLabels });
+
+    expect(getSankeyDatalabelDisplay(getContext(options).context)).toBe('auto');
+    expect(getSankeyDatalabelDisplay(context)).toBe(false);
+    expect(ctx.measureText).toHaveBeenCalledWith('Dataset');
+    expect(ctx.font).toContain('32px Consumer');
+  });
+
+  it('measures the rotated label box', () => {
+    const rotated = getMergedOptions({ plugins: { datalabels: { ...labels, rotation: 90 } } });
+    const display = (thickness: number, length = 200) =>
+      getSankeyDatalabelDisplay(getContext(rotated, { thickness, length }).context);
+
+    expect(display(41)).toBe(false);
+    expect(display(43)).toBe('auto');
+    expect(display(43, 21)).toBe(false);
+    expect(display(43, 23)).toBe('auto');
+  });
+
+  it.each([0, 30, 90, -135])('centres a label rotated by %i degrees on the flow', (rotation) => {
+    const options = getMergedOptions({ plugins: { datalabels: { ...labels, rotation } } });
+    const { context } = getContext(options);
+    const align = (getSankeyDatalabelAlign(context) * Math.PI) / 180;
+    const offset = getSankeyDatalabelOffset(context);
+    const radians = (rotation * Math.PI) / 180;
+    const [w, h] = [30 + 12, 10 + 12];
+    const vx = Math.cos(align);
+    const vy = Math.sin(align);
+    const scale = 1 / Math.max(Math.abs(vx), Math.abs(vy));
+    const dx = Math.abs((w / 2) * Math.cos(radians)) + Math.abs((h / 2) * Math.sin(radians));
+    const dy = Math.abs((w / 2) * Math.sin(radians)) + Math.abs((h / 2) * Math.cos(radians));
+
+    expect(dx * vx * scale + offset * vx).toBeCloseTo(100);
+    expect(dy * vy * scale + offset * vy).toBeCloseTo(40);
+  });
+
+  it('fits the largest named label', () => {
+    const options = getMergedOptions({
+      plugins: {
+        datalabels: {
+          ...labels,
+          labels: { value: {}, title: { font: { size: 30 }, formatter: () => 'Title' } },
+        },
+      },
+    });
+    const { ctx, context } = getContext(options);
+
+    expect(getSankeyDatalabelDisplay(context)).toBe(false);
+    expect(ctx.measureText.mock.calls.map(([line]) => line)).toEqual(['ABC', 'Title']);
+    expect(getSankeyDatalabelDisplay(getContext(options, { thickness: 42 }).context)).toBe('auto');
   });
 
   it('shows the label only when the flow is as thick as the label', () => {

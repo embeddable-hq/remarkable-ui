@@ -33,12 +33,16 @@ const rows = MOCK_DATA.datasets[0]!.data;
 
 const createFlow = (props: object): Flow => Object.assign(Object.create(Flow.prototype), props);
 
-const getFlowColors = (data: ChartData<'sankey'>) => {
+const getFlowColors = (
+  data: ChartData<'sankey'>,
+  options: Partial<ChartOptions<'sankey'>> = {},
+) => {
   const dataset = getSankeyChartData(data).datasets[0]!;
   const colorOf = (option: unknown, raw: unknown) =>
     (option as (ctx: SankeyScriptableContext) => string | undefined)({
       raw,
-    } as SankeyScriptableContext);
+      chart: { config: { options } },
+    } as unknown as SankeyScriptableContext);
   return (dataset.data as unknown[]).map((raw) => [
     colorOf(dataset.colorFrom, raw),
     colorOf(dataset.colorTo, raw),
@@ -78,6 +82,24 @@ describe('getSankeyChartData', () => {
     const data = { datasets: [{ data: [{ source: 'A', target: 'B', value: 1 }], parsing }] };
 
     expect(getFlowColors(data as never)).toEqual([[a, b]]);
+  });
+
+  it('colors nodes with chart-level parsing keys', () => {
+    const [a, b] = getChartColors();
+    const data = { datasets: [{ data: [{ source: 'A', target: 'B', value: 1 }] }] };
+    const options = { datasets: { sankey: { parsing: { from: 'source', to: 'target' } } } };
+
+    expect(getFlowColors(data as never, options as never)).toEqual([[a, b]]);
+  });
+
+  it('prefers dataset parsing keys over chart-level keys, one key at a time', () => {
+    const [a, b] = getChartColors();
+    const data = {
+      datasets: [{ data: [{ origin: 'A', from: 'X', target: 'B' }], parsing: { from: 'origin' } }],
+    };
+    const options = { datasets: { sankey: { parsing: { from: 'source', to: 'target' } } } };
+
+    expect(getFlowColors(data as never, options as never)).toEqual([[a, b]]);
   });
 
   it('skips missing node values', () => {
@@ -149,6 +171,15 @@ describe('sankey tooltip label color', () => {
     const node = Object.assign(new NodeElement(), { node: { color: 'blue' } });
 
     expect(colorOf(node)?.backgroundColor).toBe('blue');
+  });
+
+  it.each([
+    [{ colorFrom: 'red', colorTo: 'blue', colorMode: 'gradient', flowColor: null }, 'red'],
+    [{ colorFrom: 'red', colorTo: 'blue', colorMode: 'from', flowColor: null }, 'red'],
+    [{ colorFrom: 'red', colorTo: 'blue', colorMode: 'to', flowColor: null }, 'blue'],
+    [{ colorFrom: 'red', colorTo: 'blue', colorMode: 'to', flowColor: 'green' }, 'green'],
+  ])('uses the band color of a flow with options %o', (options, color) => {
+    expect(colorOf(createFlow({ options }))?.backgroundColor).toBe(color);
   });
 
   it('keeps the default color for other elements', () => {
