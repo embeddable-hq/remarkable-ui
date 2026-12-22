@@ -47,6 +47,12 @@ export const SelectFieldTrigger = forwardRef<HTMLButtonElement, SelectFieldTrigg
 
     const showClearButton = valueLabel && isClearable;
 
+    // aria-label replaces the trigger's text, so the value has to be part of it.
+    const ariaLabel =
+      props['aria-label'] && valueLabel
+        ? `${props['aria-label']} ${valueLabel}`
+        : props['aria-label'];
+
     const handleClear = (e: React.MouseEvent) => {
       e.stopPropagation();
       e.preventDefault();
@@ -76,6 +82,7 @@ export const SelectFieldTrigger = forwardRef<HTMLButtonElement, SelectFieldTrigg
             ref={setRefs}
             endIcon={isLoading ? IconLoader2 : IconCaretDownFilled}
             {...props}
+            aria-label={ariaLabel}
           >
             {displayValue}
           </GhostButton>
@@ -95,6 +102,7 @@ export const SelectFieldTrigger = forwardRef<HTMLButtonElement, SelectFieldTrigg
             showClearButton && styles.hasClear,
           )}
           {...props}
+          aria-label={ariaLabel}
         >
           {StartIcon && <StartIcon />}
           <span>{displayValue}</span>
