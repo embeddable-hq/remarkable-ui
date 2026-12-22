@@ -66,24 +66,36 @@ describe('drawSankeyFlow', () => {
     ]);
   });
 
-  it('strokes the closed band only at its solid ends, to hide the seams next to the nodes', () => {
-    const { ctx, gradients, calls } = createContext();
+  it('draws no outline around a forward flow', () => {
+    const { ctx, stroke } = createContext();
 
     drawSankeyFlow(createFlow({}), ctx);
 
-    expect(gradients[1]).toEqual([
-      [0, 'rgb(255, 0, 0)'],
-      [SANKEY_FLOW_END_FADE, 'rgba(255, 0, 0, 0)'],
-      [1, 'rgb(0, 0, 255)'],
-      [1 - SANKEY_FLOW_END_FADE, 'rgba(0, 0, 255, 0)'],
-    ]);
-    expect(calls.slice(calls.indexOf('closePath'))).toEqual(
-      expect.arrayContaining(['closePath', 'stroke 1 1']),
-    );
-    expect(calls.indexOf('closePath')).toBeLessThan(calls.indexOf('stroke 1 1'));
+    expect(stroke).not.toHaveBeenCalled();
+    expect(ctx.fill).toHaveBeenCalled();
   });
 
-  it('does not stroke a flow without a gradient', () => {
+  it('covers the seams next to the nodes with 1px of the solid end colors', () => {
+    const { ctx } = createContext();
+
+    drawSankeyFlow(createFlow({}), ctx);
+
+    expect(ctx.fillRect).toHaveBeenNthCalledWith(1, -0.5, 0, 1, 20);
+    expect(ctx.fillRect).toHaveBeenNthCalledWith(2, 99.5, 0, 1, 20);
+  });
+
+  it('turns the seams for a vertical flow', () => {
+    const { ctx } = createContext();
+    const flow = createFlow({ x2: 0, y2: 100, width: 20, height: 0 });
+    flow.options.orientation = 'vertical';
+
+    drawSankeyFlow(flow, ctx);
+
+    expect(ctx.fillRect).toHaveBeenNthCalledWith(1, 0, -0.5, 20, 1);
+    expect(ctx.fillRect).toHaveBeenNthCalledWith(2, 0, 99.5, 20, 1);
+  });
+
+  it('leaves a flow without a gradient as a plain fill', () => {
     const { ctx, stroke } = createContext();
     const flow = createFlow({});
     flow.options.colorMode = 'from';
@@ -91,7 +103,7 @@ describe('drawSankeyFlow', () => {
     drawSankeyFlow(flow, ctx);
 
     expect(stroke).not.toHaveBeenCalled();
-    expect(ctx.fill).toHaveBeenCalled();
+    expect(ctx.fillRect).not.toHaveBeenCalled();
   });
 
   it('draws a back flow as the plugin does', () => {

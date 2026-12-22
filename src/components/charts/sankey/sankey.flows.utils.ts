@@ -6,22 +6,38 @@ export const SANKEY_FLOW_END_FADE = 0.15;
 
 const toAlpha = (value: string, alpha: number) => color(value).alpha(alpha).rgbString() ?? value;
 
-const createFlowGradients = (
-  ctx: CanvasRenderingContext2D,
-  createLinearGradient: CanvasRenderingContext2D['createLinearGradient'],
-  args: Parameters<CanvasRenderingContext2D['createLinearGradient']>,
-) => {
-  const fill = createLinearGradient.apply(ctx, args);
-  const edge = createLinearGradient.apply(ctx, args);
-  const addFillStop = fill.addColorStop.bind(fill);
-  fill.addColorStop = (offset, value) => {
-    const [end, fade] = offset === 0 ? [0, SANKEY_FLOW_END_FADE] : [1, 1 - SANKEY_FLOW_END_FADE];
-    addFillStop(end, toAlpha(value, 1));
-    addFillStop(fade, value);
-    edge.addColorStop(end, toAlpha(value, 1));
-    edge.addColorStop(fade, toAlpha(value, 0));
+type FlowEndColors = { from?: string; to?: string };
+
+const withSolidEnds = (gradient: CanvasGradient, ends: FlowEndColors) => {
+  const addColorStop = gradient.addColorStop.bind(gradient);
+  gradient.addColorStop = (offset, value) => {
+    const solid = toAlpha(value, 1);
+    if (offset === 0) {
+      ends.from = solid;
+      addColorStop(0, solid);
+      addColorStop(SANKEY_FLOW_END_FADE, value);
+    } else {
+      ends.to = solid;
+      addColorStop(1, solid);
+      addColorStop(1 - SANKEY_FLOW_END_FADE, value);
+    }
   };
-  return { fill, edge };
+  return gradient;
+};
+
+const fillNodeSeams = (flow: Flow, ctx: CanvasRenderingContext2D, ends: FlowEndColors) => {
+  const { x, y, x2, y2, width, height } = flow;
+  const vertical = flow.options.orientation === 'vertical';
+  const seams: [string | undefined, number, number][] = [
+    [ends.from, x, y],
+    [ends.to, x2, y2],
+  ];
+  for (const [color, u, w] of seams) {
+    if (!color) continue;
+    ctx.fillStyle = color;
+    if (vertical) ctx.fillRect(u, w - 0.5, width, 1);
+    else ctx.fillRect(u - 0.5, w, 1, height);
+  }
 };
 
 export const drawSankeyFlow = (flow: Flow, ctx: CanvasRenderingContext2D) => {
@@ -30,25 +46,17 @@ export const drawSankeyFlow = (flow: Flow, ctx: CanvasRenderingContext2D) => {
     return;
   }
   const { stroke, createLinearGradient } = ctx;
-  let edge: CanvasGradient | undefined;
-  ctx.createLinearGradient = (...args) => {
-    const gradients = createFlowGradients(ctx, createLinearGradient, args);
-    edge = gradients.edge;
-    return gradients.fill;
-  };
-  ctx.stroke = () => {
-    if (!edge) return;
-    ctx.closePath();
-    ctx.lineWidth = 1;
-    ctx.strokeStyle = edge;
-    Reflect.apply(stroke, ctx, []);
-  };
+  const ends: FlowEndColors = {};
+  ctx.createLinearGradient = (...args) =>
+    withSolidEnds(createLinearGradient.apply(ctx, args), ends);
+  ctx.stroke = () => undefined;
   try {
     Flow.prototype.draw.call(flow, ctx);
   } finally {
     ctx.stroke = stroke;
     ctx.createLinearGradient = createLinearGradient;
   }
+  if (flow.progress === 1) fillNodeSeams(flow, ctx, ends);
 };
 
 const styledFlows = new WeakSet<Flow>();
