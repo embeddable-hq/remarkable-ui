@@ -620,7 +620,7 @@
 <header>
   <div class="wrap">
     <h1>Manifest Debugger</h1>
-    <div class="summary"><a class="filter-pill all" data-k="all" href="#filter-all">All</a><a class="filter-pill err" data-k="errors" href="#filter-errors">4/40 API errors</a><a class="filter-pill info" data-k="infos" href="#filter-infos">39/40 infos</a><a class="filter-pill" data-k="no-api" href="#filter-no-api">1/40 without API description</a><span class="filter-pill ok" aria-disabled="true">160 stories ok</span><a class="filter-pill info" data-k="story-warnings" href="#filter-story-warnings">8/160 incomplete snippets</a></div>
+    <div class="summary"><a class="filter-pill all" data-k="all" href="#filter-all">All</a><a class="filter-pill err" data-k="errors" href="#filter-errors">4/41 API errors</a><a class="filter-pill info" data-k="infos" href="#filter-infos">40/41 infos</a><a class="filter-pill" data-k="no-api" href="#filter-no-api">1/41 without API description</a><span class="filter-pill ok" aria-disabled="true">163 stories ok</span><a class="filter-pill info" data-k="story-warnings" href="#filter-story-warnings">8/163 incomplete snippets</a></div>
   </div>
 </header>
 <main>
@@ -6679,6 +6679,183 @@ sumLabel?: string</code></pre>
   </div>
 </article>
 <article
+  id="charts-sankeychart"
+  class="card 
+  no-error
+  has-info
+  no-story-error
+  no-story-warning
+  
+  no-doc-error"
+  role="listitem"
+  aria-label="SankeyChart">
+  <div class="head">
+    <div class="title">
+      <h2><span class="status-dot dot-ok"></span> SankeyChart</h2>
+      <div class="badges">
+        <label for="c-28-charts-sankeychart-props" class="badge ok as-toggle">5 prop types</label>
+        <label for="c-28-charts-sankeychart-info" class="badge info as-toggle">1 info</label>
+        <label for="c-28-charts-sankeychart-stories" class="badge ok as-toggle">3 stories</label>
+        
+        
+      </div>
+    </div>
+    <div class="meta" title="./src/components/charts/sankey/SankeyChart.stories.tsx">charts-sankeychart · ./src/components/charts/sankey/SankeyChart.stories.tsx</div>
+    
+    
+    
+  </div>
+
+  <!-- ⬇️ Hidden toggles must be siblings BEFORE .panels -->
+  
+  <input id="c-28-charts-sankeychart-info" class="tg tg-info" type="checkbox" hidden />
+  <input id="c-28-charts-sankeychart-stories" class="tg tg-stories" type="checkbox" hidden />
+  
+  
+  <input id="c-28-charts-sankeychart-props" class="tg tg-props" type="checkbox" hidden />
+
+  <div class="panels">
+    
+    
+        <div class="panel panel-info">
+          
+    <div class="note info">
+      <div class="note-title">Info</div>
+      <div class="note-body">No description found. Write a jsdoc comment such as /** Component description */.</div>
+    </div>
+        </div>
+    
+        <div class="panel panel-props">
+          <div class="note ok">
+            <div class="row">
+              <span class="ex-name">Prop types <small>(react-component-meta)</small></span>
+              <span class="badge ok">5 prop types</span>
+            </div>
+            <pre><code>Component: src/components/charts/sankey/SankeyChart.tsx::SankeyChart</code></pre>
+            <pre><code>Props:</code></pre>
+            <pre><code>data: ChartData&lt;&quot;sankey&quot;, SankeyDataPoint[], unknown&gt;
+
+onClick?: (args: ChartClickArgs) =&gt; void
+
+options?: Partial&lt;_DeepPartialObject&lt;CoreChartOptions&lt;&quot;sankey&quot;&gt; &amp; ElementChartOptions&lt;&quot;sankey&quot;&gt; &amp; PluginChartOptions&lt;&quot;sankey&quot;&gt; &amp; DatasetChartOptions&lt;&quot;sankey&quot;&gt; &amp; ScaleChartOptions&lt;...&gt;&gt;&gt; = {}
+
+showTooltips?: boolean = true
+
+showValueLabels?: boolean = false</code></pre>
+          </div>
+        </div>
+    
+        <div class="panel panel-stories">
+          
+          
+          
+          <div class="note ok">
+                <div class="row">
+                  <span class="ex-name">Imports</span>
+                </div>
+                <pre><code>import { SankeyChart } from '@embeddable.com/remarkable-ui';</code></pre>
+              </div>
+          
+          
+            <div class="note ok">
+              <div class="row">
+                <span class="ex-name">Default</span>
+                <span class="badge ok">story ok</span>
+              </div>
+              
+              
+              <pre><code>const Default = () =&gt; (
+  &lt;SankeyChart
+    data={{
+      datasets: [
+        {
+          data: [
+            { from: &#39;Organic&#39;, to: &#39;Sign up&#39;, flow: 40 },
+            { from: &#39;Paid&#39;, to: &#39;Sign up&#39;, flow: 25 },
+            { from: &#39;Referral&#39;, to: &#39;Sign up&#39;, flow: 15 },
+            { from: &#39;Organic&#39;, to: &#39;Bounce&#39;, flow: 30 },
+            { from: &#39;Paid&#39;, to: &#39;Bounce&#39;, flow: 20 },
+            { from: &#39;Sign up&#39;, to: &#39;Trial&#39;, flow: 50 },
+            { from: &#39;Sign up&#39;, to: &#39;Churn&#39;, flow: 30 },
+            { from: &#39;Trial&#39;, to: &#39;Paid plan&#39;, flow: 20 },
+          ],
+        },
+      ],
+    }}
+    showTooltips
+    showValueLabels={false}
+  /&gt;
+);</code></pre>
+              
+            </div>
+            <div class="note ok">
+              <div class="row">
+                <span class="ex-name">Value Labels</span>
+                <span class="badge ok">story ok</span>
+              </div>
+              
+              
+              <pre><code>const ValueLabels = () =&gt; (
+  &lt;SankeyChart
+    data={{
+      datasets: [
+        {
+          data: [
+            { from: &#39;Organic&#39;, to: &#39;Sign up&#39;, flow: 40 },
+            { from: &#39;Paid&#39;, to: &#39;Sign up&#39;, flow: 25 },
+            { from: &#39;Referral&#39;, to: &#39;Sign up&#39;, flow: 15 },
+            { from: &#39;Organic&#39;, to: &#39;Bounce&#39;, flow: 30 },
+            { from: &#39;Paid&#39;, to: &#39;Bounce&#39;, flow: 20 },
+            { from: &#39;Sign up&#39;, to: &#39;Trial&#39;, flow: 50 },
+            { from: &#39;Sign up&#39;, to: &#39;Churn&#39;, flow: 30 },
+            { from: &#39;Trial&#39;, to: &#39;Paid plan&#39;, flow: 20 },
+          ],
+        },
+      ],
+    }}
+    showTooltips
+    showValueLabels
+  /&gt;
+);</code></pre>
+              
+            </div>
+            <div class="note ok">
+              <div class="row">
+                <span class="ex-name">Resize</span>
+                <span class="badge ok">story ok</span>
+              </div>
+              
+              
+              <pre><code>const Resize = () =&gt; (
+  &lt;SankeyChart
+    data={{
+      datasets: [
+        {
+          data: [
+            { from: &#39;Organic&#39;, to: &#39;Sign up&#39;, flow: 40 },
+            { from: &#39;Paid&#39;, to: &#39;Sign up&#39;, flow: 25 },
+            { from: &#39;Referral&#39;, to: &#39;Sign up&#39;, flow: 15 },
+            { from: &#39;Organic&#39;, to: &#39;Bounce&#39;, flow: 30 },
+            { from: &#39;Paid&#39;, to: &#39;Bounce&#39;, flow: 20 },
+            { from: &#39;Sign up&#39;, to: &#39;Trial&#39;, flow: 50 },
+            { from: &#39;Sign up&#39;, to: &#39;Churn&#39;, flow: 30 },
+            { from: &#39;Trial&#39;, to: &#39;Paid plan&#39;, flow: 20 },
+          ],
+        },
+      ],
+    }}
+    showTooltips
+    showValueLabels={false}
+  /&gt;
+);</code></pre>
+              
+            </div>
+        </div>
+    
+    
+  </div>
+</article>
+<article
   id="charts-scatterchart"
   class="card 
   no-error
@@ -6693,9 +6870,9 @@ sumLabel?: string</code></pre>
     <div class="title">
       <h2><span class="status-dot dot-ok"></span> ScatterChart</h2>
       <div class="badges">
-        <label for="c-28-charts-scatterchart-props" class="badge ok as-toggle">16 prop types</label>
-        <label for="c-28-charts-scatterchart-info" class="badge info as-toggle">1 info</label>
-        <label for="c-28-charts-scatterchart-stories" class="badge ok as-toggle">4 stories</label>
+        <label for="c-29-charts-scatterchart-props" class="badge ok as-toggle">16 prop types</label>
+        <label for="c-29-charts-scatterchart-info" class="badge info as-toggle">1 info</label>
+        <label for="c-29-charts-scatterchart-stories" class="badge ok as-toggle">4 stories</label>
         
         
       </div>
@@ -6708,11 +6885,11 @@ sumLabel?: string</code></pre>
 
   <!-- ⬇️ Hidden toggles must be siblings BEFORE .panels -->
   
-  <input id="c-28-charts-scatterchart-info" class="tg tg-info" type="checkbox" hidden />
-  <input id="c-28-charts-scatterchart-stories" class="tg tg-stories" type="checkbox" hidden />
+  <input id="c-29-charts-scatterchart-info" class="tg tg-info" type="checkbox" hidden />
+  <input id="c-29-charts-scatterchart-stories" class="tg tg-stories" type="checkbox" hidden />
   
   
-  <input id="c-28-charts-scatterchart-props" class="tg tg-props" type="checkbox" hidden />
+  <input id="c-29-charts-scatterchart-props" class="tg tg-props" type="checkbox" hidden />
 
   <div class="panels">
     
@@ -6965,9 +7142,9 @@ yAxisRangeMin?: number</code></pre>
     <div class="title">
       <h2><span class="status-dot dot-ok"></span> SingleSelectField</h2>
       <div class="badges">
-        <label for="c-29-editors-singleselectfield-props" class="badge ok as-toggle">25 prop types</label>
-        <label for="c-29-editors-singleselectfield-info" class="badge info as-toggle">1 info</label>
-        <label for="c-29-editors-singleselectfield-stories" class="badge ok as-toggle">11 stories</label>
+        <label for="c-30-editors-singleselectfield-props" class="badge ok as-toggle">25 prop types</label>
+        <label for="c-30-editors-singleselectfield-info" class="badge info as-toggle">1 info</label>
+        <label for="c-30-editors-singleselectfield-stories" class="badge ok as-toggle">11 stories</label>
         
         
       </div>
@@ -6980,11 +7157,11 @@ yAxisRangeMin?: number</code></pre>
 
   <!-- ⬇️ Hidden toggles must be siblings BEFORE .panels -->
   
-  <input id="c-29-editors-singleselectfield-info" class="tg tg-info" type="checkbox" hidden />
-  <input id="c-29-editors-singleselectfield-stories" class="tg tg-stories" type="checkbox" hidden />
+  <input id="c-30-editors-singleselectfield-info" class="tg tg-info" type="checkbox" hidden />
+  <input id="c-30-editors-singleselectfield-stories" class="tg tg-stories" type="checkbox" hidden />
   
   
-  <input id="c-29-editors-singleselectfield-props" class="tg tg-props" type="checkbox" hidden />
+  <input id="c-30-editors-singleselectfield-props" class="tg tg-props" type="checkbox" hidden />
 
   <div class="panels">
     
@@ -7985,9 +8162,9 @@ import { SingleSelectField } from '@embeddable.com/remarkable-ui';</code></pre>
     <div class="title">
       <h2><span class="status-dot dot-err"></span> Size</h2>
       <div class="badges">
-        <label for="c-30-foundations-size-err" class="badge err as-toggle">API error</label>
-        <label for="c-30-foundations-size-info" class="badge info as-toggle">2 infos</label>
-        <label for="c-30-foundations-size-stories" class="badge ok as-toggle">1 story</label>
+        <label for="c-31-foundations-size-err" class="badge err as-toggle">API error</label>
+        <label for="c-31-foundations-size-info" class="badge info as-toggle">2 infos</label>
+        <label for="c-31-foundations-size-stories" class="badge ok as-toggle">1 story</label>
         
         
       </div>
@@ -7999,9 +8176,9 @@ import { SingleSelectField } from '@embeddable.com/remarkable-ui';</code></pre>
   </div>
 
   <!-- ⬇️ Hidden toggles must be siblings BEFORE .panels -->
-  <input id="c-30-foundations-size-err" class="tg tg-err" type="checkbox" hidden />
-  <input id="c-30-foundations-size-info" class="tg tg-info" type="checkbox" hidden />
-  <input id="c-30-foundations-size-stories" class="tg tg-stories" type="checkbox" hidden />
+  <input id="c-31-foundations-size-err" class="tg tg-err" type="checkbox" hidden />
+  <input id="c-31-foundations-size-info" class="tg tg-info" type="checkbox" hidden />
+  <input id="c-31-foundations-size-stories" class="tg tg-stories" type="checkbox" hidden />
   
   
   
@@ -8138,8 +8315,8 @@ export const Default = () =&gt; {
       <h2><span class="status-dot dot-ok"></span> Skeleton</h2>
       <div class="badges">
         <span class="badge">no API description</span>
-        <label for="c-31-shared-skeleton-info" class="badge info as-toggle">1 info</label>
-        <label for="c-31-shared-skeleton-stories" class="badge ok as-toggle">2 stories</label>
+        <label for="c-32-shared-skeleton-info" class="badge info as-toggle">1 info</label>
+        <label for="c-32-shared-skeleton-stories" class="badge ok as-toggle">2 stories</label>
         
         
       </div>
@@ -8152,8 +8329,8 @@ export const Default = () =&gt; {
 
   <!-- ⬇️ Hidden toggles must be siblings BEFORE .panels -->
   
-  <input id="c-31-shared-skeleton-info" class="tg tg-info" type="checkbox" hidden />
-  <input id="c-31-shared-skeleton-stories" class="tg tg-stories" type="checkbox" hidden />
+  <input id="c-32-shared-skeleton-info" class="tg tg-info" type="checkbox" hidden />
+  <input id="c-32-shared-skeleton-stories" class="tg tg-stories" type="checkbox" hidden />
   
   
   
@@ -8234,9 +8411,9 @@ export const Default = () =&gt; {
     <div class="title">
       <h2><span class="status-dot dot-err"></span> Spacing</h2>
       <div class="badges">
-        <label for="c-32-foundations-spacing-err" class="badge err as-toggle">API error</label>
-        <label for="c-32-foundations-spacing-info" class="badge info as-toggle">2 infos</label>
-        <label for="c-32-foundations-spacing-stories" class="badge ok as-toggle">1 story</label>
+        <label for="c-33-foundations-spacing-err" class="badge err as-toggle">API error</label>
+        <label for="c-33-foundations-spacing-info" class="badge info as-toggle">2 infos</label>
+        <label for="c-33-foundations-spacing-stories" class="badge ok as-toggle">1 story</label>
         
         
       </div>
@@ -8248,9 +8425,9 @@ export const Default = () =&gt; {
   </div>
 
   <!-- ⬇️ Hidden toggles must be siblings BEFORE .panels -->
-  <input id="c-32-foundations-spacing-err" class="tg tg-err" type="checkbox" hidden />
-  <input id="c-32-foundations-spacing-info" class="tg tg-info" type="checkbox" hidden />
-  <input id="c-32-foundations-spacing-stories" class="tg tg-stories" type="checkbox" hidden />
+  <input id="c-33-foundations-spacing-err" class="tg tg-err" type="checkbox" hidden />
+  <input id="c-33-foundations-spacing-info" class="tg tg-info" type="checkbox" hidden />
+  <input id="c-33-foundations-spacing-stories" class="tg tg-stories" type="checkbox" hidden />
   
   
   
@@ -8386,9 +8563,9 @@ export const Default = () =&gt; {
     <div class="title">
       <h2><span class="status-dot dot-ok"></span> Switch</h2>
       <div class="badges">
-        <label for="c-33-editors-switch-props" class="badge ok as-toggle">4 prop types</label>
-        <label for="c-33-editors-switch-info" class="badge info as-toggle">1 info</label>
-        <label for="c-33-editors-switch-stories" class="badge ok as-toggle">4 stories</label>
+        <label for="c-34-editors-switch-props" class="badge ok as-toggle">4 prop types</label>
+        <label for="c-34-editors-switch-info" class="badge info as-toggle">1 info</label>
+        <label for="c-34-editors-switch-stories" class="badge ok as-toggle">4 stories</label>
         
         
       </div>
@@ -8401,11 +8578,11 @@ export const Default = () =&gt; {
 
   <!-- ⬇️ Hidden toggles must be siblings BEFORE .panels -->
   
-  <input id="c-33-editors-switch-info" class="tg tg-info" type="checkbox" hidden />
-  <input id="c-33-editors-switch-stories" class="tg tg-stories" type="checkbox" hidden />
+  <input id="c-34-editors-switch-info" class="tg tg-info" type="checkbox" hidden />
+  <input id="c-34-editors-switch-stories" class="tg tg-stories" type="checkbox" hidden />
   
   
-  <input id="c-33-editors-switch-props" class="tg tg-props" type="checkbox" hidden />
+  <input id="c-34-editors-switch-props" class="tg tg-props" type="checkbox" hidden />
 
   <div class="panels">
     
@@ -8526,9 +8703,9 @@ onChange?: (checked: boolean) =&gt; void</code></pre>
     <div class="title">
       <h2><span class="status-dot dot-ok"></span> TablePaginatedChart</h2>
       <div class="badges">
-        <label for="c-34-charts-table-props" class="badge ok as-toggle">14 prop types</label>
-        <label for="c-34-charts-table-info" class="badge info as-toggle">1 info</label>
-        <label for="c-34-charts-table-stories" class="badge ok as-toggle">3 stories</label>
+        <label for="c-35-charts-table-props" class="badge ok as-toggle">14 prop types</label>
+        <label for="c-35-charts-table-info" class="badge info as-toggle">1 info</label>
+        <label for="c-35-charts-table-stories" class="badge ok as-toggle">3 stories</label>
         
         
       </div>
@@ -8541,11 +8718,11 @@ onChange?: (checked: boolean) =&gt; void</code></pre>
 
   <!-- ⬇️ Hidden toggles must be siblings BEFORE .panels -->
   
-  <input id="c-34-charts-table-info" class="tg tg-info" type="checkbox" hidden />
-  <input id="c-34-charts-table-stories" class="tg tg-stories" type="checkbox" hidden />
+  <input id="c-35-charts-table-info" class="tg tg-info" type="checkbox" hidden />
+  <input id="c-35-charts-table-stories" class="tg tg-stories" type="checkbox" hidden />
   
   
-  <input id="c-34-charts-table-props" class="tg tg-props" type="checkbox" hidden />
+  <input id="c-35-charts-table-props" class="tg tg-props" type="checkbox" hidden />
 
   <div class="panels">
     
@@ -8751,9 +8928,9 @@ import { mockTableHeaders } from '../tables.test.utils';</code></pre>
     <div class="title">
       <h2><span class="status-dot dot-ok"></span> TablePagination</h2>
       <div class="badges">
-        <label for="c-35-charts-table-tablepagination-props" class="badge ok as-toggle">5 prop types</label>
-        <label for="c-35-charts-table-tablepagination-info" class="badge info as-toggle">1 info</label>
-        <label for="c-35-charts-table-tablepagination-stories" class="badge ok as-toggle">3 stories</label>
+        <label for="c-36-charts-table-tablepagination-props" class="badge ok as-toggle">5 prop types</label>
+        <label for="c-36-charts-table-tablepagination-info" class="badge info as-toggle">1 info</label>
+        <label for="c-36-charts-table-tablepagination-stories" class="badge ok as-toggle">3 stories</label>
         
         
       </div>
@@ -8766,11 +8943,11 @@ import { mockTableHeaders } from '../tables.test.utils';</code></pre>
 
   <!-- ⬇️ Hidden toggles must be siblings BEFORE .panels -->
   
-  <input id="c-35-charts-table-tablepagination-info" class="tg tg-info" type="checkbox" hidden />
-  <input id="c-35-charts-table-tablepagination-stories" class="tg tg-stories" type="checkbox" hidden />
+  <input id="c-36-charts-table-tablepagination-info" class="tg tg-info" type="checkbox" hidden />
+  <input id="c-36-charts-table-tablepagination-stories" class="tg tg-stories" type="checkbox" hidden />
   
   
-  <input id="c-35-charts-table-tablepagination-props" class="tg tg-props" type="checkbox" hidden />
+  <input id="c-36-charts-table-tablepagination-props" class="tg tg-props" type="checkbox" hidden />
 
   <div class="panels">
     
@@ -8886,9 +9063,9 @@ total?: number</code></pre>
     <div class="title">
       <h2><span class="status-dot dot-ok"></span> TableScrollableChart</h2>
       <div class="badges">
-        <label for="c-36-charts-tablescrollable-props" class="badge ok as-toggle">14 prop types</label>
-        <label for="c-36-charts-tablescrollable-info" class="badge info as-toggle">1 info</label>
-        <label for="c-36-charts-tablescrollable-stories" class="badge ok as-toggle">2 stories</label>
+        <label for="c-37-charts-tablescrollable-props" class="badge ok as-toggle">14 prop types</label>
+        <label for="c-37-charts-tablescrollable-info" class="badge info as-toggle">1 info</label>
+        <label for="c-37-charts-tablescrollable-stories" class="badge ok as-toggle">2 stories</label>
         
         
       </div>
@@ -8901,11 +9078,11 @@ total?: number</code></pre>
 
   <!-- ⬇️ Hidden toggles must be siblings BEFORE .panels -->
   
-  <input id="c-36-charts-tablescrollable-info" class="tg tg-info" type="checkbox" hidden />
-  <input id="c-36-charts-tablescrollable-stories" class="tg tg-stories" type="checkbox" hidden />
+  <input id="c-37-charts-tablescrollable-info" class="tg tg-info" type="checkbox" hidden />
+  <input id="c-37-charts-tablescrollable-stories" class="tg tg-stories" type="checkbox" hidden />
   
   
-  <input id="c-36-charts-tablescrollable-props" class="tg tg-props" type="checkbox" hidden />
+  <input id="c-37-charts-tablescrollable-props" class="tg tg-props" type="checkbox" hidden />
 
   <div class="panels">
     
@@ -9100,9 +9277,9 @@ import { mockTableHeaders } from '../tables.test.utils';</code></pre>
     <div class="title">
       <h2><span class="status-dot dot-ok"></span> TextField</h2>
       <div class="badges">
-        <label for="c-37-editors-textfield-props" class="badge ok as-toggle">12 prop types</label>
-        <label for="c-37-editors-textfield-info" class="badge info as-toggle">1 info</label>
-        <label for="c-37-editors-textfield-stories" class="badge ok as-toggle">8 stories</label>
+        <label for="c-38-editors-textfield-props" class="badge ok as-toggle">12 prop types</label>
+        <label for="c-38-editors-textfield-info" class="badge info as-toggle">1 info</label>
+        <label for="c-38-editors-textfield-stories" class="badge ok as-toggle">8 stories</label>
         
         
       </div>
@@ -9115,11 +9292,11 @@ import { mockTableHeaders } from '../tables.test.utils';</code></pre>
 
   <!-- ⬇️ Hidden toggles must be siblings BEFORE .panels -->
   
-  <input id="c-37-editors-textfield-info" class="tg tg-info" type="checkbox" hidden />
-  <input id="c-37-editors-textfield-stories" class="tg tg-stories" type="checkbox" hidden />
+  <input id="c-38-editors-textfield-info" class="tg tg-info" type="checkbox" hidden />
+  <input id="c-38-editors-textfield-stories" class="tg tg-stories" type="checkbox" hidden />
   
   
-  <input id="c-37-editors-textfield-props" class="tg tg-props" type="checkbox" hidden />
+  <input id="c-38-editors-textfield-props" class="tg tg-props" type="checkbox" hidden />
 
   <div class="panels">
     
@@ -9359,9 +9536,9 @@ import { IconBoltFilled } from '@tabler/icons-react';</code></pre>
     <div class="title">
       <h2><span class="status-dot dot-ok"></span> Tooltip</h2>
       <div class="badges">
-        <label for="c-38-shared-tooltip-props" class="badge ok as-toggle">5 prop types</label>
-        <label for="c-38-shared-tooltip-info" class="badge info as-toggle">1 info</label>
-        <label for="c-38-shared-tooltip-stories" class="badge ok as-toggle">2 stories</label>
+        <label for="c-39-shared-tooltip-props" class="badge ok as-toggle">5 prop types</label>
+        <label for="c-39-shared-tooltip-info" class="badge info as-toggle">1 info</label>
+        <label for="c-39-shared-tooltip-stories" class="badge ok as-toggle">2 stories</label>
         
         
       </div>
@@ -9374,11 +9551,11 @@ import { IconBoltFilled } from '@tabler/icons-react';</code></pre>
 
   <!-- ⬇️ Hidden toggles must be siblings BEFORE .panels -->
   
-  <input id="c-38-shared-tooltip-info" class="tg tg-info" type="checkbox" hidden />
-  <input id="c-38-shared-tooltip-stories" class="tg tg-stories" type="checkbox" hidden />
+  <input id="c-39-shared-tooltip-info" class="tg tg-info" type="checkbox" hidden />
+  <input id="c-39-shared-tooltip-stories" class="tg tg-stories" type="checkbox" hidden />
   
   
-  <input id="c-38-shared-tooltip-props" class="tg tg-props" type="checkbox" hidden />
+  <input id="c-39-shared-tooltip-props" class="tg tg-props" type="checkbox" hidden />
 
   <div class="panels">
     
@@ -9471,9 +9648,9 @@ trigger: ReactNode</code></pre>
     <div class="title">
       <h2><span class="status-dot dot-ok"></span> Typography</h2>
       <div class="badges">
-        <label for="c-39-shared-typography-props" class="badge ok as-toggle">5 prop types</label>
-        <label for="c-39-shared-typography-info" class="badge info as-toggle">1 info</label>
-        <label for="c-39-shared-typography-stories" class="badge ok as-toggle">1 story</label>
+        <label for="c-40-shared-typography-props" class="badge ok as-toggle">5 prop types</label>
+        <label for="c-40-shared-typography-info" class="badge info as-toggle">1 info</label>
+        <label for="c-40-shared-typography-stories" class="badge ok as-toggle">1 story</label>
         
         
       </div>
@@ -9486,11 +9663,11 @@ trigger: ReactNode</code></pre>
 
   <!-- ⬇️ Hidden toggles must be siblings BEFORE .panels -->
   
-  <input id="c-39-shared-typography-info" class="tg tg-info" type="checkbox" hidden />
-  <input id="c-39-shared-typography-stories" class="tg tg-stories" type="checkbox" hidden />
+  <input id="c-40-shared-typography-info" class="tg tg-info" type="checkbox" hidden />
+  <input id="c-40-shared-typography-stories" class="tg tg-stories" type="checkbox" hidden />
   
   
-  <input id="c-39-shared-typography-props" class="tg tg-props" type="checkbox" hidden />
+  <input id="c-40-shared-typography-props" class="tg tg-props" type="checkbox" hidden />
 
   <div class="panels">
     

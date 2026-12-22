@@ -1,0 +1,197 @@
+{
+  "components": {
+    "charts-sankeychart": {
+      "id": "charts-sankeychart",
+      "path": "./src/components/charts/sankey/SankeyChart.stories.tsx",
+      "name": "SankeyChart",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "SankeyChart",
+        "exportName": "SankeyChart",
+        "filePath": "src/components/charts/sankey/SankeyChart.tsx",
+        "props": {
+          "data": {
+            "name": "data",
+            "required": true,
+            "type": {
+              "name": "ChartData<\"sankey\", SankeyDataPoint[], unknown>"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseSankeyChartProps",
+              "fileName": "src/components/charts/sankey/sankey.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/charts/sankey/sankey.types.ts"
+              }
+            ]
+          },
+          "options": {
+            "name": "options",
+            "required": false,
+            "type": {
+              "name": "Partial<_DeepPartialObject<CoreChartOptions<\"sankey\"> & ElementChartOptions<\"sankey\"> & PluginChartOptions<\"sankey\"> & DatasetChartOptions<\"sankey\"> & ScaleChartOptions<...>>>"
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "{}"
+            },
+            "parent": {
+              "name": "BaseSankeyChartProps",
+              "fileName": "src/components/charts/sankey/sankey.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/charts/sankey/sankey.types.ts"
+              }
+            ]
+          },
+          "onClick": {
+            "name": "onClick",
+            "required": false,
+            "type": {
+              "name": "(args: ChartClickArgs) => void"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseSankeyChartProps",
+              "fileName": "src/components/charts/sankey/sankey.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/charts/sankey/sankey.types.ts"
+              }
+            ]
+          },
+          "showTooltips": {
+            "name": "showTooltips",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "true"
+            },
+            "parent": {
+              "name": "SankeyChartConfigurationProps",
+              "fileName": "src/components/charts/sankey/sankey.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/charts/sankey/sankey.types.ts"
+              }
+            ]
+          },
+          "showValueLabels": {
+            "name": "showValueLabels",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "false"
+            },
+            "parent": {
+              "name": "SankeyChartConfigurationProps",
+              "fileName": "src/components/charts/sankey/sankey.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/charts/sankey/sankey.types.ts"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "data": {
+          "name": "data",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "other",
+            "value": "ChartData<\"sankey\", SankeyDataPoint[], unknown>"
+          },
+          "table": {
+            "type": {
+              "summary": "ChartData<\"sankey\", SankeyDataPoint[], unknown>"
+            }
+          }
+        },
+        "options": {
+          "name": "options",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "Partial<_DeepPartialObject<CoreChartOptions<\"sankey\"> & ElementChartOptions<\"sankey\"> & PluginChartOptions<\"sankey\"> & DatasetChartOptions<\"sankey\"> & ScaleChartOptions<...>>>"
+          },
+          "table": {
+            "type": {
+              "summary": "Partial<_DeepPartialObject<CoreChartOptions<\"sankey\"> & ElementChartOptions<\"sankey\"> & PluginChartOptions<\"sankey\"> & DatasetChartOptions<\"sankey\"> & ScaleChartOptions<...>>>"
+            },
+            "defaultValue": {
+              "summary": "{  }"
+            }
+          }
+        },
+        "onClick": {
+          "name": "onClick",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "(args: ChartClickArgs) => void"
+          },
+          "table": {
+            "type": {
+              "summary": "(args: ChartClickArgs) => void"
+            }
+          }
+        },
+        "showTooltips": {
+          "name": "showTooltips",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "true"
+            }
+          }
+        },
+        "showValueLabels": {
+          "name": "showValueLabels",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "false"
+            }
+          }
+        }
+      }
+    }
+  }
+}

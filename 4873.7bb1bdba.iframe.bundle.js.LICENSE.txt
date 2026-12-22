@@ -1,0 +1,6 @@
+/*!
+ * chartjs-chart-sankey v0.25.2
+ * https://chartjs-chart-sankey.pages.dev/
+ * (c) 2026 Jukka Kurkela
+ * Released under the MIT license
+ */

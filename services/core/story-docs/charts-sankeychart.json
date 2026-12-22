@@ -1,0 +1,130 @@
+{
+  "components": {
+    "charts-sankeychart": {
+      "id": "charts-sankeychart",
+      "name": "SankeyChart",
+      "path": "./src/components/charts/sankey/SankeyChart.stories.tsx",
+      "import": "import { SankeyChart } from '@embeddable.com/remarkable-ui';",
+      "stories": {
+        "charts-sankeychart--default": {
+          "id": "charts-sankeychart--default",
+          "name": "Default",
+          "snippet": "const Default = () => (\n  <SankeyChart\n    data={{\n      datasets: [\n        {\n          data: [\n            { from: 'Organic', to: 'Sign up', flow: 40 },\n            { from: 'Paid', to: 'Sign up', flow: 25 },\n            { from: 'Referral', to: 'Sign up', flow: 15 },\n            { from: 'Organic', to: 'Bounce', flow: 30 },\n            { from: 'Paid', to: 'Bounce', flow: 20 },\n            { from: 'Sign up', to: 'Trial', flow: 50 },\n            { from: 'Sign up', to: 'Churn', flow: 30 },\n            { from: 'Trial', to: 'Paid plan', flow: 20 },\n          ],\n        },\n      ],\n    }}\n    showTooltips\n    showValueLabels={false}\n  />\n);",
+          "template": [
+            "const Default = () => (\n  <SankeyChart",
+            {
+              "kind": "attr",
+              "arg": "data",
+              "text": "\n    data={{\n      datasets: [\n        {\n          data: [\n            { from: 'Organic', to: 'Sign up', flow: 40 },\n            { from: 'Paid', to: 'Sign up', flow: 25 },\n            { from: 'Referral', to: 'Sign up', flow: 15 },\n            { from: 'Organic', to: 'Bounce', flow: 30 },\n            { from: 'Paid', to: 'Bounce', flow: 20 },\n            { from: 'Sign up', to: 'Trial', flow: 50 },\n            { from: 'Sign up', to: 'Churn', flow: 30 },\n            { from: 'Trial', to: 'Paid plan', flow: 20 },\n          ],\n        },\n      ],\n    }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "showTooltips",
+              "text": "\n    showTooltips",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "showValueLabels",
+              "text": "\n    showValueLabels={false}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "data",
+                "showTooltips",
+                "showValueLabels"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "charts-sankeychart--value-labels": {
+          "id": "charts-sankeychart--value-labels",
+          "name": "Value Labels",
+          "snippet": "const ValueLabels = () => (\n  <SankeyChart\n    data={{\n      datasets: [\n        {\n          data: [\n            { from: 'Organic', to: 'Sign up', flow: 40 },\n            { from: 'Paid', to: 'Sign up', flow: 25 },\n            { from: 'Referral', to: 'Sign up', flow: 15 },\n            { from: 'Organic', to: 'Bounce', flow: 30 },\n            { from: 'Paid', to: 'Bounce', flow: 20 },\n            { from: 'Sign up', to: 'Trial', flow: 50 },\n            { from: 'Sign up', to: 'Churn', flow: 30 },\n            { from: 'Trial', to: 'Paid plan', flow: 20 },\n          ],\n        },\n      ],\n    }}\n    showTooltips\n    showValueLabels\n  />\n);",
+          "template": [
+            "const ValueLabels = () => (\n  <SankeyChart",
+            {
+              "kind": "attr",
+              "arg": "data",
+              "text": "\n    data={{\n      datasets: [\n        {\n          data: [\n            { from: 'Organic', to: 'Sign up', flow: 40 },\n            { from: 'Paid', to: 'Sign up', flow: 25 },\n            { from: 'Referral', to: 'Sign up', flow: 15 },\n            { from: 'Organic', to: 'Bounce', flow: 30 },\n            { from: 'Paid', to: 'Bounce', flow: 20 },\n            { from: 'Sign up', to: 'Trial', flow: 50 },\n            { from: 'Sign up', to: 'Churn', flow: 30 },\n            { from: 'Trial', to: 'Paid plan', flow: 20 },\n          ],\n        },\n      ],\n    }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "showTooltips",
+              "text": "\n    showTooltips",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "showValueLabels",
+              "text": "\n    showValueLabels",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "data",
+                "showTooltips",
+                "showValueLabels"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "charts-sankeychart--resize": {
+          "id": "charts-sankeychart--resize",
+          "name": "Resize",
+          "snippet": "const Resize = () => (\n  <SankeyChart\n    data={{\n      datasets: [\n        {\n          data: [\n            { from: 'Organic', to: 'Sign up', flow: 40 },\n            { from: 'Paid', to: 'Sign up', flow: 25 },\n            { from: 'Referral', to: 'Sign up', flow: 15 },\n            { from: 'Organic', to: 'Bounce', flow: 30 },\n            { from: 'Paid', to: 'Bounce', flow: 20 },\n            { from: 'Sign up', to: 'Trial', flow: 50 },\n            { from: 'Sign up', to: 'Churn', flow: 30 },\n            { from: 'Trial', to: 'Paid plan', flow: 20 },\n          ],\n        },\n      ],\n    }}\n    showTooltips\n    showValueLabels={false}\n  />\n);",
+          "template": [
+            "const Resize = () => (\n  <SankeyChart",
+            {
+              "kind": "attr",
+              "arg": "data",
+              "text": "\n    data={{\n      datasets: [\n        {\n          data: [\n            { from: 'Organic', to: 'Sign up', flow: 40 },\n            { from: 'Paid', to: 'Sign up', flow: 25 },\n            { from: 'Referral', to: 'Sign up', flow: 15 },\n            { from: 'Organic', to: 'Bounce', flow: 30 },\n            { from: 'Paid', to: 'Bounce', flow: 20 },\n            { from: 'Sign up', to: 'Trial', flow: 50 },\n            { from: 'Sign up', to: 'Churn', flow: 30 },\n            { from: 'Trial', to: 'Paid plan', flow: 20 },\n          ],\n        },\n      ],\n    }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "showTooltips",
+              "text": "\n    showTooltips",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "showValueLabels",
+              "text": "\n    showValueLabels={false}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "data",
+                "showTooltips",
+                "showValueLabels"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}
